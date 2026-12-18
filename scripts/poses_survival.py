@@ -581,7 +581,9 @@ def _deck_pose(lean, yaw, roll, hip_y, hip_z, hip_x, arm_l, arm_r,
     ik = {'leg_l': {'target': feet_l, 'pole': POLE['leg_l']},
           'leg_r': {'target': feet_r, 'pole': POLE['leg_r']},
           'arm_l': arm_l, 'arm_r': arm_r}
-    return Pose(j, (hip_x, hip_y, hip_z), ik)
+    # Pose.hips is rest-relative; inputs above are WORLD pelvis positions
+    return Pose(j, (hip_x - 0.0001, hip_y - REST_HIP_Y, hip_z - REST_HIP_Z),
+                ik)
 
 
 @register('Death_Front')
