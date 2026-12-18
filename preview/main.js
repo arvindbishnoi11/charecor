@@ -24,9 +24,27 @@ import { HealSystem, ThrowableSystem, DamageSystem, ReviveSystem } from '../src/
 
 const $ = (id) => document.getElementById(id);
 
+/* ---- on-screen error reporting: never leave the user on a dead spinner ---- */
+function showFatal(err) {
+  console.error(err);
+  const msg = (err && (err.message || String(err))) || 'unknown error';
+  const el = $('errtoast');
+  if (el) { el.textContent = '⚠ ' + msg; el.classList.remove('hidden'); }
+  const ld = $('loading');
+  if (ld) { ld.classList.add('done'); setTimeout(() => ld.remove(), 400); }
+}
+addEventListener('error', (e) => showFatal(e.error || e.message));
+addEventListener('unhandledrejection', (e) => showFatal(e.reason));
+
 /* =============================================================== renderer */
 const viewport = $('viewport');
-const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+} catch (err) {
+  showFatal(new Error('WebGL unavailable: ' + (err.message || err)));
+  throw err;
+}
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -88,6 +106,8 @@ const state = {
   ghost: null,
   quality: 'med',
   wire: false,
+  ready: false,                  // heavy assets (GLB) loaded?
+  pendingClip: null,             // clip requested before the model is ready
 };
 
 const clock = new THREE.Clock();
@@ -95,42 +115,15 @@ const clock = new THREE.Clock();
 /* =========================================================== asset load */
 function text(url) { return fetch(url).then((r) => { if (!r.ok) throw new Error(`${url} → ${r.status}`); return r.json(); }); }
 
-const [manifest, status, locoFile, gltf] = await Promise.all([
+/* ---- PHASE 1: tiny JSONs only → the UI is interactive in milliseconds ---- */
+const [manifest, status] = await Promise.all([
   text('../animation/animation_manifest.json'),
   text('../animation/animation_status.json'),
-  text('../animation/locomotion_params.json').catch(() => ({ clips: {} })),
-  new Promise((res, rej) => new GLTFLoader().load('../assets/characters/army3_animated.glb', res, undefined, rej)),
 ]);
-
 state.manifest = manifest;
 state.status = status;
-state.locoParams = locoFile.clips || {};
 for (const e of manifest.animations) state.manifestByName.set(e.name, e);
 
-/* model */
-const model = gltf.scene;
-model.traverse((o) => {
-  if (o.isMesh || o.isSkinnedMesh) {
-    o.castShadow = false;
-    o.frustumCulled = false;
-    if (o.material) o.material.envMapIntensity = 0.4;
-  }
-});
-scene.add(model);
-state.model = model;
-
-/* player + state machine + sockets + vfx + systems */
-state.player = new AnimationPlayer(model, gltf.animations, state.manifestByName);
-state.sm = new AnimationStateMachine(state.player, state.manifestByName, state.locoParams);
-state.sockets = createSockets(model);
-state.vfx = new VfxEngine(scene, 'med');
-const sysCtx = { sm: state.sm, vfx: state.vfx, sockets: state.sockets };
-state.heal = new HealSystem(sysCtx);
-state.throwable = new ThrowableSystem(sysCtx);
-state.damage = new DamageSystem(sysCtx);
-state.revive = new ReviveSystem(sysCtx);
-
-/* weapon prop (procedural, attached to the right-hand socket) */
 /* weapon prop only for gunplay-ish categories */
 const WEAPON_CATS = new Set([
   'Basic Idle', 'Running', 'Jumping & Landing', 'Crouch Movement',
@@ -138,15 +131,108 @@ const WEAPON_CATS = new Set([
   'Damage & Death',
 ]);
 
-const weapon = buildRifle();
-state.sockets.get('RightHandSocket')?.add(weapon);
+/* ---- PHASE 2: heavy assets (8.4 MB GLB) load on demand, with progress ---- */
+let weapon = null;
+let modelPromise = null;
 
-/* start on Idle_Alert — go through playClip so the whole UI is populated */
-const idleName = byAnimation('Idle_Alert');
-playClip(idleName);
+function setPill(msg) {
+  const el = $('load-pill');
+  if (el) { el.textContent = msg; el.classList.remove('hidden'); }
+}
+function hidePill() { $('load-pill')?.classList.add('hidden'); }
 
-/* net ghost: clone + snapshot pipeline */
-setupGhost();
+function parseGLB(buffer) {
+  return new Promise((res, rej) => new GLTFLoader().parse(buffer, '', res, rej));
+}
+
+async function loadGLB(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`character GLB → HTTP ${res.status}`);
+  const total = +(res.headers.get('content-length') || 0);
+  if (!res.body || !total) {
+    setPill('loading character…');
+    return parseGLB(await res.arrayBuffer());
+  }
+  const reader = res.body.getReader();
+  const chunks = [];
+  let received = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    chunks.push(value);
+    received += value.length;
+    setPill(`loading character ${Math.min(100, Math.round((received / total) * 100))}%`);
+  }
+  const bytes = new Uint8Array(received);
+  let o = 0;
+  for (const c of chunks) { bytes.set(c, o); o += c.length; }
+  return parseGLB(bytes.buffer);
+}
+
+function ensureModel() {
+  if (modelPromise) return modelPromise;
+  modelPromise = (async () => {
+    setPill('loading character…');
+    const [locoFile, gltf] = await Promise.all([
+      text('../animation/locomotion_params.json').catch(() => ({ clips: {} })),
+      loadGLB('../assets/characters/army3_animated.glb'),
+    ]);
+    state.locoParams = locoFile.clips || {};
+
+    /* model */
+    const model = gltf.scene;
+    model.traverse((o) => {
+      if (o.isMesh || o.isSkinnedMesh) {
+        o.castShadow = false;
+        o.frustumCulled = false;
+        if (o.material) o.material.envMapIntensity = 0.4;
+      }
+    });
+    scene.add(model);
+    state.model = model;
+    state.clips = gltf.animations;
+
+    /* player + state machine + sockets + vfx + systems */
+    state.player = new AnimationPlayer(model, gltf.animations, state.manifestByName);
+    state.sm = new AnimationStateMachine(state.player, state.manifestByName, state.locoParams);
+    state.sockets = createSockets(model);
+    state.vfx = new VfxEngine(scene, 'med');
+    const sysCtx = { sm: state.sm, vfx: state.vfx, sockets: state.sockets };
+    state.heal = new HealSystem(sysCtx);
+    state.throwable = new ThrowableSystem(sysCtx);
+    state.damage = new DamageSystem(sysCtx);
+    state.revive = new ReviveSystem(sysCtx);
+
+    /* weapon prop (procedural, attached to the right-hand socket) */
+    weapon = buildRifle();
+    state.sockets.get('RightHandSocket')?.add(weapon);
+
+    /* net ghost: clone + snapshot pipeline */
+    setupGhost();
+
+    state.ready = true;
+    hidePill();
+    setTransport(true);
+    const pend = state.pendingClip;
+    state.pendingClip = null;
+    if (pend) playClip(pend);     // play whatever was clicked while loading
+    return true;
+  })();
+  modelPromise.catch((err) => {
+    modelPromise = null;          // allow retry on next click
+    setPill('character failed to load — click any clip to retry');
+    showFatal(err);
+  });
+  return modelPromise;
+}
+
+function setTransport(on) {
+  for (const id of ['btn-prev', 'btn-play', 'btn-next', 'btn-restart', 'btn-loop',
+                    'scrub', 'speed', 'xfade', 'btn-arena', 'btn-random']) {
+    const el = $(id);
+    if (el) el.disabled = !on;
+  }
+}
 
 /* ============================================================== sidebar */
 const CAT_ORDER = manifest.categories || null;
@@ -261,6 +347,11 @@ function showInspector(e) {
 function playClip(name) {
   const e = state.manifestByName.get(name);
   if (!e) return;
+  if (!state.ready) {                 // model still loading → queue the click
+    state.pendingClip = name;
+    ensureModel();
+    return;
+  }
   if (state.mode === 'arena') exitArena();
   const fade = parseFloat($('xfade').value) / 1000;
   const ts = parseFloat($('speed').value) / 100;
@@ -299,14 +390,16 @@ function byAnimation(anim) {
 
 /* transport */
 $('btn-play').addEventListener('click', () => {
+  if (!state.player) return;
   state.playing = !state.playing;
   $('btn-play').textContent = state.playing ? '⏸' : '▶';
   if (state.player.base) state.player.base.paused = !state.playing;
 });
 $('btn-restart').addEventListener('click', () => {
-  if (state.player.base) { state.player.base.reset(); state.player.base.play(); }
+  if (state.player?.base) { state.player.base.reset(); state.player.base.play(); }
 });
 $('btn-loop').addEventListener('click', () => {
+  if (!state.player) return;
   const b = $('btn-loop');
   b.classList.toggle('on');
   if (state.player.base) {
@@ -320,13 +413,14 @@ $('btn-next').addEventListener('click', () => stepClip(1));
 $('btn-random').addEventListener('click', randomClip);
 
 $('scrub').addEventListener('input', (ev) => {
-  const a = state.player.base;
+  const a = state.player?.base;
   if (!a) return;
   const d = a.getClip().duration;
   a.time = (ev.target.value / 1000) * d;
 });
 $('speed').addEventListener('input', (ev) => {
   const ts = ev.target.value / 100;
+  if (!state.player) return;
   $('speed-val').textContent = `${ts.toFixed(2)}×`;
   if (state.mode === 'viewer') state.player.setBaseTimeScale(ts);
 });
@@ -338,7 +432,7 @@ $('xfade').addEventListener('input', (ev) => {
 $('btn-wire').addEventListener('click', () => {
   state.wire = !state.wire;
   $('btn-wire').classList.toggle('on', state.wire);
-  model.traverse((o) => {
+  state.model?.traverse((o) => {
     if (o.isMesh || o.isSkinnedMesh) o.material.wireframe = state.wire;
   });
 });
@@ -356,7 +450,7 @@ for (const b of $('quality').querySelectorAll('button')) {
     for (const x of $('quality').querySelectorAll('button')) x.classList.remove('on');
     b.classList.add('on');
     state.quality = b.dataset.q;
-    state.vfx.setQuality(state.quality);
+    state.vfx?.setQuality(state.quality);
   });
 }
 
@@ -381,6 +475,7 @@ const arena = {
 };
 
 function enterArena() {
+  if (!state.ready) { ensureModel(); setPill('loading character…'); return; }
   state.mode = 'arena';
   weapon.visible = true;
   $('btn-arena').textContent = 'EXIT ARENA';
@@ -588,11 +683,11 @@ function worldToCharSpace(v, yaw) {
  * SnapshotBuffer, and drives a cloned character — proof that replication
  * never needs per-bone data. */
 function setupGhost() {
-  const ghostRoot = skeletonClone(model);
+  const ghostRoot = skeletonClone(state.model);
   ghostRoot.traverse((o) => { if (o.isMesh || o.isSkinnedMesh) o.frustumCulled = false; });
   scene.add(ghostRoot);
 
-  const player = new AnimationPlayer(ghostRoot, gltf.animations, state.manifestByName);
+  const player = new AnimationPlayer(ghostRoot, state.clips, state.manifestByName);
   const sm = new AnimationStateMachine(player, state.manifestByName, state.locoParams);
   const buffer = new SnapshotBuffer(0.15);
   const squares = [
@@ -702,25 +797,26 @@ function frame() {
   const dt = Math.min(0.05, clock.getDelta());
   elapsed += dt;
 
-  if (state.mode === 'arena') {
-    updateArena(dt);
-    state.sm.update(dt);
-  } else {
-    // viewer: SM only keeps the clock + action housekeeping; scrubber owns base
-    state.sm.time += dt;
-    state.player.update(dt);
+  if (state.player) {
+    if (state.mode === 'arena') {
+      updateArena(dt);
+      state.sm.update(dt);
+    } else {
+      // viewer: SM only keeps the clock + action housekeeping; scrubber owns base
+      state.sm.time += dt;
+      state.player.update(dt);
+    }
+    state.heal.update(dt);
+    state.throwable.update(dt);
+    state.revive.update(dt);
+    state.vfx.update(dt);
+    updateGhost(dt, elapsed);
   }
-
-  state.heal.update(dt);
-  state.throwable.update(dt);
-  state.revive.update(dt);
-  state.vfx.update(dt);
-  updateGhost(dt, elapsed);
 
   if (state.mode !== 'arena') controls.update();
 
   // one-shot clip finished while loop is off → flip transport back to ▶
-  if (state.mode === 'viewer' && state.playing && state.player.base &&
+  if (state.mode === 'viewer' && state.playing && state.player?.base &&
       state.player.base.loop === THREE.LoopOnce && !state.player.base.isRunning()) {
     state.playing = false;
     $('btn-play').textContent = '▶';
@@ -749,7 +845,8 @@ function frame() {
   for (const l of LAYERS) {
     const el = $('layer-' + l.id);
     if (!el) continue;
-    const active = l.id === 'base' ? !!state.player.base : state.player.isOverlayPlaying(l.id);
+    const active = !!state.player &&
+      (l.id === 'base' ? !!state.player.base : state.player.isOverlayPlaying(l.id));
     el.classList.toggle('on', active);
   }
 
@@ -760,9 +857,14 @@ function frame() {
 buildSidebar('');
 $('qa-badge').textContent =
   `QA · ${Object.values(status.animations).filter((v) => v.status === 'Tested').length}/300 Tested · 0 issues`;
-$('loading').classList.add('done');
+setTransport(false);            // transport unlocks when the model is ready
+$('loading').classList.add('done');   // UI is up — never block it on the 8 MB GLB
 setTimeout(() => $('loading').remove(), 500);
 frame();
+/* heavy character streams in the background with a % pill; the initial clip
+   (and any clip the user clicks before it finishes) is queued and auto-plays */
+ensureModel();
+playClip(byAnimation('Idle_Alert'));
 
 /* expose for console debugging / automated checks */
 window.__app = { state, scene, camera, renderer, playClip, enterArena, exitArena };

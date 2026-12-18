@@ -30,6 +30,7 @@
   <!-- ============ center: viewport ============ -->
   <main id="stage">
     <div id="viewport"></div>
+    <div id="load-pill" class="hidden">loading…</div>
 
     <div id="hud-top">
       <div class="hud-card" id="now-playing">
@@ -118,7 +119,8 @@
   </section>
 </div>
 
-<div id="loading"><div class="ld-box"><div class="ld-spin"></div><div id="ld-text">loading rig + 300 clips…</div></div></div>
+<div id="loading"><div class="ld-box"><div class="ld-spin"></div><div id="ld-text">loading manifest…</div></div></div>
+<div id="errtoast" class="hidden"></div>
 
 <script type="module" src="main.js"></script>
 </body>
