@@ -111,7 +111,7 @@ CATEGORIES = [
 def defaults(cat):
     return {
         "Basic Idle & Movement":   dict(duration=2.0, loop=False, layer="fullbody", crossfade=0.16),
-        "Running & Sprinting":     dict(duration=1.0, loop=True,  layer="lowerbody", crossfade=0.20),
+        "Running & Sprinting":     dict(duration=1.0, loop=True,  layer="fullbody", crossfade=0.20),
         "Jumping & Landing":       dict(duration=1.0, loop=False, layer="fullbody", crossfade=0.12),
         "Crouch Movement":         dict(duration=1.2, loop=True,  layer="lowerbody", crossfade=0.15),
         "Prone Movement":          dict(duration=1.5, loop=True,  layer="fullbody",  crossfade=0.18),
@@ -254,7 +254,6 @@ LOOP_OVERRIDES_TRUE = [  # clips that should loop
     "Swim_Right", "Swim_Fast", "Car_Driver_Idle", "Car_Passenger_Idle",
     "Bike_Ride", "Parachute_Glide", "Skydive_Idle", "Skydive_Forward",
     "Skydive_Left", "Skydive_Right", "Lobby_Idle", "Prone_Aim", "Crouch_Aim",
-    "Aim_Start",
 ] + [f"Walk_{d}" for d in DIRS] + [f"Run_{d}" for d in DIRS] + \
     [f"Crouch_{d}" for d in DIRS] + [f"Prone_{d}" for d in ("Forward", "Backward", "Left", "Right")] + \
     [f"Swim_{d}" for d in ("Left", "Right")] + ["Ladder_Climb_Up", "Ladder_Climb_Down"]
@@ -349,6 +348,18 @@ def vfx_for(name, meta, cat):
     return v
 
 
+# per-clip layer overrides (which runtime layer drives this clip's tracks)
+LAYER_OVERRIDE = {
+    "Crouch_Aim": "upperbody", "Crouch_Fire": "upperbody",
+    "Prone_Aim": "upperbody", "Prone_Fire": "upperbody",
+    "Prone_Reload": "upperbody",
+    "Aim_Start": "upperbody", "Aim_Idle": "upperbody", "Aim_End": "upperbody",
+    "Aim_Up": "upperbody", "Aim_Down": "upperbody", "Aim_Left": "upperbody",
+    "Aim_Right": "upperbody", "Recoil_Recovery": "upperbody",
+    "Low_HP_Idle": "additive", "Idle_Breathing": "fullbody",
+}
+
+
 def build():
     entries = []
     idx = 0
@@ -370,7 +381,7 @@ def build():
                 "category": cat,
                 "duration": round(dur, 2),
                 "loop": bool(loop),
-                "layer": d["layer"],
+                "layer": LAYER_OVERRIDE.get(n, d["layer"]),
                 "crossfade": d["crossfade"],
                 "priority": 0,
                 "fps_baked": 30,

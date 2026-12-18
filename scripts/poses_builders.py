@@ -227,7 +227,7 @@ def _turn_clip(angle_deg, side, duration):
         tr = foot_arc(start_r, deg_r, 'r')
         tl = (tl[0], ANKLE_H + lift_l, tl[2])
         tr = (tr[0], ANKLE_H + lift_r, tr[2])
-        j = {'Hips': (0, yaw * 0.55, 0), 'Spine1': (1, -yaw * 0.2, 0),
+        j = {'Hips': (0, yaw, 0), 'Spine1': (1, -yaw * 0.2, 0),
              'Spine2': (1.5, -yaw * 0.25, 0), 'Neck': (-1, yaw * 0.2, 0),
              'Head': (0, yaw * 0.25, 0),
              'LeftShoulder': (0, 0, 1.5), 'RightShoulder': (0, 0, -1.5)}
@@ -240,8 +240,8 @@ def _turn_clip(angle_deg, side, duration):
     k0 = pose_at(0, 0, 0, 0, 0)
     k1 = pose_at(mid_deg * 0.6, mid_deg * 0.3, mid_deg, 0.05, 0.0)
     k2 = pose_at(mid_deg, mid_deg * 0.8, mid_deg * 1.05, 0.0, 0.05)
-    k3 = pose_at(end_deg, end_deg, a, 0.03, 0.02)
-    k4 = pose_at(end_deg, end_deg, a, 0.0, 0.0)
+    k3 = pose_at(end_deg, end_deg, a * 0.85, 0.03, 0.02)
+    k4 = pose_at(end_deg, end_deg, a, 0.0, 0.0)   # hips end at FULL angle
     keys = [
         (0.0, k0, 'smooth'),
         (0.30, k1, 'out'),
@@ -367,3 +367,7 @@ def b025(e):
             u = (t01 - SW) / (1.0 - SW)
             settle_seq.apply(u, st)
     return ev
+
+# --- sub-modules register their own builders on import ---
+import poses_actions   # noqa: E402,F401  (batches 2-5: transitions/jumps/crouch/prone)
+import poses_weapons   # noqa: E402,F401  (batches 6-8: handling/shooting/reload)

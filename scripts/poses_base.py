@@ -323,17 +323,18 @@ def prone_pose(aim=0.0, weapon=None, t=0.0, support='elbows'):
               'LeftLeg': (6, 0, 0), 'RightLeg': (6, 0, 0),
               'LeftFoot': (-24, 0, 0), 'RightFoot': (-24, 0, 0)})
     ik = {}
+    # NOTE: in prone the chest-frame sits ~0.31 m above ground (world-axes
+    # offsets), so hand targets use y ~= -0.12..-0.24 to rest on the deck
     if weapon:
         # weapon held forward, elbows on ground
-        ik.update(weapon_hold_ik(weapon, ads=aim, grip=(-0.10, -0.30, 0.30)))
-        ik['arm_l']['target'] = (-0.04, -0.44, 0.44) if aim > 0.5 else \
-            v_add(WEAPON_HOLD[weapon]['support'] or (-0.04, -0.44, 0.44), (-0.10, -0.10, 0.02))
-        ik['arm_r']['pole'] = (-0.5, -0.9, 0.2)
-        ik['arm_l']['pole'] = (-0.3, -0.9, 0.3)
+        ik.update(weapon_hold_ik(weapon, ads=aim, grip=(-0.10, -0.13, 0.30)))
+        ik['arm_l']['target'] = (-0.04, -0.15, 0.44)
+        ik['arm_r']['pole'] = (-0.5, -0.85, 0.25)
+        ik['arm_l']['pole'] = (-0.3, -0.85, 0.35)
     else:
-        ik = {'arm_l': {'target': (0.20, -0.50, 0.34), 'pole': POLE['arm_l'],
+        ik = {'arm_l': {'target': (0.20, -0.22, 0.34), 'pole': POLE['arm_l'],
                         'frame': 'chest', 'hand_orient': q_from_euler_deg(-70, 0, -30)},
-              'arm_r': {'target': (-0.20, -0.50, 0.34), 'pole': POLE['arm_r'],
+              'arm_r': {'target': (-0.20, -0.22, 0.34), 'pole': POLE['arm_r'],
                         'frame': 'chest', 'hand_orient': q_from_euler_deg(-70, 0, 30)}}
     j.update(finger_grip(1.0) if weapon else hand_open(0.6))
     j['Spine2'] = (-6 + 0.8 * math.sin(t * math.pi * 2), 0, 0)

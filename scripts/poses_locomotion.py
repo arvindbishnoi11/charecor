@@ -338,16 +338,18 @@ def crawl_cycle(direction=(0, 1), knocked_down=True, weapon=None):
         # arms: alternate reach-forward + pull
         for side, off in (('l', 0.0), ('r', 0.5)):
             sp = (ph + off) % 1.0
+            # chest-frame offsets in prone put the hands ON the ground
+            # (prone Spine2 sits ~0.31 m up, world-axes frame)
             if sp < 0.5:      # reach forward
                 u = smoothstep(sp / 0.5)
-                target = v_lerp((0.20 if side == 'l' else -0.20, -0.42, 0.05),
-                                (0.22 if side == 'l' else -0.22, -0.40, 0.42), u)
+                target = v_lerp((0.20 if side == 'l' else -0.20, -0.21, 0.10),
+                                (0.22 if side == 'l' else -0.22, -0.19, 0.46), u)
             else:             # pull back
                 u = smoothstep((sp - 0.5) / 0.5)
-                target = v_lerp((0.22 if side == 'l' else -0.22, -0.40, 0.42),
-                                (0.18 if side == 'l' else -0.18, -0.44, 0.02), u)
+                target = v_lerp((0.22 if side == 'l' else -0.22, -0.19, 0.46),
+                                (0.18 if side == 'l' else -0.18, -0.23, 0.06), u)
             ik[f'arm_{side}'] = {'target': target,
-                                 'pole': (-0.4, -0.9, 0.3),
+                                 'pole': (-0.4, -0.75, 0.35),
                                  'frame': 'chest',
                                  'hand_orient': q_from_euler_deg(-75, 0,
                                                                  -25 if side == 'l' else 25)}
@@ -356,7 +358,7 @@ def crawl_cycle(direction=(0, 1), knocked_down=True, weapon=None):
             sp = (ph + off) % 1.0
             bend = max(0.0, math.sin(sp * math.pi * 2))
             target = ((0.13 if side == 'l' else -0.13),
-                      0.30 + bend * 0.10, -0.62 + bend * 0.22)
+                      0.12 + bend * 0.09, -0.62 + bend * 0.22)
             ik[f'leg_{side}'] = {'target': target,
                                  'pole': (0.1 if side == 'l' else -0.1, 0.9, 0.5)}
             j[f'{"Left" if side=="l" else "Right"}Leg'] = (bend * 18, 0, 0)

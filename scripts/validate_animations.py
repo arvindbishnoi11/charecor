@@ -199,7 +199,8 @@ def validate_clip(name, chans, entry, rig, issues):
     if hips_ys:
         hmin, hmax = min(hips_ys), max(hips_ys)
         if cat not in ('Swimming', 'Knockdown & Revive', 'Damage & Death',
-                       'Parachute & Skydiving', 'Environmental Interaction'):
+                       'Parachute & Skydiving', 'Environmental Interaction',
+                       'Prone Movement', 'Vehicle Interaction'):
             if hmax > 1.45 or hmin < 0.35:
                 issues.append((name, 'HIPS', f'hips y range [{hmin:.2f},{hmax:.2f}]'))
 

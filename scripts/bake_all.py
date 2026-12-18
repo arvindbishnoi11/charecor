@@ -144,8 +144,9 @@ def _mask_for(entry):
     cat = entry.get('category', '')
     if layer == 'upperbody' and cat not in ('Swimming',):
         return MASK_UPPER
-    if layer == 'lowerbody':
-        return MASK_LOWER
+    # lower-body locomotion clips still bake full-body content: the base layer
+    # needs natural torso/arm motion, and upper-body action clips override the
+    # tracks they own via track-level masking in the runtime mixer
     return MASK_FULL
 
 
@@ -182,16 +183,8 @@ def main():
     ap.add_argument('--skip-clip-files', action='store_true')
     args = ap.parse_args()
 
-    wanted = None
-    if args.ids:
-        wanted = set()
-        for part in args.ids.split(','):
-            if '-' in part:
-                a, b = part.split('-')
-                wanted.update(range(int(a), int(b) + 1))
-            else:
-                wanted.add(int(part))
-
+    # NOTE: outputs are always built from the full dispatch set so GLBs stay
+    # complete as coverage grows; --ids is accepted for compatibility.
     with open(MANIFEST) as f:
         manifest = json.load(f)
     _import_builders()
@@ -203,9 +196,6 @@ def main():
     missing = []
     t0 = time.time()
     for entry in manifest['animations']:
-        if wanted and entry['id'] not in wanted:
-            # keep previously baked if present in status as tested? bake all anyway
-            continue
         ev = build_evaluator(entry)
         if ev is None:
             missing.append(entry['name'])
