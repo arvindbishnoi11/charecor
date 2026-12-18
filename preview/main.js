@@ -131,13 +131,19 @@ state.damage = new DamageSystem(sysCtx);
 state.revive = new ReviveSystem(sysCtx);
 
 /* weapon prop (procedural, attached to the right-hand socket) */
+/* weapon prop only for gunplay-ish categories */
+const WEAPON_CATS = new Set([
+  'Basic Idle', 'Running', 'Jumping & Landing', 'Crouch Movement',
+  'Prone Movement', 'Weapon Handling', 'Shooting & Aiming', 'Reloading',
+  'Damage & Death',
+]);
+
 const weapon = buildRifle();
 state.sockets.get('RightHandSocket')?.add(weapon);
 
-/* start on Idle_Alert */
+/* start on Idle_Alert — go through playClip so the whole UI is populated */
 const idleName = byAnimation('Idle_Alert');
-state.player.playBase(idleName, { fade: 0 });
-state.current = state.manifestByName.get(idleName);
+playClip(idleName);
 
 /* net ghost: clone + snapshot pipeline */
 setupGhost();
@@ -160,10 +166,21 @@ function buildSidebar(filter = '') {
       !f || e.name.toLowerCase().includes(f) || e.animation.toLowerCase().includes(f) ||
       cat.toLowerCase().includes(f));
     if (!vis.length) continue;
+    const sect = document.createElement('div');
+    sect.className = 'cat';
     const head = document.createElement('div');
     head.className = 'cat-head';
-    head.innerHTML = `<span>${cat}</span><span class="cnt">${vis.length}${f ? '/' + entries.length : ''}</span>`;
-    list.appendChild(head);
+    head.innerHTML = `<span>▸ ${cat}</span><span class="cnt">${vis.length}${f ? '/' + entries.length : ''}</span>`;
+    head.title = 'collapse / expand';
+    const items = document.createElement('div');
+    items.className = 'cat-items';
+    head.addEventListener('click', () => {
+      items.classList.toggle('collapsed');
+      head.querySelector('span').textContent =
+        (items.classList.contains('collapsed') ? '▸ ' : '▾ ') + cat;
+    });
+    sect.appendChild(head); sect.appendChild(items);
+    list.appendChild(sect);
     for (const e of vis) {
       shown++;
       const row = document.createElement('div');
@@ -176,7 +193,7 @@ function buildSidebar(filter = '') {
         `<span class="dur">${e.duration.toFixed(1)}s</span>` +
         `<span class="dot ${st}" title="${st}"></span>`;
       row.addEventListener('click', () => playClip(e.name));
-      list.appendChild(row);
+      items.appendChild(row);
     }
   }
   if (!shown) list.innerHTML = '<div class="cat-head">no matches</div>';
@@ -247,18 +264,32 @@ function playClip(name) {
   if (state.mode === 'arena') exitArena();
   const fade = parseFloat($('xfade').value) / 1000;
   const ts = parseFloat($('speed').value) / 100;
+  for (const l of LAYERS) if (l.id !== 'base') state.player.stopOverlay(l.id, 0);
   state.player.playBase(name, { fade, timeScale: ts, restart: true });
   state.sm._lastBase = name;              // keep SM in sync so it won't override
   state.sm.action = null;
-  if (state.player.base) state.player.base.setEffectiveWeight(1);
+  if (state.player.base) { state.player.base.setEffectiveWeight(1); state.player.base.paused = false; }
   state.current = e;
   state.playing = true;
   $('btn-play').textContent = '⏸';
+  weapon.visible = WEAPON_CATS.has(e.category);
   $('np-name').textContent = e.name;
   $('np-meta').textContent =
     `${e.category} · ${e.duration.toFixed(1)}s · ${e.layer || 'fullbody'} · xfade ${(e.crossfade ?? 0.18).toFixed(2)}s`;
   showInspector(e);
   markActive(name);
+}
+
+function stepClip(delta) {
+  const arr = state.manifest.animations;
+  const i = arr.findIndex((x) => x.name === state.current?.name);
+  const next = arr[(i + delta + arr.length) % arr.length];
+  playClip(next.name);
+}
+
+function randomClip() {
+  const arr = state.manifest.animations;
+  playClip(arr[Math.floor(Math.random() * arr.length)].name);
 }
 
 function byAnimation(anim) {
@@ -284,6 +315,10 @@ $('btn-loop').addEventListener('click', () => {
     state.player.base.clampWhenFinished = !on;
   }
 });
+$('btn-prev').addEventListener('click', () => stepClip(-1));
+$('btn-next').addEventListener('click', () => stepClip(1));
+$('btn-random').addEventListener('click', randomClip);
+
 $('scrub').addEventListener('input', (ev) => {
   const a = state.player.base;
   if (!a) return;
@@ -347,6 +382,7 @@ const arena = {
 
 function enterArena() {
   state.mode = 'arena';
+  weapon.visible = true;
   $('btn-arena').textContent = 'EXIT ARENA';
   $('btn-arena').classList.add('on');
   $('arena-hint').classList.remove('hidden');
@@ -360,6 +396,7 @@ function enterArena() {
 
 function exitArena() {
   state.mode = 'viewer';
+  weapon.visible = state.current ? WEAPON_CATS.has(state.current.category) : true;
   $('btn-arena').textContent = 'ARENA';
   $('btn-arena').classList.remove('on');
   $('arena-hint').classList.add('hidden');
@@ -659,7 +696,7 @@ new ResizeObserver(resize).observe(viewport);
 resize();
 
 /* ============================================================ main loop */
-let elapsed = 0;
+let elapsed = 0, fpsAcc = 0, fpsN = 0;
 function frame() {
   requestAnimationFrame(frame);
   const dt = Math.min(0.05, clock.getDelta());
@@ -681,6 +718,20 @@ function frame() {
   updateGhost(dt, elapsed);
 
   if (state.mode !== 'arena') controls.update();
+
+  // one-shot clip finished while loop is off → flip transport back to ▶
+  if (state.mode === 'viewer' && state.playing && state.player.base &&
+      state.player.base.loop === THREE.LoopOnce && !state.player.base.isRunning()) {
+    state.playing = false;
+    $('btn-play').textContent = '▶';
+  }
+
+  // fps chip
+  fpsAcc += dt; fpsN++;
+  if (fpsAcc >= 0.5) {
+    $('hud-fps').textContent = `${Math.round(fpsN / fpsAcc)} fps`;
+    fpsAcc = 0; fpsN = 0;
+  }
 
   // transport UI
   if (state.current) {

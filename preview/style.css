@@ -62,7 +62,9 @@ body {
 .clip-list::-webkit-scrollbar-thumb, #inspector::-webkit-scrollbar-thumb {
   background: #2a3240; border-radius: 4px;
 }
+.cat { }
 .cat-head {
+  cursor: pointer; user-select: none;
   position: sticky; top: 0; z-index: 2;
   background: var(--bg2);
   color: var(--txt-dim);
@@ -72,6 +74,8 @@ body {
   display: flex; justify-content: space-between;
 }
 .cat-head .cnt { color: var(--accent2); }
+.cat-head:hover { color: var(--txt); }
+.cat-items.collapsed { display: none; }
 .clip {
   display: flex; align-items: center; gap: 8px;
   padding: 6px 8px; border-radius: 7px;

@@ -38,6 +38,8 @@
         <div class="np-meta" id="np-meta">pick a clip from the list</div>
       </div>
       <div class="hud-actions">
+        <button class="chip" id="btn-random" title="Play a random clip">🎲 random</button>
+        <span class="chip" id="hud-fps" style="cursor:default">— fps</span>
         <button class="chip" id="btn-wire" title="Toggle wireframe">wire</button>
         <button class="chip" id="btn-grid" title="Toggle grid">grid</button>
         <button class="chip" id="btn-camera" title="Reset camera">reset cam</button>
@@ -54,7 +56,9 @@
 
     <!-- ============ bottom: transport ============ -->
     <div id="transport">
+      <button id="btn-prev" class="t-btn" title="Previous clip">⏮</button>
       <button id="btn-play" class="t-btn" title="Play / Pause (Space)">⏸</button>
+      <button id="btn-next" class="t-btn" title="Next clip">⏭</button>
       <button id="btn-restart" class="t-btn" title="Restart (R)">⟲</button>
       <button id="btn-loop" class="t-btn on" title="Loop (L)">∞</button>
       <div class="t-time"><span id="t-cur">0.00</span> / <span id="t-dur">0.00</span>s</div>
