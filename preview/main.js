@@ -9,7 +9,7 @@
  *            encode/decode snapshots to demonstrate compact replication.
  */
 
-import * as THREE from 'three';
+import * as THREE from '../vendor/three.module.js';
 import { OrbitControls } from '../vendor/jsm/controls/OrbitControls.js';
 import { GLTFLoader } from '../vendor/jsm/loaders/GLTFLoader.js';
 import { clone as skeletonClone } from '../vendor/jsm/utils/SkeletonUtils.js';

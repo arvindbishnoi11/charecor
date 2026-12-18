@@ -13,7 +13,7 @@
  *   the manifest's per-category timings.
  */
 
-import * as THREE from 'three';
+import * as THREE from '../../vendor/three.module.js';
 
 /** The ten runtime animation layers (name → role). */
 export const LAYERS = [

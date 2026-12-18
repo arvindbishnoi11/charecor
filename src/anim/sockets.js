@@ -6,7 +6,7 @@
  * inherit the exact animated transform with zero per-frame script work.
  */
 
-import * as THREE from 'three';
+import * as THREE from '../../vendor/three.module.js';
 
 /** socket name → { bone: bone-name suffix, offset:[x,y,z], rot:[deg x,y,z] } */
 export const SOCKET_DEFS = {

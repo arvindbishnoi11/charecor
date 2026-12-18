@@ -7,7 +7,7 @@
  * authoritative movement (network requirement).
  */
 
-import * as THREE from 'three';
+import * as THREE from '../../vendor/three.module.js';
 
 /* ------------------------------------------------------------------ heal */
 export class HealSystem {

@@ -11,7 +11,7 @@
  * holding a two-hand weapon at arbitrary aim points).
  */
 
-import * as THREE from 'three';
+import * as THREE from '../../vendor/three.module.js';
 
 const _a = new THREE.Vector3();
 const _b = new THREE.Vector3();

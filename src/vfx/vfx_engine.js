@@ -13,7 +13,7 @@
  *           reviveBeam, damageHit, emoteBurst, landDust
  */
 
-import * as THREE from 'three';
+import * as THREE from '../../vendor/three.module.js';
 
 export const QUALITY = {
   low:  { maxParticles: 256,  spriteSize: 0.06, burstScale: 0.5, trails: false },
