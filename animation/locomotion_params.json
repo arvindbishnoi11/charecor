@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "clips": {
+  "011_Walk_Forward": {
+   "gait": "walk",
+   "speed": 1.15,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.62,
+   "stance_travel": 0.713
+  },
+  "012_Walk_Backward": {
+   "gait": "walk",
+   "speed": 0.9046,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.67,
+   "stance_travel": 0.606
+  },
+  "013_Walk_Left": {
+   "gait": "walk",
+   "speed": 0.851,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.62,
+   "stance_travel": 0.5276
+  },
+  "014_Walk_Right": {
+   "gait": "walk",
+   "speed": 0.851,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.62,
+   "stance_travel": 0.5276
+  },
+  "015_Walk_Forward_Left": {
+   "gait": "walk",
+   "speed": 0.9386,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.62,
+   "stance_travel": 0.5819
+  },
+  "016_Walk_Forward_Right": {
+   "gait": "walk",
+   "speed": 0.9386,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.62,
+   "stance_travel": 0.5819
+  },
+  "017_Walk_Backward_Left": {
+   "gait": "walk",
+   "speed": 0.7383,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.67,
+   "stance_travel": 0.4946
+  },
+  "018_Walk_Backward_Right": {
+   "gait": "walk",
+   "speed": 0.7383,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.67,
+   "stance_travel": 0.4946
+  }
+ }
+}

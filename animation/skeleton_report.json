@@ -1,0 +1,2257 @@
+{
+ "source_file": "army3.fbx",
+ "character_id": "mott_var01",
+ "primary_playable_character": true,
+ "coordinate_system": {
+  "up": "+Y",
+  "forward": "+Z",
+  "right": "-X (world -X = character right? verify)",
+  "handedness": "right"
+ },
+ "unit_scale": "meters (1 unit = 1 m)",
+ "character_height_m": 1.859,
+ "joint_count": 52,
+ "rest_pose": "A-pose (arms angled ~50 deg below horizontal)",
+ "bind_pose": "identical to rest pose (skin bound at rest)",
+ "finger_bones": 30,
+ "spine_bones": [
+  "Hips",
+  "Spine",
+  "Spine1",
+  "Spine2"
+ ],
+ "neck_head_bones": [
+  "Neck",
+  "Head"
+ ],
+ "root_bone": "mott_var01:Hips (under RootNode)",
+ "bone_lengths": {
+  "mott_var01:Neck": 0.0752,
+  "mott_var01:LeftUpLeg": 0.4285,
+  "mott_var01:LeftLeg": 0.4534,
+  "mott_var01:LeftFoot": 0.1842,
+  "mott_var01:Hips": 0.1003,
+  "mott_var01:RightFoot": 0.1856,
+  "mott_var01:RightUpLeg": 0.4285,
+  "mott_var01:RightLeg": 0.4537,
+  "mott_var01:LeftForeArm": 0.2815,
+  "mott_var01:LeftHand": 0.0384,
+  "mott_var01:LeftHandThumb1": 0.0308,
+  "mott_var01:LeftArm": 0.2724,
+  "mott_var01:LeftShoulder": 0.134,
+  "mott_var01:Spine2": 0.1504,
+  "mott_var01:Spine1": 0.1337,
+  "mott_var01:Spine": 0.117,
+  "mott_var01:RightShoulder": 0.134,
+  "mott_var01:RightArm": 0.2724,
+  "mott_var01:RightForeArm": 0.2812,
+  "mott_var01:RightHand": 0.0393,
+  "mott_var01:RightHandThumb1": 0.0315,
+  "mott_var01:LeftHandMiddle2": 0.0307,
+  "mott_var01:LeftHandMiddle1": 0.0319,
+  "mott_var01:LeftHandPinky1": 0.0313,
+  "mott_var01:LeftHandIndex1": 0.0343,
+  "mott_var01:LeftHandRing1": 0.0293,
+  "mott_var01:LeftHandPinky2": 0.0259,
+  "mott_var01:LeftHandIndex2": 0.0334,
+  "mott_var01:LeftHandThumb2": 0.035,
+  "mott_var01:RightHandRing1": 0.0331,
+  "mott_var01:RightHandPinky1": 0.0299,
+  "mott_var01:RightHandMiddle1": 0.0371,
+  "mott_var01:RightHandThumb2": 0.0344,
+  "mott_var01:RightHandMiddle2": 0.0342,
+  "mott_var01:RightHandRing2": 0.0317,
+  "mott_var01:RightHandIndex1": 0.0334,
+  "mott_var01:RightHandIndex2": 0.031,
+  "mott_var01:RightHandPinky2": 0.024,
+  "mott_var01:LeftHandRing2": 0.028
+ },
+ "canonical_bone_map": {
+  "mott_var01:Neck": "neck",
+  "mott_var01:Head": "head",
+  "mott_var01:LeftUpLeg": "thigh_l",
+  "mott_var01:LeftLeg": "calf_l",
+  "mott_var01:LeftFoot": "foot_l",
+  "mott_var01:LeftToeBase": "toe_l",
+  "mott_var01:Hips": "hips",
+  "mott_var01:RightFoot": "foot_r",
+  "mott_var01:RightUpLeg": "thigh_r",
+  "mott_var01:RightLeg": "calf_r",
+  "mott_var01:RightToeBase": "toe_r",
+  "mott_var01:LeftForeArm": "lowerarm_l",
+  "mott_var01:LeftHand": "hand_l",
+  "mott_var01:LeftHandThumb1": "thumb_1_l",
+  "mott_var01:LeftArm": "upperarm_l",
+  "mott_var01:LeftShoulder": "clavicle_l",
+  "mott_var01:Spine2": "spine_03",
+  "mott_var01:Spine1": "spine_02",
+  "mott_var01:Spine": "spine_01",
+  "mott_var01:RightShoulder": "clavicle_r",
+  "mott_var01:RightArm": "upperarm_r",
+  "mott_var01:RightForeArm": "lowerarm_r",
+  "mott_var01:RightHand": "hand_r",
+  "mott_var01:RightHandThumb1": "thumb_1_r",
+  "mott_var01:LeftHandMiddle2": "middle_2_l",
+  "mott_var01:LeftHandMiddle3": "middle_3_l",
+  "mott_var01:LeftHandMiddle1": "middle_1_l",
+  "mott_var01:LeftHandPinky1": "pinky_1_l",
+  "mott_var01:LeftHandIndex1": "index_1_l",
+  "mott_var01:LeftHandRing1": "ring_1_l",
+  "mott_var01:LeftHandPinky2": "pinky_2_l",
+  "mott_var01:LeftHandIndex2": "index_2_l",
+  "mott_var01:LeftHandPinky3": "pinky_3_l",
+  "mott_var01:LeftHandThumb2": "thumb_2_l",
+  "mott_var01:LeftHandThumb3": "thumb_3_l",
+  "mott_var01:RightHandRing1": "ring_1_r",
+  "mott_var01:RightHandPinky1": "pinky_1_r",
+  "mott_var01:RightHandMiddle1": "middle_1_r",
+  "mott_var01:RightHandThumb2": "thumb_2_r",
+  "mott_var01:RightHandThumb3": "thumb_3_r",
+  "mott_var01:LeftHandIndex3": "index_3_l",
+  "mott_var01:RightHandMiddle2": "middle_2_r",
+  "mott_var01:RightHandRing2": "ring_2_r",
+  "mott_var01:RightHandIndex1": "index_1_r",
+  "mott_var01:RightHandIndex2": "index_2_r",
+  "mott_var01:RightHandIndex3": "index_3_r",
+  "mott_var01:RightHandMiddle3": "middle_3_r",
+  "mott_var01:RightHandRing3": "ring_3_r",
+  "mott_var01:RightHandPinky2": "pinky_2_r",
+  "mott_var01:RightHandPinky3": "pinky_3_r",
+  "mott_var01:LeftHandRing2": "ring_2_l",
+  "mott_var01:LeftHandRing3": "ring_3_l"
+ },
+ "joint_rest": {
+  "mott_var01:Neck": {
+   "idx": 6,
+   "parent": "mott_var01:Spine2",
+   "local_translation": [
+    0.0,
+    0.150399312376976,
+    1.84952924087156e-08
+   ],
+   "local_rotation": [
+    0.0533981844782829,
+    0.0,
+    0.0,
+    0.998573303222656
+   ],
+   "world_rotation": [
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "world_position": [
+    0.00014,
+    1.54634,
+    -0.02366
+   ],
+   "world_y_axis": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "world_x_axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "world_z_axis": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "mott_var01:Head": {
+   "idx": 7,
+   "parent": "mott_var01:Neck",
+   "local_translation": [
+    0.0,
+    0.0728961154818535,
+    0.0182955153286457
+   ],
+   "local_rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "world_rotation": [
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "world_position": [
+    0.00014,
+    1.61924,
+    -0.00537
+   ],
+   "world_y_axis": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "world_x_axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "world_z_axis": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "mott_var01:LeftUpLeg": {
+   "idx": 57,
+   "parent": "mott_var01:Hips",
+   "local_translation": [
+    0.0945296958088875,
+    -0.0553923025727272,
+    -0.00355694768950343
+   ],
+   "local_rotation": [
+    -0.000762439391110092,
+    -0.0188319366425276,
+    0.999003946781158,
+    -0.0404461845755577
+   ],
+   "world_rotation": [
+    -0.00076,
+    -0.01883,
+    0.999,
+    -0.04045
+   ],
+   "world_position": [
+    0.09467,
+    0.99248,
+    0.02624
+   ],
+   "world_y_axis": [
+    0.0808,
+    -0.996,
+    -0.0376
+   ],
+   "world_x_axis": [
+    -0.9967,
+    -0.0808,
+    -0.003
+   ],
+   "world_z_axis": [
+    0.0,
+    -0.0377,
+    0.9993
+   ]
+  },
+  "mott_var01:LeftLeg": {
+   "idx": 58,
+   "parent": "mott_var01:LeftUpLeg",
+   "local_translation": [
+    -1.22725873907825e-09,
+    0.428535878658295,
+    6.89784951379835e-10
+   ],
+   "local_rotation": [
+    -0.0291166938841343,
+    0.000379271194105968,
+    -0.0130192721262574,
+    0.999491155147552
+   ],
+   "world_rotation": [
+    0.00028,
+    -0.04794,
+    0.99847,
+    -0.02743
+   ],
+   "world_position": [
+    0.12932,
+    0.56565,
+    0.01015
+   ],
+   "world_y_axis": [
+    0.0548,
+    -0.9939,
+    -0.0957
+   ],
+   "world_x_axis": [
+    -0.9985,
+    -0.0548,
+    -0.0021
+   ],
+   "world_z_axis": [
+    0.0032,
+    -0.0957,
+    0.9954
+   ]
+  },
+  "mott_var01:LeftFoot": {
+   "idx": 59,
+   "parent": "mott_var01:LeftLeg",
+   "local_translation": [
+    1.87646076454939e-09,
+    0.453376829624176,
+    2.48029463634225e-09
+   ],
+   "local_rotation": [
+    0.489383280277252,
+    0.00406817346811295,
+    -0.0022829903755337,
+    0.872056305408478
+   ],
+   "world_rotation": [
+    -0.01713,
+    0.44672,
+    0.89425,
+    -0.02159
+   ],
+   "world_position": [
+    0.15414,
+    0.11504,
+    -0.03326
+   ],
+   "world_y_axis": [
+    0.0233,
+    -0.5999,
+    0.7997
+   ],
+   "world_x_axis": [
+    -0.9985,
+    -0.0539,
+    -0.0114
+   ],
+   "world_z_axis": [
+    -0.0499,
+    0.7982,
+    0.6003
+   ]
+  },
+  "mott_var01:LeftToeBase": {
+   "idx": 60,
+   "parent": "mott_var01:LeftFoot",
+   "local_translation": [
+    -3.02698588416916e-10,
+    0.184167116880417,
+    3.64178953660144e-09
+   ],
+   "local_rotation": [
+    0.319060117006302,
+    -0.0886512622237206,
+    0.0299915336072445,
+    0.943102359771729
+   ],
+   "world_rotation": [
+    0.06963,
+    0.70905,
+    0.70171,
+    -0.00211
+   ],
+   "world_position": [
+    0.15843,
+    0.00455,
+    0.11402
+   ],
+   "world_y_axis": [
+    0.1017,
+    0.0055,
+    0.9948
+   ],
+   "world_x_axis": [
+    -0.9903,
+    0.0958,
+    0.1007
+   ],
+   "world_z_axis": [
+    0.0947,
+    0.9954,
+    -0.0152
+   ]
+  },
+  "mott_var01:Hips": {
+   "idx": 2,
+   "parent": "RootNode",
+   "local_translation": [
+    0.000144004821777344,
+    1.04787170886993,
+    0.0298019405454397
+   ],
+   "local_rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "world_rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "world_position": [
+    0.00014,
+    1.04787,
+    0.0298
+   ],
+   "world_y_axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "world_x_axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "world_z_axis": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "mott_var01:RightFoot": {
+   "idx": 64,
+   "parent": "mott_var01:RightLeg",
+   "local_translation": [
+    -1.44757161812947e-09,
+    0.453684866428375,
+    2.4895077110898e-09
+   ],
+   "local_rotation": [
+    0.494927883148193,
+    -0.00401790998876095,
+    0.00228855409659445,
+    0.868921756744385
+   ],
+   "world_rotation": [
+    0.0171,
+    0.44935,
+    0.89293,
+    0.02155
+   ],
+   "world_position": [
+    -0.15385,
+    0.11504,
+    -0.03421
+   ],
+   "world_y_axis": [
+    -0.0231,
+    -0.5952,
+    0.8032
+   ],
+   "world_x_axis": [
+    -0.9985,
+    0.0539,
+    0.0112
+   ],
+   "world_z_axis": [
+    0.0499,
+    0.8017,
+    0.5956
+   ]
+  },
+  "mott_var01:RightUpLeg": {
+   "idx": 62,
+   "parent": "mott_var01:Hips",
+   "local_translation": [
+    -0.0945296958088875,
+    -0.0553923025727272,
+    -0.00212319847196341
+   ],
+   "local_rotation": [
+    0.000727388251107186,
+    -0.017965042963624,
+    0.999019801616669,
+    0.0404494032263756
+   ],
+   "world_rotation": [
+    0.00073,
+    -0.01797,
+    0.99902,
+    0.04045
+   ],
+   "world_position": [
+    -0.09439,
+    0.99248,
+    0.02768
+   ],
+   "world_y_axis": [
+    -0.0808,
+    -0.9961,
+    -0.0358
+   ],
+   "world_x_axis": [
+    -0.9967,
+    0.0808,
+    0.0029
+   ],
+   "world_z_axis": [
+    -0.0,
+    -0.036,
+    0.9994
+   ]
+  },
+  "mott_var01:RightLeg": {
+   "idx": 63,
+   "parent": "mott_var01:RightUpLeg",
+   "local_translation": [
+    -1.57493573738066e-10,
+    0.428508639335632,
+    8.21653189930771e-10
+   ],
+   "local_rotation": [
+    -0.0334092602133751,
+    -0.000435403460869566,
+    0.0130240367725492,
+    0.999356806278229
+   ],
+   "world_rotation": [
+    -0.00042,
+    -0.05136,
+    0.9983,
+    0.02743
+   ],
+   "world_position": [
+    -0.12903,
+    0.56565,
+    0.01232
+   ],
+   "world_y_axis": [
+    -0.0547,
+    -0.9932,
+    -0.1026
+   ],
+   "world_x_axis": [
+    -0.9985,
+    0.0548,
+    0.002
+   ],
+   "world_z_axis": [
+    -0.0037,
+    -0.1025,
+    0.9947
+   ]
+  },
+  "mott_var01:RightToeBase": {
+   "idx": 65,
+   "parent": "mott_var01:RightFoot",
+   "local_translation": [
+    2.44618575395705e-10,
+    0.185632258653641,
+    8.26389268127059e-09
+   ],
+   "local_rotation": [
+    0.316300928592682,
+    0.0893890336155891,
+    -0.029952272772789,
+    0.943963050842285
+   ],
+   "world_rotation": [
+    -0.07032,
+    0.70905,
+    0.70165,
+    0.00151
+   ],
+   "world_position": [
+    -0.15815,
+    0.00455,
+    0.11489
+   ],
+   "world_y_axis": [
+    -0.1018,
+    0.0055,
+    0.9948
+   ],
+   "world_x_axis": [
+    -0.9901,
+    -0.0976,
+    -0.1008
+   ],
+   "world_z_axis": [
+    -0.0965,
+    0.9952,
+    -0.0154
+   ]
+  },
+  "mott_var01:LeftForeArm": {
+   "idx": 11,
+   "parent": "mott_var01:LeftArm",
+   "local_translation": [
+    5.66925083267389e-11,
+    0.272383123636246,
+    -3.48167983332814e-09
+   ],
+   "local_rotation": [
+    0.00683596963062882,
+    0.000701088458299637,
+    0.102020300924778,
+    0.994758605957031
+   ],
+   "world_rotation": [
+    -0.6968,
+    -0.17314,
+    0.63165,
+    -0.29243
+   ],
+   "world_position": [
+    0.35577,
+    1.25201,
+    -0.02754
+   ],
+   "world_y_axis": [
+    0.6107,
+    -0.769,
+    0.1888
+   ],
+   "world_x_axis": [
+    0.1421,
+    -0.1281,
+    -0.9815
+   ],
+   "world_z_axis": [
+    -0.779,
+    -0.6263,
+    -0.031
+   ]
+  },
+  "mott_var01:LeftHand": {
+   "idx": 12,
+   "parent": "mott_var01:LeftForeArm",
+   "local_translation": [
+    1.05820696649772e-09,
+    0.281457543373108,
+    7.02988911527314e-09
+   ],
+   "local_rotation": [
+    0.0328712202608585,
+    -0.0437729731202126,
+    -0.0429389774799347,
+    0.997576892375946
+   ],
+   "world_rotation": [
+    -0.66964,
+    -0.16908,
+    0.67887,
+    -0.24927
+   ],
+   "world_position": [
+    0.52766,
+    1.03556,
+    0.0256
+   ],
+   "world_y_axis": [
+    0.5649,
+    -0.8186,
+    0.1043
+   ],
+   "world_x_axis": [
+    0.0211,
+    -0.112,
+    -0.9935
+   ],
+   "world_z_axis": [
+    -0.8249,
+    -0.5634,
+    0.046
+   ]
+  },
+  "mott_var01:LeftHandThumb1": {
+   "idx": 13,
+   "parent": "mott_var01:LeftHand",
+   "local_translation": [
+    -0.0209086947143078,
+    0.0246063005179167,
+    0.0208624713122845
+   ],
+   "local_rotation": [
+    0.28527769446373,
+    0.0611649714410305,
+    0.200519427657127,
+    0.935236573219299
+   ],
+   "world_rotation": [
+    -0.77281,
+    0.15457,
+    0.59219,
+    -0.16788
+   ],
+   "world_position": [
+    0.52391,
+    1.00601,
+    0.0499
+   ],
+   "world_y_axis": [
+    -0.0401,
+    -0.8958,
+    0.4425
+   ],
+   "world_x_axis": [
+    0.2508,
+    -0.4377,
+    -0.8634
+   ],
+   "world_z_axis": [
+    -0.9672,
+    -0.0764,
+    -0.2422
+   ]
+  },
+  "mott_var01:LeftArm": {
+   "idx": 10,
+   "parent": "mott_var01:LeftShoulder",
+   "local_translation": [
+    1.92109286811792e-10,
+    0.133979365229607,
+    1.62899793654248e-09
+   ],
+   "local_rotation": [
+    0.219967618584633,
+    0.0728097483515739,
+    -0.0164661891758442,
+    0.972646832466125
+   ],
+   "world_rotation": [
+    -0.67304,
+    -0.24743,
+    0.65748,
+    -0.23134
+   ],
+   "world_position": [
+    0.18219,
+    1.46188,
+    -0.02374
+   ],
+   "world_y_axis": [
+    0.6373,
+    -0.7705,
+    -0.014
+   ],
+   "world_x_axis": [
+    0.013,
+    0.0289,
+    -0.9995
+   ],
+   "world_z_axis": [
+    -0.7705,
+    -0.6368,
+    -0.0284
+   ]
+  },
+  "mott_var01:LeftShoulder": {
+   "idx": 9,
+   "parent": "mott_var01:Spine2",
+   "local_translation": [
+    0.0605481564998627,
+    0.122577302157879,
+    -0.00300969183444977
+   ],
+   "local_rotation": [
+    -0.580606639385223,
+    -0.39050766825676,
+    0.610280275344849,
+    -0.371426582336426
+   ],
+   "world_rotation": [
+    -0.55994,
+    -0.35736,
+    0.63026,
+    -0.4019
+   ],
+   "world_position": [
+    0.06069,
+    1.51836,
+    -0.02369
+   ],
+   "world_y_axis": [
+    0.9068,
+    -0.4215,
+    -0.0004
+   ],
+   "world_x_axis": [
+    -0.0499,
+    -0.1064,
+    -0.9931
+   ],
+   "world_z_axis": [
+    -0.4186,
+    -0.9005,
+    0.1175
+   ]
+  },
+  "mott_var01:Spine2": {
+   "idx": 5,
+   "parent": "mott_var01:Spine1",
+   "local_translation": [
+    0.0,
+    0.133688181638718,
+    -2.2076704353502e-10
+   ],
+   "local_rotation": [
+    6.93889390390723e-18,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "world_rotation": [
+    -0.0534,
+    0.0,
+    0.0,
+    0.99857
+   ],
+   "world_position": [
+    0.00014,
+    1.3968,
+    -0.00762
+   ],
+   "world_y_axis": [
+    0.0,
+    0.9943,
+    -0.1066
+   ],
+   "world_x_axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "world_z_axis": [
+    0.0,
+    0.1066,
+    0.9943
+   ]
+  },
+  "mott_var01:Spine1": {
+   "idx": 4,
+   "parent": "mott_var01:Spine",
+   "local_translation": [
+    0.0,
+    0.116977281868458,
+    -1.12703284205207e-10
+   ],
+   "local_rotation": [
+    -8.4667249211634e-08,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "world_rotation": [
+    -0.0534,
+    0.0,
+    0.0,
+    0.99857
+   ],
+   "world_position": [
+    0.00014,
+    1.26388,
+    0.00663
+   ],
+   "world_y_axis": [
+    0.0,
+    0.9943,
+    -0.1066
+   ],
+   "world_x_axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "world_z_axis": [
+    0.0,
+    0.1066,
+    0.9943
+   ]
+  },
+  "mott_var01:Spine": {
+   "idx": 3,
+   "parent": "mott_var01:Hips",
+   "local_translation": [
+    0.0,
+    0.0996943637728691,
+    -0.0106927789747715
+   ],
+   "local_rotation": [
+    -0.0533981025218964,
+    -0.0,
+    0.0,
+    0.998573303222656
+   ],
+   "world_rotation": [
+    -0.0534,
+    0.0,
+    0.0,
+    0.99857
+   ],
+   "world_position": [
+    0.00014,
+    1.14757,
+    0.01911
+   ],
+   "world_y_axis": [
+    0.0,
+    0.9943,
+    -0.1066
+   ],
+   "world_x_axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "world_z_axis": [
+    0.0,
+    0.1066,
+    0.9943
+   ]
+  },
+  "mott_var01:RightShoulder": {
+   "idx": 33,
+   "parent": "mott_var01:Spine2",
+   "local_translation": [
+    -0.0605481564998627,
+    0.122571863234043,
+    -0.00295898970216513
+   ],
+   "local_rotation": [
+    0.580877661705017,
+    -0.390325933694839,
+    0.61005562543869,
+    0.371562898159027
+   ],
+   "world_rotation": [
+    0.56021,
+    -0.35719,
+    0.63003,
+    0.40205
+   ],
+   "world_position": [
+    -0.0604,
+    1.51836,
+    -0.02364
+   ],
+   "world_y_axis": [
+    -0.9068,
+    -0.4215,
+    0.0004
+   ],
+   "world_x_axis": [
+    -0.049,
+    0.1064,
+    0.9931
+   ],
+   "world_z_axis": [
+    0.4187,
+    -0.9005,
+    0.1172
+   ]
+  },
+  "mott_var01:RightArm": {
+   "idx": 34,
+   "parent": "mott_var01:RightShoulder",
+   "local_translation": [
+    -1.92812252275409e-10,
+    0.133979365229607,
+    1.62891433674872e-09
+   ],
+   "local_rotation": [
+    0.219982907176018,
+    -0.0706237405538559,
+    0.0159701984375715,
+    0.972812831401825
+   ],
+   "world_rotation": [
+    0.67221,
+    -0.24623,
+    0.65833,
+    0.2326
+   ],
+   "world_position": [
+    -0.1819,
+    1.46188,
+    -0.02359
+   ],
+   "world_y_axis": [
+    -0.6373,
+    -0.7705,
+    -0.0115
+   ],
+   "world_x_axis": [
+    0.0119,
+    -0.0248,
+    0.9996
+   ],
+   "world_z_axis": [
+    0.7705,
+    -0.6369,
+    -0.025
+   ]
+  },
+  "mott_var01:RightForeArm": {
+   "idx": 35,
+   "parent": "mott_var01:RightArm",
+   "local_translation": [
+    -1.5519308060874e-10,
+    0.272374540567398,
+    1.35404520928972e-09
+   ],
+   "local_rotation": [
+    0.0072854389436543,
+    -0.000719068280886859,
+    -0.0982193127274513,
+    0.995137870311737
+   ],
+   "world_rotation": [
+    0.6953,
+    -0.17438,
+    0.6336,
+    0.29105
+   ],
+   "world_position": [
+    -0.35548,
+    1.25201,
+    -0.02672
+   ],
+   "world_y_axis": [
+    -0.6113,
+    -0.7698,
+    0.1838
+   ],
+   "world_x_axis": [
+    0.1363,
+    0.1263,
+    0.9826
+   ],
+   "world_z_axis": [
+    0.7796,
+    -0.6257,
+    -0.0277
+   ]
+  },
+  "mott_var01:RightHand": {
+   "idx": 36,
+   "parent": "mott_var01:RightForeArm",
+   "local_translation": [
+    -2.54254062248549e-10,
+    0.281184256076813,
+    1.55526891365554e-09
+   ],
+   "local_rotation": [
+    0.0354794152081013,
+    0.0550754331052303,
+    0.0387942343950272,
+    0.997097253799438
+   ],
+   "world_rotation": [
+    0.66194,
+    -0.16234,
+    0.68753,
+    0.25056
+   ],
+   "world_position": [
+    -0.52737,
+    1.03556,
+    0.02496
+   ],
+   "world_y_axis": [
+    -0.5595,
+    -0.8217,
+    0.1085
+   ],
+   "world_x_axis": [
+    0.0019,
+    0.1296,
+    0.9916
+   ],
+   "world_z_axis": [
+    0.8289,
+    -0.5549,
+    0.071
+   ]
+  },
+  "mott_var01:RightHandThumb1": {
+   "idx": 37,
+   "parent": "mott_var01:RightHand",
+   "local_translation": [
+    0.020274855196476,
+    0.0255134962499142,
+    0.0220296550542116
+   ],
+   "local_rotation": [
+    0.296566665172577,
+    -0.0578004419803619,
+    -0.18235819041729,
+    0.935656368732452
+   ],
+   "world_rotation": [
+    0.763,
+    0.15824,
+    0.60748,
+    0.15412
+   ],
+   "world_position": [
+    -0.52334,
+    1.005,
+    0.04939
+   ],
+   "world_y_axis": [
+    0.0542,
+    -0.9024,
+    0.4274
+   ],
+   "world_x_axis": [
+    0.2119,
+    0.4287,
+    0.8782
+   ],
+   "world_z_axis": [
+    0.9758,
+    -0.0429,
+    -0.2144
+   ]
+  },
+  "mott_var01:LeftHandMiddle2": {
+   "idx": 22,
+   "parent": "mott_var01:LeftHandMiddle1",
+   "local_translation": [
+    9.67754658631748e-06,
+    0.0318963751196861,
+    -7.10918879320843e-10
+   ],
+   "local_rotation": [
+    0.0230787582695484,
+    2.09712784594854e-17,
+    6.45662237778013e-18,
+    0.999733626842499
+   ],
+   "world_rotation": [
+    -0.66727,
+    -0.17318,
+    0.67424,
+    -0.26489
+   ],
+   "world_position": [
+    0.60726,
+    0.92479,
+    0.05132
+   ],
+   "world_y_axis": [
+    0.5883,
+    -0.7997,
+    0.12
+   ],
+   "world_x_axis": [
+    0.0308,
+    -0.1261,
+    -0.9915
+   ],
+   "world_z_axis": [
+    -0.808,
+    -0.587,
+    0.0495
+   ]
+  },
+  "mott_var01:LeftHandMiddle3": {
+   "idx": 23,
+   "parent": "mott_var01:LeftHandMiddle2",
+   "local_translation": [
+    -9.63450361268769e-07,
+    0.0307378135621548,
+    7.94927068614726e-10
+   ],
+   "local_rotation": [
+    0.023702209815383,
+    1.40383567996008e-17,
+    6.60801007835744e-18,
+    0.999719083309174
+   ],
+   "world_rotation": [
+    -0.67336,
+    -0.15715,
+    0.67816,
+    -0.249
+   ],
+   "world_position": [
+    0.62534,
+    0.90021,
+    0.055
+   ],
+   "world_y_axis": [
+    0.5494,
+    -0.8266,
+    0.1222
+   ],
+   "world_x_axis": [
+    0.0308,
+    -0.1261,
+    -0.9915
+   ],
+   "world_z_axis": [
+    -0.835,
+    -0.5485,
+    0.0438
+   ]
+  },
+  "mott_var01:LeftHandMiddle1": {
+   "idx": 21,
+   "parent": "mott_var01:LeftHand",
+   "local_translation": [
+    -0.0109265297651291,
+    0.106520719826221,
+    0.00033094416721724
+   ],
+   "local_rotation": [
+    -0.0376892499625683,
+    -0.000324275519233197,
+    0.00859755836427212,
+    0.999252498149872
+   ],
+   "world_rotation": [
+    -0.66097,
+    -0.1887,
+    0.67006,
+    -0.28022
+   ],
+   "world_position": [
+    0.58732,
+    0.94941,
+    0.04758
+   ],
+   "world_y_axis": [
+    0.625,
+    -0.7717,
+    0.1176
+   ],
+   "world_x_axis": [
+    0.0308,
+    -0.1261,
+    -0.9915
+   ],
+   "world_z_axis": [
+    -0.78,
+    -0.6233,
+    0.055
+   ]
+  },
+  "mott_var01:LeftHandPinky1": {
+   "idx": 29,
+   "parent": "mott_var01:LeftHand",
+   "local_translation": [
+    0.0342023149132729,
+    0.0859637334942818,
+    0.00203830190002918
+   ],
+   "local_rotation": [
+    -0.0235761757940054,
+    9.51317633735016e-05,
+    -0.00403389846906066,
+    0.999713897705078
+   ],
+   "world_rotation": [
+    -0.66295,
+    -0.18776,
+    0.67563,
+    -0.26223
+   ],
+   "world_position": [
+    0.57526,
+    0.96022,
+    0.00068
+   ],
+   "world_y_axis": [
+    0.6033,
+    -0.792,
+    0.094
+   ],
+   "world_x_axis": [
+    0.0165,
+    -0.1054,
+    -0.9943
+   ],
+   "world_z_axis": [
+    -0.7973,
+    -0.6014,
+    0.0505
+   ]
+  },
+  "mott_var01:LeftHandIndex1": {
+   "idx": 17,
+   "parent": "mott_var01:LeftHand",
+   "local_translation": [
+    -0.0347294546663761,
+    0.088430680334568,
+    0.00232626753859222
+   ],
+   "local_rotation": [
+    -0.0396095030009747,
+    -0.00276618427596986,
+    0.0696118921041489,
+    0.99678361415863
+   ],
+   "world_rotation": [
+    -0.6675,
+    -0.14812,
+    0.65449,
+    -0.32272
+   ],
+   "world_position": [
+    0.57496,
+    0.96575,
+    0.06943
+   ],
+   "world_y_axis": [
+    0.6202,
+    -0.7478,
+    0.2369
+   ],
+   "world_x_axis": [
+    0.0994,
+    -0.2247,
+    -0.9693
+   ],
+   "world_z_axis": [
+    -0.7781,
+    -0.6247,
+    0.065
+   ]
+  },
+  "mott_var01:LeftHandRing1": {
+   "idx": 25,
+   "parent": "mott_var01:LeftHand",
+   "local_translation": [
+    0.0114536648616195,
+    0.107819937169552,
+    0.000485527882119641
+   ],
+   "local_rotation": [
+    -0.0420152768492699,
+    0.000134024739963934,
+    -0.00318699888885021,
+    0.999111890792847
+   ],
+   "world_rotation": [
+    -0.65812,
+    -0.19962,
+    0.67187,
+    -0.275
+   ],
+   "world_position": [
+    0.5884,
+    0.94575,
+    0.02548
+   ],
+   "world_y_axis": [
+    0.6323,
+    -0.7691,
+    0.0937
+   ],
+   "world_x_axis": [
+    0.0175,
+    -0.1068,
+    -0.9941
+   ],
+   "world_z_axis": [
+    -0.7746,
+    -0.6302,
+    0.0541
+   ]
+  },
+  "mott_var01:LeftHandPinky2": {
+   "idx": 30,
+   "parent": "mott_var01:LeftHandPinky1",
+   "local_translation": [
+    2.05725264095236e-05,
+    0.0312755778431892,
+    -5.19746634619622e-10
+   ],
+   "local_rotation": [
+    0.0371782965958118,
+    6.93409666994473e-18,
+    -2.57976255606334e-19,
+    0.99930864572525
+   ],
+   "world_rotation": [
+    -0.67224,
+    -0.16251,
+    0.68214,
+    -0.23741
+   ],
+   "world_position": [
+    0.59412,
+    0.93544,
+    0.00359
+   ],
+   "world_y_axis": [
+    0.5424,
+    -0.8345,
+    0.0975
+   ],
+   "world_x_axis": [
+    0.0165,
+    -0.1054,
+    -0.9943
+   ],
+   "world_z_axis": [
+    -0.84,
+    -0.5409,
+    0.0434
+   ]
+  },
+  "mott_var01:LeftHandIndex2": {
+   "idx": 18,
+   "parent": "mott_var01:LeftHandIndex1",
+   "local_translation": [
+    1.23985910249758e-05,
+    0.0342940837144852,
+    5.58357415858524e-10
+   ],
+   "local_rotation": [
+    0.0489249192178249,
+    -1.31821992230094e-17,
+    1.45401377940653e-17,
+    0.998802483081818
+   ],
+   "world_rotation": [
+    -0.68249,
+    -0.11592,
+    0.66095,
+    -0.28968
+   ],
+   "world_position": [
+    0.59623,
+    0.94011,
+    0.07754
+   ],
+   "world_y_axis": [
+    0.5412,
+    -0.8053,
+    0.2422
+   ],
+   "world_x_axis": [
+    0.0994,
+    -0.2247,
+    -0.9693
+   ],
+   "world_z_axis": [
+    -0.835,
+    -0.5486,
+    0.0415
+   ]
+  },
+  "mott_var01:LeftHandPinky3": {
+   "idx": 31,
+   "parent": "mott_var01:LeftHandPinky2",
+   "local_translation": [
+    -3.09072970594571e-06,
+    0.0259001012891531,
+    -3.44302281130027e-10
+   ],
+   "local_rotation": [
+    0.0201145503669977,
+    3.60831775550177e-18,
+    6.86770384525877e-18,
+    0.999797701835632
+   ],
+   "world_rotation": [
+    -0.67688,
+    -0.14876,
+    0.68527,
+    -0.22384
+   ],
+   "world_position": [
+    0.60817,
+    0.91383,
+    0.00612
+   ],
+   "world_y_axis": [
+    0.5082,
+    -0.8555,
+    0.0991
+   ],
+   "world_x_axis": [
+    0.0165,
+    -0.1054,
+    -0.9943
+   ],
+   "world_z_axis": [
+    -0.8611,
+    -0.5069,
+    0.0394
+   ]
+  },
+  "mott_var01:LeftHandThumb2": {
+   "idx": 14,
+   "parent": "mott_var01:LeftHandThumb1",
+   "local_translation": [
+    -0.00718651711940765,
+    0.0299032106995583,
+    1.82921403718561e-11
+   ],
+   "local_rotation": [
+    0.046732772141695,
+    -1.38626255871864e-17,
+    6.48547495453386e-19,
+    0.998907446861267
+   ],
+   "world_rotation": [
+    -0.77981,
+    0.18207,
+    0.58432,
+    -0.13158
+   ],
+   "world_position": [
+    0.5209,
+    0.98236,
+    0.06933
+   ],
+   "world_y_axis": [
+    -0.1302,
+    -0.8991,
+    0.418
+   ],
+   "world_x_axis": [
+    0.2508,
+    -0.4377,
+    -0.8634
+   ],
+   "world_z_axis": [
+    -0.9592,
+    0.0076,
+    -0.2825
+   ]
+  },
+  "mott_var01:LeftHandThumb3": {
+   "idx": 15,
+   "parent": "mott_var01:LeftHandThumb2",
+   "local_translation": [
+    0.00239534443244338,
+    0.03487553820014,
+    -7.14782538713266e-11
+   ],
+   "local_rotation": [
+    -0.0813665613532066,
+    -0.0,
+    0.0,
+    0.99668425321579
+   ],
+   "world_rotation": [
+    -0.76652,
+    0.13393,
+    0.5972,
+    -0.1946
+   ],
+   "world_position": [
+    0.51696,
+    0.94996,
+    0.08184
+   ],
+   "world_y_axis": [
+    0.0271,
+    -0.8884,
+    0.4583
+   ],
+   "world_x_axis": [
+    0.2508,
+    -0.4377,
+    -0.8634
+   ],
+   "world_z_axis": [
+    -0.9677,
+    -0.1384,
+    -0.211
+   ]
+  },
+  "mott_var01:RightHandRing1": {
+   "idx": 49,
+   "parent": "mott_var01:RightHand",
+   "local_translation": [
+    -0.0112732844427228,
+    0.0972843840718269,
+    0.000259680789895356
+   ],
+   "local_rotation": [
+    -0.0547650530934334,
+    -0.000520117639098316,
+    0.00948261935263872,
+    0.998454093933105
+   ],
+   "world_rotation": [
+    0.64602,
+    -0.20614,
+    0.67961,
+    0.27982
+   ],
+   "world_position": [
+    -0.5816,
+    0.95401,
+    0.02435
+   ],
+   "world_y_axis": [
+    -0.6467,
+    -0.7584,
+    0.0813
+   ],
+   "world_x_axis": [
+    -0.0087,
+    0.114,
+    0.9934
+   ],
+   "world_z_axis": [
+    0.7627,
+    -0.6417,
+    0.0803
+   ]
+  },
+  "mott_var01:RightHandPinky1": {
+   "idx": 53,
+   "parent": "mott_var01:RightHand",
+   "local_translation": [
+    -0.0337798334658146,
+    0.0911543071269989,
+    0.00311545096337795
+   ],
+   "local_rotation": [
+    -0.0647900402545929,
+    -0.000670034321956336,
+    0.0103193446993828,
+    0.997845351696014
+   ],
+   "world_rotation": [
+    0.64307,
+    -0.21353,
+    0.67767,
+    0.28571
+   ],
+   "world_position": [
+    -0.57585,
+    0.95455,
+    0.00157
+   ],
+   "world_y_axis": [
+    -0.6619,
+    -0.7456,
+    0.0781
+   ],
+   "world_x_axis": [
+    -0.0097,
+    0.1126,
+    0.9936
+   ],
+   "world_z_axis": [
+    0.7496,
+    -0.6569,
+    0.0817
+   ]
+  },
+  "mott_var01:RightHandMiddle1": {
+   "idx": 45,
+   "parent": "mott_var01:RightHand",
+   "local_translation": [
+    0.00881871487945318,
+    0.0942501500248909,
+    0.000250859797233716
+   ],
+   "local_rotation": [
+    -0.0349950604140759,
+    0.00117596494965255,
+    -0.0335643328726292,
+    0.99882298707962
+   ],
+   "world_rotation": [
+    0.65704,
+    -0.16369,
+    0.67341,
+    0.2967
+   ],
+   "world_position": [
+    -0.57987,
+    0.95912,
+    0.04394
+   ],
+   "world_y_axis": [
+    -0.6147,
+    -0.7703,
+    0.1694
+   ],
+   "world_x_axis": [
+    0.0395,
+    0.1845,
+    0.982
+   ],
+   "world_z_axis": [
+    0.7878,
+    -0.6103,
+    0.083
+   ]
+  },
+  "mott_var01:RightHandThumb2": {
+   "idx": 38,
+   "parent": "mott_var01:RightHandThumb1",
+   "local_translation": [
+    0.00736784422770143,
+    0.0305939838290215,
+    -2.14634851558593e-10
+   ],
+   "local_rotation": [
+    0.0268284864723682,
+    1.38727924640952e-17,
+    -3.72320042468347e-19,
+    0.999640047550201
+   ],
+   "world_rotation": [
+    0.76686,
+    0.17448,
+    0.60302,
+    0.1336
+   ],
+   "world_position": [
+    -0.52012,
+    0.98055,
+    0.06894
+   ],
+   "world_y_axis": [
+    0.1065,
+    -0.9034,
+    0.4153
+   ],
+   "world_x_axis": [
+    0.2119,
+    0.4287,
+    0.8782
+   ],
+   "world_z_axis": [
+    0.9715,
+    0.0055,
+    -0.237
+   ]
+  },
+  "mott_var01:RightHandThumb3": {
+   "idx": 39,
+   "parent": "mott_var01:RightHandThumb2",
+   "local_translation": [
+    -0.00139609526377171,
+    0.0343919284641743,
+    4.06109278150435e-11
+   ],
+   "local_rotation": [
+    -0.0515017695724964,
+    -1.42946125970812e-18,
+    2.77187412629519e-17,
+    0.998672902584076
+   ],
+   "world_rotation": [
+    0.75897,
+    0.14319,
+    0.6112,
+    0.17291
+   ],
+   "world_position": [
+    -0.51676,
+    0.94888,
+    0.082
+   ],
+   "world_y_axis": [
+    0.006,
+    -0.8992,
+    0.4375
+   ],
+   "world_x_axis": [
+    0.2119,
+    0.4287,
+    0.8782
+   ],
+   "world_z_axis": [
+    0.9773,
+    -0.0874,
+    -0.1931
+   ]
+  },
+  "mott_var01:LeftHandIndex3": {
+   "idx": 19,
+   "parent": "mott_var01:LeftHandIndex2",
+   "local_translation": [
+    -5.67812639928889e-06,
+    0.0333969220519066,
+    -9.05079233781692e-10
+   ],
+   "local_rotation": [
+    0.0165610648691654,
+    2.29830944125728e-19,
+    1.3875884465225e-17,
+    0.999862849712372
+   ],
+   "world_rotation": [
+    -0.68719,
+    -0.10496,
+    0.66278,
+    -0.27833
+   ],
+   "world_position": [
+    0.6143,
+    0.91321,
+    0.08564
+   ],
+   "world_y_axis": [
+    0.5132,
+    -0.823,
+    0.2434
+   ],
+   "world_x_axis": [
+    0.0994,
+    -0.2247,
+    -0.9693
+   ],
+   "world_z_axis": [
+    -0.8525,
+    -0.5217,
+    0.0335
+   ]
+  },
+  "mott_var01:RightHandMiddle2": {
+   "idx": 46,
+   "parent": "mott_var01:RightHandMiddle1",
+   "local_translation": [
+    4.39383038610686e-05,
+    0.0371138677000999,
+    -9.35223426479226e-11
+   ],
+   "local_rotation": [
+    0.018187690526247,
+    6.93774619080731e-18,
+    -1.26202454918727e-19,
+    0.999834597110748
+   ],
+   "world_rotation": [
+    0.66232,
+    -0.15142,
+    0.67627,
+    0.2847
+   ],
+   "world_position": [
+    -0.60268,
+    0.93053,
+    0.05027
+   ],
+   "world_y_axis": [
+    -0.5856,
+    -0.792,
+    0.1723
+   ],
+   "world_x_axis": [
+    0.0395,
+    0.1845,
+    0.982
+   ],
+   "world_z_axis": [
+    0.8096,
+    -0.5819,
+    0.0768
+   ]
+  },
+  "mott_var01:RightHandRing2": {
+   "idx": 50,
+   "parent": "mott_var01:RightHandRing1",
+   "local_translation": [
+    3.25831861118786e-05,
+    0.0330618061125278,
+    9.02355412613076e-10
+   ],
+   "local_rotation": [
+    0.0715482980012894,
+    6.92111034791795e-18,
+    -4.96466048836085e-19,
+    0.997437119483948
+   ],
+   "world_rotation": [
+    0.66438,
+    -0.15699,
+    0.69262,
+    0.23288
+   ],
+   "world_position": [
+    -0.60298,
+    0.92894,
+    0.02707
+   ],
+   "world_y_axis": [
+    -0.5312,
+    -0.8422,
+    0.092
+   ],
+   "world_x_axis": [
+    -0.0087,
+    0.114,
+    0.9934
+   ],
+   "world_z_axis": [
+    0.8472,
+    -0.5269,
+    0.0679
+   ]
+  },
+  "mott_var01:RightHandIndex1": {
+   "idx": 41,
+   "parent": "mott_var01:RightHand",
+   "local_translation": [
+    0.0362344011664391,
+    0.094649039208889,
+    0.00185763090848923
+   ],
+   "local_rotation": [
+    -0.0331060402095318,
+    0.00253435526974499,
+    -0.0762874484062195,
+    0.99653285741806
+   ],
+   "world_rotation": [
+    0.662,
+    -0.1334,
+    0.66233,
+    0.32447
+   ],
+   "world_position": [
+    -0.57871,
+    0.96145,
+    0.07129
+   ],
+   "world_y_axis": [
+    -0.6064,
+    -0.7538,
+    0.2529
+   ],
+   "world_x_axis": [
+    0.087,
+    0.2532,
+    0.9635
+   ],
+   "world_z_axis": [
+    0.7904,
+    -0.6063,
+    0.0879
+   ]
+  },
+  "mott_var01:RightHandIndex2": {
+   "idx": 42,
+   "parent": "mott_var01:RightHandIndex1",
+   "local_translation": [
+    3.97394724132027e-05,
+    0.0333503745496273,
+    1.06619246764694e-09
+   ],
+   "local_rotation": [
+    0.0480275750160217,
+    4.26482040200245e-18,
+    -5.57803488898071e-17,
+    0.998845994472504
+   ],
+   "world_rotation": [
+    0.67681,
+    -0.10144,
+    0.66798,
+    0.2923
+   ],
+   "world_position": [
+    -0.59893,
+    0.93632,
+    0.07976
+   ],
+   "world_y_axis": [
+    -0.5278,
+    -0.8085,
+    0.2602
+   ],
+   "world_x_axis": [
+    0.087,
+    0.2532,
+    0.9635
+   ],
+   "world_z_axis": [
+    0.8449,
+    -0.5312,
+    0.0633
+   ]
+  },
+  "mott_var01:RightHandIndex3": {
+   "idx": 43,
+   "parent": "mott_var01:RightHandIndex2",
+   "local_translation": [
+    -1.22310812002979e-05,
+    0.0310039520263672,
+    -1.5313474446832e-11
+   ],
+   "local_rotation": [
+    0.0151295429095626,
+    -9.98722072446826e-18,
+    2.79098712696497e-17,
+    0.999885559082031
+   ],
+   "world_rotation": [
+    0.68116,
+    -0.09132,
+    0.66943,
+    0.28203
+   ],
+   "world_position": [
+    -0.6153,
+    0.91125,
+    0.08781
+   ],
+   "world_y_axis": [
+    -0.502,
+    -0.8242,
+    0.2619
+   ],
+   "world_x_axis": [
+    0.087,
+    0.2532,
+    0.9635
+   ],
+   "world_z_axis": [
+    0.8605,
+    -0.5065,
+    0.0554
+   ]
+  },
+  "mott_var01:RightHandMiddle3": {
+   "idx": 47,
+   "parent": "mott_var01:RightHandMiddle2",
+   "local_translation": [
+    1.48335329868132e-05,
+    0.0341689996421337,
+    1.19712895152446e-09
+   ],
+   "local_rotation": [
+    0.0868151187896729,
+    1.20480179707329e-18,
+    1.38253917062735e-17,
+    0.996224462985992
+   ],
+   "world_rotation": [
+    0.68454,
+    -0.09213,
+    0.68687,
+    0.22613
+   ],
+   "world_position": [
+    -0.62269,
+    0.90347,
+    0.05618
+   ],
+   "world_y_axis": [
+    -0.4368,
+    -0.8808,
+    0.183
+   ],
+   "world_x_axis": [
+    0.0395,
+    0.1845,
+    0.982
+   ],
+   "world_z_axis": [
+    0.8987,
+    -0.4362,
+    0.0458
+   ]
+  },
+  "mott_var01:RightHandRing3": {
+   "idx": 51,
+   "parent": "mott_var01:RightHandRing2",
+   "local_translation": [
+    -1.47305136124487e-05,
+    0.0317244939506054,
+    6.13523343240274e-10
+   ],
+   "local_rotation": [
+    0.0190003085881472,
+    -6.67395912064476e-18,
+    1.4007124114032e-17,
+    0.999819457530975
+   ],
+   "world_rotation": [
+    0.66869,
+    -0.1438,
+    0.69547,
+    0.22022
+   ],
+   "world_position": [
+    -0.61983,
+    0.90222,
+    0.02998
+   ],
+   "world_y_axis": [
+    -0.4986,
+    -0.8616,
+    0.0945
+   ],
+   "world_x_axis": [
+    -0.0087,
+    0.114,
+    0.9934
+   ],
+   "world_z_axis": [
+    0.8668,
+    -0.4945,
+    0.0644
+   ]
+  },
+  "mott_var01:RightHandPinky2": {
+   "idx": 54,
+   "parent": "mott_var01:RightHandPinky1",
+   "local_translation": [
+    2.91067408397794e-05,
+    0.029905216768384,
+    1.73776007472703e-10
+   ],
+   "local_rotation": [
+    0.0736599341034889,
+    -7.9422805305463e-18,
+    -1.33289691878172e-17,
+    0.997283399105072
+   ],
+   "world_rotation": [
+    0.66237,
+    -0.16303,
+    0.69156,
+    0.23756
+   ],
+   "world_position": [
+    -0.59564,
+    0.93226,
+    0.00394
+   ],
+   "world_y_axis": [
+    -0.5445,
+    -0.834,
+    0.0892
+   ],
+   "world_x_axis": [
+    -0.0097,
+    0.1126,
+    0.9936
+   ],
+   "world_z_axis": [
+    0.8387,
+    -0.5402,
+    0.0694
+   ]
+  },
+  "mott_var01:RightHandPinky3": {
+   "idx": 55,
+   "parent": "mott_var01:RightHandPinky2",
+   "local_translation": [
+    -8.33590729598654e-06,
+    0.0239844657480717,
+    5.46241496479638e-10
+   ],
+   "local_rotation": [
+    0.0498939268290997,
+    -2.1136964390541e-17,
+    -5.89162575936252e-18,
+    0.998754501342773
+   ],
+   "world_rotation": [
+    0.6734,
+    -0.12832,
+    0.69883,
+    0.20422
+   ],
+   "world_position": [
+    -0.6087,
+    0.91225,
+    0.00607
+   ],
+   "world_y_axis": [
+    -0.4583,
+    -0.8837,
+    0.0957
+   ],
+   "world_x_axis": [
+    -0.0097,
+    0.1126,
+    0.9936
+   ],
+   "world_z_axis": [
+    0.8888,
+    -0.4544,
+    0.0601
+   ]
+  },
+  "mott_var01:LeftHandRing2": {
+   "idx": 26,
+   "parent": "mott_var01:LeftHandRing1",
+   "local_translation": [
+    3.47911154676694e-05,
+    0.0292811524122953,
+    -1.72167513579069e-09
+   ],
+   "local_rotation": [
+    0.0713532790541649,
+    6.92120754163993e-18,
+    -4.95112833052736e-19,
+    0.99745112657547
+   ],
+   "world_rotation": [
+    -0.67607,
+    -0.15117,
+    0.6844,
+    -0.22734
+   ],
+   "world_position": [
+    0.60692,
+    0.92323,
+    0.02819
+   ],
+   "world_y_axis": [
+    0.5156,
+    -0.8509,
+    0.1005
+   ],
+   "world_x_axis": [
+    0.0175,
+    -0.1068,
+    -0.9941
+   ],
+   "world_z_axis": [
+    -0.8567,
+    -0.5143,
+    0.0402
+   ]
+  },
+  "mott_var01:LeftHandRing3": {
+   "idx": 27,
+   "parent": "mott_var01:LeftHandRing2",
+   "local_translation": [
+    -9.78065509116277e-06,
+    0.0280252881348133,
+    6.80258405161283e-10
+   ],
+   "local_rotation": [
+    0.0174437649548054,
+    -3.46891900392765e-18,
+    6.05202171530448e-20,
+    0.999847829341888
+   ],
+   "world_rotation": [
+    -0.67993,
+    -0.13921,
+    0.68693,
+    -0.21551
+   ],
+   "world_position": [
+    0.62137,
+    0.89938,
+    0.03102
+   ],
+   "world_y_axis": [
+    0.4854,
+    -0.8684,
+    0.1018
+   ],
+   "world_x_axis": [
+    0.0175,
+    -0.1068,
+    -0.9941
+   ],
+   "world_z_axis": [
+    -0.8741,
+    -0.4843,
+    0.0366
+   ]
+  }
+ }
+}

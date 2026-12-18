@@ -1,0 +1,255 @@
+{
+ "version": 1,
+ "animations": {
+  "001_Idle_Normal": {
+   "status": "Tested",
+   "duration": 4.0,
+   "frames": 121,
+   "loop": true,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "002_Idle_Breathing": {
+   "status": "Tested",
+   "duration": 4.0,
+   "frames": 121,
+   "loop": true,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "003_Idle_Relaxed": {
+   "status": "Tested",
+   "duration": 4.0,
+   "frames": 121,
+   "loop": true,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "004_Idle_Alert": {
+   "status": "Tested",
+   "duration": 3.0,
+   "frames": 91,
+   "loop": true,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "005_Idle_Combat": {
+   "status": "Tested",
+   "duration": 3.0,
+   "frames": 91,
+   "loop": true,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "006_Idle_Look_Left": {
+   "status": "Tested",
+   "duration": 2.4,
+   "frames": 73,
+   "loop": false,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "007_Idle_Look_Right": {
+   "status": "Tested",
+   "duration": 2.4,
+   "frames": 73,
+   "loop": false,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "008_Idle_Look_Up": {
+   "status": "Tested",
+   "duration": 2.4,
+   "frames": 73,
+   "loop": false,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "009_Idle_Look_Down": {
+   "status": "Tested",
+   "duration": 2.4,
+   "frames": 73,
+   "loop": false,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "010_Idle_Check_Weapon": {
+   "status": "Tested",
+   "duration": 3.0,
+   "frames": 91,
+   "loop": false,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "011_Walk_Forward": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "012_Walk_Backward": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "013_Walk_Left": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "014_Walk_Right": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "015_Walk_Forward_Left": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "016_Walk_Forward_Right": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "017_Walk_Backward_Left": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:55Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "018_Walk_Backward_Right": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:56Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "019_Turn_Left_45": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": false,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:56Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "020_Turn_Right_45": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": false,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:56Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "021_Turn_Left_90": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": false,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:56Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "022_Turn_Right_90": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": false,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:56Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "023_Turn_Left_180": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": false,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:56Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "024_Turn_Right_180": {
+   "status": "Tested",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": false,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:56Z",
+   "bones_animated": 52,
+   "validation": []
+  },
+  "025_Walk_Stop": {
+   "status": "Tested",
+   "duration": 0.9,
+   "frames": 28,
+   "loop": false,
+   "mask": "Hips...",
+   "baked_at": "2026-12-18T14:11:56Z",
+   "bones_animated": 52,
+   "validation": []
+  }
+ }
+}
