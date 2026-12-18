@@ -1,0 +1,481 @@
+{
+  "clips": 95,
+  "webVerticesWithReducedInfluences": 61,
+  "results": {
+    "Idle_Normal": {
+      "changed": 21,
+      "duration": 3.4,
+      "loopEndpointDelta": 0.0
+    },
+    "Idle_Breathing": {
+      "changed": 21,
+      "duration": 3.8,
+      "loopEndpointDelta": 0.0
+    },
+    "Idle_Relaxed": {
+      "changed": 21,
+      "duration": 3.0,
+      "loopEndpointDelta": 0.0
+    },
+    "Idle_Alert": {
+      "changed": 15,
+      "duration": 3.4,
+      "loopEndpointDelta": 0
+    },
+    "Idle_Combat": {
+      "changed": 15,
+      "duration": 3.8,
+      "loopEndpointDelta": 0
+    },
+    "Idle_Look_Left": {
+      "changed": 21,
+      "duration": 1.8,
+      "loopEndpointDelta": 0
+    },
+    "Idle_Look_Right": {
+      "changed": 21,
+      "duration": 1.8,
+      "loopEndpointDelta": 0
+    },
+    "Idle_Look_Up": {
+      "changed": 21,
+      "duration": 1.8,
+      "loopEndpointDelta": 0
+    },
+    "Idle_Look_Down": {
+      "changed": 21,
+      "duration": 1.8,
+      "loopEndpointDelta": 0
+    },
+    "Idle_Check_Weapon": {
+      "changed": 51,
+      "duration": 2.4,
+      "loopEndpointDelta": 0
+    },
+    "Turn_Left_45": {
+      "changed": 21,
+      "duration": 0.6667,
+      "loopEndpointDelta": 0
+    },
+    "Turn_Right_45": {
+      "changed": 21,
+      "duration": 0.6667,
+      "loopEndpointDelta": 0
+    },
+    "Turn_Left_90": {
+      "changed": 21,
+      "duration": 0.9,
+      "loopEndpointDelta": 0
+    },
+    "Turn_Right_90": {
+      "changed": 21,
+      "duration": 0.9,
+      "loopEndpointDelta": 0
+    },
+    "Turn_Left_180": {
+      "changed": 21,
+      "duration": 1.3,
+      "loopEndpointDelta": 0
+    },
+    "Turn_Right_180": {
+      "changed": 21,
+      "duration": 1.3,
+      "loopEndpointDelta": 0
+    },
+    "Jump_Start": {
+      "changed": 21,
+      "duration": 0.4333,
+      "loopEndpointDelta": 0
+    },
+    "Jump_Up": {
+      "changed": 23,
+      "duration": 0.7333,
+      "loopEndpointDelta": 0
+    },
+    "Jump_Air": {
+      "changed": 23,
+      "duration": 0.8667,
+      "loopEndpointDelta": 2.8e-05
+    },
+    "Jump_Forward": {
+      "changed": 23,
+      "duration": 0.8333,
+      "loopEndpointDelta": 0
+    },
+    "Jump_Backward": {
+      "changed": 23,
+      "duration": 0.8,
+      "loopEndpointDelta": 0
+    },
+    "Jump_Left": {
+      "changed": 23,
+      "duration": 0.8,
+      "loopEndpointDelta": 0
+    },
+    "Jump_Right": {
+      "changed": 23,
+      "duration": 0.8,
+      "loopEndpointDelta": 0
+    },
+    "Jump_Run": {
+      "changed": 23,
+      "duration": 0.7667,
+      "loopEndpointDelta": 0
+    },
+    "Jump_Sprint": {
+      "changed": 23,
+      "duration": 0.7333,
+      "loopEndpointDelta": 0
+    },
+    "Fall_Short": {
+      "changed": 23,
+      "duration": 0.6667,
+      "loopEndpointDelta": 0
+    },
+    "Fall_Long": {
+      "changed": 23,
+      "duration": 1.3333,
+      "loopEndpointDelta": 0
+    },
+    "Fall_Free": {
+      "changed": 23,
+      "duration": 1.4667,
+      "loopEndpointDelta": 2.8e-05
+    },
+    "Land_Soft": {
+      "changed": 21,
+      "duration": 0.5667,
+      "loopEndpointDelta": 0
+    },
+    "Land_Hard": {
+      "changed": 21,
+      "duration": 0.8667,
+      "loopEndpointDelta": 0
+    },
+    "Stand_To_Crouch": {
+      "changed": 21,
+      "duration": 0.6667,
+      "loopEndpointDelta": 0
+    },
+    "Crouch_To_Stand": {
+      "changed": 21,
+      "duration": 0.6667,
+      "loopEndpointDelta": 0
+    },
+    "Crouch_Idle": {
+      "changed": 21,
+      "duration": 3.0,
+      "loopEndpointDelta": 0.0
+    },
+    "Crouch_Turn_Left": {
+      "changed": 21,
+      "duration": 0.8667,
+      "loopEndpointDelta": 0
+    },
+    "Crouch_Turn_Right": {
+      "changed": 21,
+      "duration": 0.8667,
+      "loopEndpointDelta": 0
+    },
+    "Medikit_Take_Out": {
+      "changed": 21,
+      "duration": 0.9,
+      "loopEndpointDelta": 0
+    },
+    "Medikit_Start": {
+      "changed": 21,
+      "duration": 0.6333,
+      "loopEndpointDelta": 0
+    },
+    "Medikit_Use_Loop": {
+      "changed": 21,
+      "duration": 1.3,
+      "loopEndpointDelta": 0.0
+    },
+    "Medikit_Finish": {
+      "changed": 21,
+      "duration": 0.8333,
+      "loopEndpointDelta": 0
+    },
+    "Medikit_Cancel": {
+      "changed": 21,
+      "duration": 0.6,
+      "loopEndpointDelta": 0
+    },
+    "Hit_Front": {
+      "changed": 51,
+      "duration": 0.7333,
+      "loopEndpointDelta": 0
+    },
+    "Hit_Back": {
+      "changed": 51,
+      "duration": 0.7333,
+      "loopEndpointDelta": 0
+    },
+    "Hit_Left": {
+      "changed": 51,
+      "duration": 0.7333,
+      "loopEndpointDelta": 0
+    },
+    "Hit_Right": {
+      "changed": 51,
+      "duration": 0.7333,
+      "loopEndpointDelta": 0
+    },
+    "Lobby_Idle": {
+      "changed": 21,
+      "duration": 4.0,
+      "loopEndpointDelta": 0.0
+    },
+    "Lobby_Ready": {
+      "changed": 36,
+      "duration": 2.0,
+      "loopEndpointDelta": 0
+    },
+    "Victory_Pose": {
+      "changed": 36,
+      "duration": 3.4,
+      "loopEndpointDelta": 0
+    },
+    "Victory_Celebration": {
+      "changed": 51,
+      "duration": 4.2,
+      "loopEndpointDelta": 0
+    },
+    "Defeat_Reaction": {
+      "changed": 21,
+      "duration": 3.1,
+      "loopEndpointDelta": 0
+    },
+    "Walk_Forward": {
+      "changed": 23,
+      "duration": 1.1667,
+      "loopEndpointDelta": 0.0
+    },
+    "Walk_Backward": {
+      "changed": 23,
+      "duration": 1.1667,
+      "loopEndpointDelta": 0.0
+    },
+    "Walk_Left": {
+      "changed": 23,
+      "duration": 1.1667,
+      "loopEndpointDelta": 0.0
+    },
+    "Walk_Right": {
+      "changed": 23,
+      "duration": 1.1667,
+      "loopEndpointDelta": 0.0
+    },
+    "Walk_Forward_Left": {
+      "changed": 23,
+      "duration": 1.1667,
+      "loopEndpointDelta": 0.0
+    },
+    "Walk_Forward_Right": {
+      "changed": 23,
+      "duration": 1.1667,
+      "loopEndpointDelta": 0.0
+    },
+    "Walk_Backward_Left": {
+      "changed": 23,
+      "duration": 1.1667,
+      "loopEndpointDelta": 0.0
+    },
+    "Walk_Backward_Right": {
+      "changed": 23,
+      "duration": 1.1667,
+      "loopEndpointDelta": 0.0
+    },
+    "Walk_Stop": {
+      "changed": 23,
+      "duration": 0.6333,
+      "loopEndpointDelta": 0
+    },
+    "Run_Forward": {
+      "changed": 23,
+      "duration": 0.8,
+      "loopEndpointDelta": 3e-05
+    },
+    "Run_Backward": {
+      "changed": 23,
+      "duration": 0.8,
+      "loopEndpointDelta": 0.0
+    },
+    "Run_Left": {
+      "changed": 23,
+      "duration": 0.8,
+      "loopEndpointDelta": 0.0
+    },
+    "Run_Right": {
+      "changed": 23,
+      "duration": 0.8,
+      "loopEndpointDelta": 2e-06
+    },
+    "Run_Forward_Left": {
+      "changed": 23,
+      "duration": 0.8,
+      "loopEndpointDelta": 0.0
+    },
+    "Run_Forward_Right": {
+      "changed": 23,
+      "duration": 0.8,
+      "loopEndpointDelta": 0.0
+    },
+    "Run_Backward_Left": {
+      "changed": 23,
+      "duration": 0.8,
+      "loopEndpointDelta": 0.0
+    },
+    "Run_Backward_Right": {
+      "changed": 23,
+      "duration": 0.8,
+      "loopEndpointDelta": 0.0
+    },
+    "Sprint_Forward": {
+      "changed": 23,
+      "duration": 0.6667,
+      "loopEndpointDelta": 0.0
+    },
+    "Sprint_Forward_Left": {
+      "changed": 23,
+      "duration": 0.6667,
+      "loopEndpointDelta": 0.0
+    },
+    "Sprint_Forward_Right": {
+      "changed": 23,
+      "duration": 0.6667,
+      "loopEndpointDelta": 0.0
+    },
+    "Sprint_Start": {
+      "changed": 23,
+      "duration": 0.8,
+      "loopEndpointDelta": 0
+    },
+    "Sprint_Stop": {
+      "changed": 23,
+      "duration": 0.8,
+      "loopEndpointDelta": 0
+    },
+    "Run_To_Sprint": {
+      "changed": 53,
+      "duration": 0.8,
+      "loopEndpointDelta": 0
+    },
+    "Sprint_To_Run": {
+      "changed": 53,
+      "duration": 0.8,
+      "loopEndpointDelta": 0
+    },
+    "Crouch_Forward": {
+      "changed": 23,
+      "duration": 1.1,
+      "loopEndpointDelta": 0.0
+    },
+    "Crouch_Backward": {
+      "changed": 23,
+      "duration": 1.1,
+      "loopEndpointDelta": 0.0
+    },
+    "Crouch_Left": {
+      "changed": 23,
+      "duration": 1.1,
+      "loopEndpointDelta": 0.0
+    },
+    "Crouch_Right": {
+      "changed": 23,
+      "duration": 1.1,
+      "loopEndpointDelta": 0.0
+    },
+    "Crouch_Forward_Left": {
+      "changed": 23,
+      "duration": 1.1,
+      "loopEndpointDelta": 0.0
+    },
+    "Crouch_Forward_Right": {
+      "changed": 23,
+      "duration": 1.1,
+      "loopEndpointDelta": 0.0
+    },
+    "Crouch_Backward_Left": {
+      "changed": 23,
+      "duration": 1.1,
+      "loopEndpointDelta": 0.0
+    },
+    "Crouch_Backward_Right": {
+      "changed": 23,
+      "duration": 1.1,
+      "loopEndpointDelta": 0.0
+    },
+    "Crouch_Aim": {
+      "changed": 21,
+      "duration": 1.9,
+      "loopEndpointDelta": 0.0
+    },
+    "Crouch_Fire": {
+      "changed": 21,
+      "duration": 0.6667,
+      "loopEndpointDelta": 0
+    },
+    "Rifle_Idle": {
+      "changed": 21,
+      "duration": 1.6,
+      "loopEndpointDelta": 0.0
+    },
+    "Pistol_Idle": {
+      "changed": 21,
+      "duration": 1.6,
+      "loopEndpointDelta": 0.0
+    },
+    "Rifle_Hip_Fire": {
+      "changed": 21,
+      "duration": 0.4667,
+      "loopEndpointDelta": 0
+    },
+    "Rifle_ADS_Fire": {
+      "changed": 21,
+      "duration": 0.4667,
+      "loopEndpointDelta": 0
+    },
+    "Pistol_Fire": {
+      "changed": 21,
+      "duration": 0.4667,
+      "loopEndpointDelta": 0
+    },
+    "Aim_Start": {
+      "changed": 51,
+      "duration": 0.5333,
+      "loopEndpointDelta": 0
+    },
+    "Aim_Idle": {
+      "changed": 21,
+      "duration": 1.6,
+      "loopEndpointDelta": 0.0
+    },
+    "Aim_End": {
+      "changed": 51,
+      "duration": 0.5333,
+      "loopEndpointDelta": 0
+    },
+    "Aim_Up": {
+      "changed": 21,
+      "duration": 1.4667,
+      "loopEndpointDelta": 0
+    },
+    "Aim_Down": {
+      "changed": 21,
+      "duration": 1.4667,
+      "loopEndpointDelta": 0
+    },
+    "Aim_Left": {
+      "changed": 21,
+      "duration": 1.4667,
+      "loopEndpointDelta": 0
+    },
+    "Aim_Right": {
+      "changed": 21,
+      "duration": 1.4667,
+      "loopEndpointDelta": 0
+    }
+  }
+}

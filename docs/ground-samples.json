@@ -1,0 +1,1057 @@
+{
+  "poses": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    0.99
+  ],
+  "notes": "Lowest sampled sole vertex in stage coordinates, in millimeters. Airborne clips and in-place pivots are not assumed to stay grounded.",
+  "ground": [
+    {
+      "id": 1,
+      "name": "Idle_Normal",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Idle_Breathing",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -4,
+        -3
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Idle_Relaxed",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -3,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Idle_Alert",
+      "lowestBootSampleMm": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Idle_Combat",
+      "lowestBootSampleMm": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Idle_Look_Left",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -3,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Idle_Look_Right",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -4,
+        -3
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Idle_Look_Up",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Idle_Look_Down",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Idle_Check_Weapon",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -4,
+        -3
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Walk_Forward",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -4,
+        -3,
+        -5
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Walk_Backward",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -3,
+        -4,
+        -5
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Walk_Left",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -3,
+        -4,
+        -9
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Walk_Right",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -6,
+        -4,
+        -5
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Walk_Forward_Left",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -4,
+        -3,
+        -6
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Walk_Forward_Right",
+      "lowestBootSampleMm": [
+        -5,
+        -3,
+        -4,
+        -4,
+        -5
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Walk_Backward_Left",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -3,
+        -4,
+        -9
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Walk_Backward_Right",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -6,
+        -4,
+        -4
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Turn_Left_45",
+      "lowestBootSampleMm": [
+        -3,
+        -4,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Turn_Right_45",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -4,
+        -3
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Turn_Left_90",
+      "lowestBootSampleMm": [
+        -3,
+        -4,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Turn_Right_90",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -3,
+        -3,
+        -4
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Turn_Left_180",
+      "lowestBootSampleMm": [
+        -3,
+        -4,
+        -3,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Turn_Right_180",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -3,
+        -4,
+        -4
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Walk_Stop",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -3,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Run_Forward",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -6
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Run_Backward",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -4,
+        -3,
+        -6
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Run_Left",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -4
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Run_Right",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -3,
+        -3,
+        -6
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Run_Forward_Left",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -4,
+        -3,
+        -5
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Run_Forward_Right",
+      "lowestBootSampleMm": [
+        -5,
+        -3,
+        -4,
+        -3,
+        -6
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Run_Backward_Left",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -5,
+        -3,
+        -5
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Run_Backward_Right",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -4,
+        -3,
+        -5
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Sprint_Forward",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -3,
+        -4,
+        14
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Sprint_Forward_Left",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -4,
+        -4,
+        19
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Sprint_Forward_Right",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -4,
+        -4,
+        3
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Sprint_Start",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -3,
+        -4,
+        27
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Sprint_Stop",
+      "lowestBootSampleMm": [
+        -2,
+        -3,
+        -3,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Run_To_Sprint",
+      "lowestBootSampleMm": [
+        17,
+        -3,
+        -2,
+        -4,
+        28
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Sprint_To_Run",
+      "lowestBootSampleMm": [
+        -2,
+        -3,
+        -2,
+        -3,
+        27
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Jump_Start",
+      "lowestBootSampleMm": [
+        -3,
+        -5,
+        -4,
+        -5,
+        -3
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Jump_Up",
+      "lowestBootSampleMm": [
+        -3,
+        150,
+        248,
+        148,
+        0
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Jump_Air",
+      "lowestBootSampleMm": [
+        205,
+        152,
+        51,
+        104,
+        202
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Jump_Forward",
+      "lowestBootSampleMm": [
+        -3,
+        150,
+        233,
+        142,
+        0
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Jump_Backward",
+      "lowestBootSampleMm": [
+        -3,
+        150,
+        269,
+        162,
+        0
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Jump_Left",
+      "lowestBootSampleMm": [
+        -3,
+        150,
+        273,
+        168,
+        0
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Jump_Right",
+      "lowestBootSampleMm": [
+        -3,
+        150,
+        230,
+        136,
+        0
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Jump_Run",
+      "lowestBootSampleMm": [
+        -3,
+        150,
+        233,
+        142,
+        0
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Jump_Sprint",
+      "lowestBootSampleMm": [
+        -3,
+        150,
+        234,
+        142,
+        0
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Fall_Short",
+      "lowestBootSampleMm": [
+        69,
+        109,
+        141,
+        156,
+        211
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Fall_Long",
+      "lowestBootSampleMm": [
+        69,
+        109,
+        141,
+        156,
+        211
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Fall_Free",
+      "lowestBootSampleMm": [
+        205,
+        152,
+        51,
+        104,
+        202
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Land_Soft",
+      "lowestBootSampleMm": [
+        -3,
+        -4,
+        -4,
+        -4,
+        -3
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Land_Hard",
+      "lowestBootSampleMm": [
+        -3,
+        -4,
+        -4,
+        -4,
+        -3
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Stand_To_Crouch",
+      "lowestBootSampleMm": [
+        -3,
+        -4,
+        -4,
+        -4,
+        -4
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Crouch_To_Stand",
+      "lowestBootSampleMm": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -3
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Crouch_Idle",
+      "lowestBootSampleMm": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Crouch_Forward",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -3,
+        -4,
+        -4
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Crouch_Backward",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -3,
+        -4,
+        -4
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Crouch_Left",
+      "lowestBootSampleMm": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Crouch_Right",
+      "lowestBootSampleMm": [
+        -5,
+        -3,
+        -4,
+        -5,
+        -5
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Crouch_Forward_Left",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -3,
+        -4,
+        -5
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Crouch_Forward_Right",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -4,
+        -4,
+        -5
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Crouch_Backward_Left",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -3,
+        -4,
+        -4
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Crouch_Backward_Right",
+      "lowestBootSampleMm": [
+        -5,
+        -3,
+        -3,
+        -4,
+        -5
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Crouch_Turn_Left",
+      "lowestBootSampleMm": [
+        -4,
+        -4,
+        -5,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Crouch_Turn_Right",
+      "lowestBootSampleMm": [
+        -4,
+        -3,
+        -4,
+        -4,
+        -4
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Crouch_Aim",
+      "lowestBootSampleMm": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Crouch_Fire",
+      "lowestBootSampleMm": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ]
+    },
+    {
+      "id": 83,
+      "name": "Rifle_Idle",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 95,
+      "name": "Pistol_Idle",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 108,
+      "name": "Rifle_Hip_Fire",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 109,
+      "name": "Rifle_ADS_Fire",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 117,
+      "name": "Pistol_Fire",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 120,
+      "name": "Aim_Start",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 121,
+      "name": "Aim_Idle",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 122,
+      "name": "Aim_End",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 123,
+      "name": "Aim_Up",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 124,
+      "name": "Aim_Down",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 125,
+      "name": "Aim_Left",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 126,
+      "name": "Aim_Right",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 167,
+      "name": "Medikit_Take_Out",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 168,
+      "name": "Medikit_Start",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 169,
+      "name": "Medikit_Use_Loop",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 170,
+      "name": "Medikit_Finish",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 171,
+      "name": "Medikit_Cancel",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -4,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 179,
+      "name": "Hit_Front",
+      "lowestBootSampleMm": [
+        -3,
+        -4,
+        -4,
+        -4,
+        -3
+      ]
+    },
+    {
+      "id": 180,
+      "name": "Hit_Back",
+      "lowestBootSampleMm": [
+        -3,
+        -4,
+        -4,
+        -4,
+        -3
+      ]
+    },
+    {
+      "id": 181,
+      "name": "Hit_Left",
+      "lowestBootSampleMm": [
+        -3,
+        -5,
+        -4,
+        -4,
+        -3
+      ]
+    },
+    {
+      "id": 182,
+      "name": "Hit_Right",
+      "lowestBootSampleMm": [
+        -3,
+        -4,
+        -4,
+        -4,
+        -3
+      ]
+    },
+    {
+      "id": 257,
+      "name": "Lobby_Idle",
+      "lowestBootSampleMm": [
+        -3,
+        -3,
+        -3,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 260,
+      "name": "Lobby_Ready",
+      "lowestBootSampleMm": [
+        -3,
+        -4,
+        -4,
+        -4,
+        -3
+      ]
+    },
+    {
+      "id": 262,
+      "name": "Victory_Pose",
+      "lowestBootSampleMm": [
+        -3,
+        -4,
+        -4,
+        -4,
+        -3
+      ]
+    },
+    {
+      "id": 263,
+      "name": "Victory_Celebration",
+      "lowestBootSampleMm": [
+        -3,
+        63,
+        107,
+        -3,
+        -3
+      ]
+    },
+    {
+      "id": 265,
+      "name": "Defeat_Reaction",
+      "lowestBootSampleMm": [
+        -3,
+        -4,
+        -4,
+        -4,
+        -3
+      ]
+    }
+  ]
+}

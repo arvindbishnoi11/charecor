@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#131418" />
+  <meta name="description" content="Kinetic Motion Lab — a real-time humanoid animation workbench and third-person test arena." />
+  <link rel="icon" href="/kinetic.svg" type="image/svg+xml" />
+  <title>Kinetic — Motion Lab</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Kinetic Motion Lab home"><span class="brandmark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 5v14m4-7 7-7m-7 7 8 7M4 12h6" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg></span><span>KINETIC<small>MOTION LAB</small></span></a>
+    <nav class="workspaces" aria-label="Workspace"><button class="tab active" id="studioTab" aria-pressed="true"><span data-icon="clapperboard"></span><span>Animation studio</span></button><button class="tab" id="arenaTab" aria-pressed="false"><span data-icon="gamepad-2"></span><span>Test arena</span></button></nav>
+    <div class="header-end"><span class="build-tag">LAB BUILD <b>01</b></span><span class="online" id="online" title="Renderer status"><i></i><span>Initializing</span></span></div>
+  </header>
+  <main class="layout">
+    <aside class="library panel" aria-label="Animation library">
+      <div class="side-head"><div class="eyebrow"><span data-icon="layers"></span> ASSET BROWSER</div><h2>Animation library</h2><p>Browse the humanoid motion catalog.</p></div>
+      <div class="filters"><label class="search"><span data-icon="search"></span><input id="search" type="search" placeholder="Search animations…" aria-label="Search animations" /><kbd>/</kbd></label><label class="select"><span data-icon="sliders-horizontal"></span><select id="category" aria-label="Animation category"><option value="">All categories</option></select><span data-icon="chevron-down"></span></label></div>
+      <div class="library-meta"><span>ANIMATIONS</span><span id="result-count">300 ENTRIES</span></div>
+      <div id="clip-list" class="clip-list" role="list" aria-label="Matching animation entries"></div>
+      <div class="library-foot"><span><i></i><b id="available">—</b> playable</span><span><i></i><b id="unavailable">—</b> unavailable</span></div>
+    </aside>
+    <section class="workspace" aria-label="Animation workspace">
+      <div class="workspace-head"><div><div class="eyebrow section-tag"><span data-icon="focus"></span> <span id="section-tag">01 / MOTION WORKBENCH</span></div><h1 id="workspace-title">Animation studio<span>.</span></h1></div><div class="head-chip"><span data-icon="box"></span> HUMANOID RIG</div></div>
+      <div class="viewport" id="viewport" data-theme="hangar">
+        <canvas id="view" tabindex="0" aria-label="Interactive 3D character viewport"></canvas>
+        <div class="viewport-bar"><span class="view-mode"><span data-icon="camera"></span><span id="view-mode">PERSPECTIVE</span></span><span class="fps"><i></i><b id="fps">—</b> FPS</span></div>
+        <div class="reticle" aria-hidden="true"></div>
+        <div class="viewport-tools" aria-label="Camera tools"><button id="zoom-in" title="Zoom in" aria-label="Zoom in" data-icon="plus"></button><button id="zoom-out" title="Zoom out" aria-label="Zoom out" data-icon="minus"></button><button id="reset-view" title="Reset camera" aria-label="Reset camera" data-icon="focus"></button><button id="fullscreen" title="Fullscreen" aria-label="Fullscreen" data-icon="maximize"></button></div>
+        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="scene-label"><span class="axis"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M12 24V6" stroke="#d8de91"/><path d="m12 24 16 1" stroke="#e08d91"/><path d="m12 24 7-9" stroke="#8fa9ea"/><circle cx="12" cy="24" r="2" fill="#d5d7df"/><text x="9" y="5">Y</text><text x="29" y="29">X</text><text x="21" y="15">Z</text></svg></span><span><strong id="scene-name">ARMY 03</strong><small id="scene-sub">LIVE CHARACTER PREVIEW</small></span></div>
+        <div class="viewport-hint" id="viewport-hint"><span data-icon="orbit"></span> Drag to orbit <em>·</em> Scroll to zoom</div>
+        <div class="arena-hud" id="arena-hud" hidden><div class="health"><span>OPERATOR</span><strong id="health">100</strong><progress value="100" max="100" id="health-bar"></progress></div><span class="arena-message" id="arena-message">WASD to move · Drag to look</span></div>
+        <div class="touch" id="touch" hidden><div class="dpad"><button data-key="KeyW" aria-label="Move forward">↑</button><button data-key="KeyA" aria-label="Move left">←</button><button data-key="KeyS" aria-label="Move backward">↓</button><button data-key="KeyD" aria-label="Move right">→</button></div><div class="touch-actions"><button data-action="jump">JUMP</button><button data-action="fire">FIRE</button><button data-action="crouch">CROUCH</button><button data-action="heal">HEAL</button></div></div>
+        <div class="view-alert" id="view-alert" role="status">Loading Army 03…</div>
+      </div>
+      <section class="transport panel" aria-label="Playback controls" id="transport">
+        <div class="transport-head"><div class="playing"><span class="playing-icon" data-icon="film"></span><div><div class="eyebrow" id="clip-caption">NOW PREVIEWING</div><h2 id="clip-title">Idle Normal</h2></div></div><span id="clip-state" class="status"><i></i> BAKED DRAFT</span></div>
+        <div class="track"><input id="scrub" type="range" min="0" max="1" step="0.001" value="0" aria-label="Timeline scrubber" /><div class="track-labels"><span id="time-now">00:00.00</span><span id="time-end">00:00.00</span></div></div>
+        <div class="transport-controls"><div class="play-group"><button id="restart" class="icon-button" title="Restart" aria-label="Restart" data-icon="skip-back"></button><button id="play" class="play" aria-label="Pause"><span data-icon="pause"></span></button><button id="loop" class="icon-button active" title="Toggle loop" aria-label="Loop" aria-pressed="true" data-icon="repeat-2"></button></div><div class="speed-group"><label for="speed">SPEED</label><select id="speed"><option value="0.1">0.1×</option><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1.0×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2.0×</option><option value="2.5">2.5×</option><option value="3">3.0×</option></select></div></div>
+      </section>
+      <section class="transport panel arena-controls" id="arena-controls" hidden aria-label="Arena controls"><div class="transport-head"><div class="playing"><span class="playing-icon" data-icon="gamepad-2"></span><div><div class="eyebrow">OFFLINE TEST RANGE</div><h2>Movement &amp; action drills</h2></div></div><span id="arena-state" class="status"><i></i> IDLE</span></div><div class="arena-bindings"><span><kbd>WASD</kbd> Move</span><span><kbd>Shift</kbd> Sprint</span><span><kbd>Space</kbd> Jump</span><span><kbd>C</kbd> Crouch</span><span><kbd>RMB</kbd> Aim</span><span><kbd>LMB</kbd> Fire</span><span><kbd>H</kbd> Heal</span><span><kbd>J</kbd> Damage</span><span><kbd>E</kbd> Celebrate</span><span><kbd>Q</kbd> Cancel</span></div></section>
+    </section>
+    <aside class="inspector panel" aria-label="Viewport inspector">
+      <div class="side-head"><div class="eyebrow"><span data-icon="sliders-horizontal"></span> SCENE CONTROLS</div><h2>Inspector</h2><p>Configure the live preview.</p></div>
+      <div class="ins-group"><h3>CHARACTER</h3><label class="select character-select"><span data-icon="person-standing"></span><select id="character" aria-label="Character"><option value="army3">Army 03</option></select><span data-icon="chevron-down"></span></label><p class="asset-note"><i></i> ORIGINAL SOURCE RIG <span>65 JOINTS</span></p></div>
+      <div class="ins-group"><h3>ATTACHMENTS</h3><label class="select"><span data-icon="crosshair"></span><select id="weapon" aria-label="Weapon prop"><option value="unarmed">Unarmed</option></select><span data-icon="chevron-down"></span></label></div>
+      <div class="ins-group display"><h3>DISPLAY</h3><label class="toggle-row"><span data-icon="bone"></span><span>Show skeleton</span><input type="checkbox" id="skeleton" /><span class="switch"></span></label><label class="toggle-row"><span data-icon="sparkles"></span><span>Visual effects</span><input type="checkbox" id="vfx" checked /><span class="switch"></span></label><label class="toggle-row"><span data-icon="panel-top"></span><span>Stage grid</span><input type="checkbox" id="grid" checked /><span class="switch"></span></label></div>
+      <div class="ins-group lighting"><h3>ENVIRONMENT</h3><label class="select"><span data-icon="moon"></span><select id="theme" aria-label="Background"><option value="hangar">Dark hangar</option><option value="day">Daylight stage</option><option value="void">Violet void</option></select><span data-icon="chevron-down"></span></label><label class="light-control"><span><span data-icon="sun"></span> Key light <b id="light-label">100%</b></span><input id="light" type="range" min="0" max="160" value="100" aria-label="Key light intensity" /></label><div class="quality" aria-label="Graphics quality"><button data-quality="low" aria-pressed="false">Low</button><button data-quality="medium" aria-pressed="true" class="active">Medium</button><button data-quality="high" aria-pressed="false">High</button></div></div>
+      <div class="ins-group emote-group"><button class="emote-button" id="emote" aria-haspopup="dialog"><span data-icon="sparkles"></span><span>Emote wheel</span><span data-icon="chevron-right"></span></button></div>
+    </aside>
+  </main>
+  <footer><span><i></i> KINETIC TOOLKIT <em>/</em> ANIMATION LAB</span><span><kbd>Space</kbd> Play / pause <kbd>/</kbd> Search <em>·</em> THREE.JS / WEBGL</span></footer>
+  <dialog id="wheel"><div class="dialog-head"><div><div class="eyebrow">PERFORMANCE SELECT</div><h2>Emote wheel</h2></div><button class="icon-button" id="close-wheel" aria-label="Close emote wheel" data-icon="x"></button></div><div class="wheel-content"><div class="wheel-ring" aria-label="Available lobby performances"><span data-icon="sparkles"></span><button data-emote="260" title="Lobby Ready">01</button><button data-emote="262" title="Victory Pose">02</button><button data-emote="263" title="Victory Celebration">03</button><button data-emote="265" title="Defeat Reaction">04</button></div><div id="emote-list"><button data-emote="260">01 · Lobby Ready</button><button data-emote="262">02 · Victory Pose</button><button data-emote="263">03 · Victory Celebration</button><button data-emote="265">04 · Defeat Reaction</button><p>Premium slots 266–300 are reserved; no emote briefs were supplied.</p></div></div></dialog>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

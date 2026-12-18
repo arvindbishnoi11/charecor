@@ -1,0 +1,495 @@
+{
+  "metrics": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "driver": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "triangles": 21374,
+    "drawCalls": 68
+  },
+  "visibleModel": {
+    "meshes": 10,
+    "skinned": 7,
+    "canvas": [
+      851,
+      542
+    ]
+  },
+  "softwareRendererFpsObservation": "5",
+  "errors": [],
+  "clips": [
+    {
+      "id": 1,
+      "name": "Idle_Normal",
+      "tracks": 51
+    },
+    {
+      "id": 2,
+      "name": "Idle_Breathing",
+      "tracks": 51
+    },
+    {
+      "id": 3,
+      "name": "Idle_Relaxed",
+      "tracks": 51
+    },
+    {
+      "id": 4,
+      "name": "Idle_Alert",
+      "tracks": 51
+    },
+    {
+      "id": 5,
+      "name": "Idle_Combat",
+      "tracks": 51
+    },
+    {
+      "id": 6,
+      "name": "Idle_Look_Left",
+      "tracks": 51
+    },
+    {
+      "id": 7,
+      "name": "Idle_Look_Right",
+      "tracks": 51
+    },
+    {
+      "id": 8,
+      "name": "Idle_Look_Up",
+      "tracks": 51
+    },
+    {
+      "id": 9,
+      "name": "Idle_Look_Down",
+      "tracks": 51
+    },
+    {
+      "id": 10,
+      "name": "Idle_Check_Weapon",
+      "tracks": 51
+    },
+    {
+      "id": 11,
+      "name": "Walk_Forward",
+      "tracks": 53
+    },
+    {
+      "id": 12,
+      "name": "Walk_Backward",
+      "tracks": 53
+    },
+    {
+      "id": 13,
+      "name": "Walk_Left",
+      "tracks": 53
+    },
+    {
+      "id": 14,
+      "name": "Walk_Right",
+      "tracks": 53
+    },
+    {
+      "id": 15,
+      "name": "Walk_Forward_Left",
+      "tracks": 53
+    },
+    {
+      "id": 16,
+      "name": "Walk_Forward_Right",
+      "tracks": 53
+    },
+    {
+      "id": 17,
+      "name": "Walk_Backward_Left",
+      "tracks": 54
+    },
+    {
+      "id": 18,
+      "name": "Walk_Backward_Right",
+      "tracks": 54
+    },
+    {
+      "id": 19,
+      "name": "Turn_Left_45",
+      "tracks": 51
+    },
+    {
+      "id": 20,
+      "name": "Turn_Right_45",
+      "tracks": 51
+    },
+    {
+      "id": 21,
+      "name": "Turn_Left_90",
+      "tracks": 51
+    },
+    {
+      "id": 22,
+      "name": "Turn_Right_90",
+      "tracks": 51
+    },
+    {
+      "id": 23,
+      "name": "Turn_Left_180",
+      "tracks": 51
+    },
+    {
+      "id": 24,
+      "name": "Turn_Right_180",
+      "tracks": 51
+    },
+    {
+      "id": 25,
+      "name": "Walk_Stop",
+      "tracks": 53
+    },
+    {
+      "id": 26,
+      "name": "Run_Forward",
+      "tracks": 53
+    },
+    {
+      "id": 27,
+      "name": "Run_Backward",
+      "tracks": 53
+    },
+    {
+      "id": 28,
+      "name": "Run_Left",
+      "tracks": 53
+    },
+    {
+      "id": 29,
+      "name": "Run_Right",
+      "tracks": 53
+    },
+    {
+      "id": 30,
+      "name": "Run_Forward_Left",
+      "tracks": 53
+    },
+    {
+      "id": 31,
+      "name": "Run_Forward_Right",
+      "tracks": 53
+    },
+    {
+      "id": 32,
+      "name": "Run_Backward_Left",
+      "tracks": 53
+    },
+    {
+      "id": 33,
+      "name": "Run_Backward_Right",
+      "tracks": 53
+    },
+    {
+      "id": 34,
+      "name": "Sprint_Forward",
+      "tracks": 53
+    },
+    {
+      "id": 35,
+      "name": "Sprint_Forward_Left",
+      "tracks": 53
+    },
+    {
+      "id": 36,
+      "name": "Sprint_Forward_Right",
+      "tracks": 53
+    },
+    {
+      "id": 37,
+      "name": "Sprint_Start",
+      "tracks": 53
+    },
+    {
+      "id": 38,
+      "name": "Sprint_Stop",
+      "tracks": 53
+    },
+    {
+      "id": 39,
+      "name": "Run_To_Sprint",
+      "tracks": 53
+    },
+    {
+      "id": 40,
+      "name": "Sprint_To_Run",
+      "tracks": 53
+    },
+    {
+      "id": 41,
+      "name": "Jump_Start",
+      "tracks": 51
+    },
+    {
+      "id": 42,
+      "name": "Jump_Up",
+      "tracks": 53
+    },
+    {
+      "id": 43,
+      "name": "Jump_Air",
+      "tracks": 53
+    },
+    {
+      "id": 44,
+      "name": "Jump_Forward",
+      "tracks": 53
+    },
+    {
+      "id": 45,
+      "name": "Jump_Backward",
+      "tracks": 53
+    },
+    {
+      "id": 46,
+      "name": "Jump_Left",
+      "tracks": 53
+    },
+    {
+      "id": 47,
+      "name": "Jump_Right",
+      "tracks": 53
+    },
+    {
+      "id": 48,
+      "name": "Jump_Run",
+      "tracks": 53
+    },
+    {
+      "id": 49,
+      "name": "Jump_Sprint",
+      "tracks": 53
+    },
+    {
+      "id": 50,
+      "name": "Fall_Short",
+      "tracks": 53
+    },
+    {
+      "id": 51,
+      "name": "Fall_Long",
+      "tracks": 53
+    },
+    {
+      "id": 52,
+      "name": "Fall_Free",
+      "tracks": 53
+    },
+    {
+      "id": 53,
+      "name": "Land_Soft",
+      "tracks": 51
+    },
+    {
+      "id": 54,
+      "name": "Land_Hard",
+      "tracks": 51
+    },
+    {
+      "id": 56,
+      "name": "Stand_To_Crouch",
+      "tracks": 51
+    },
+    {
+      "id": 57,
+      "name": "Crouch_To_Stand",
+      "tracks": 51
+    },
+    {
+      "id": 58,
+      "name": "Crouch_Idle",
+      "tracks": 51
+    },
+    {
+      "id": 59,
+      "name": "Crouch_Forward",
+      "tracks": 53
+    },
+    {
+      "id": 60,
+      "name": "Crouch_Backward",
+      "tracks": 53
+    },
+    {
+      "id": 61,
+      "name": "Crouch_Left",
+      "tracks": 53
+    },
+    {
+      "id": 62,
+      "name": "Crouch_Right",
+      "tracks": 53
+    },
+    {
+      "id": 63,
+      "name": "Crouch_Forward_Left",
+      "tracks": 53
+    },
+    {
+      "id": 64,
+      "name": "Crouch_Forward_Right",
+      "tracks": 54
+    },
+    {
+      "id": 65,
+      "name": "Crouch_Backward_Left",
+      "tracks": 53
+    },
+    {
+      "id": 66,
+      "name": "Crouch_Backward_Right",
+      "tracks": 53
+    },
+    {
+      "id": 67,
+      "name": "Crouch_Turn_Left",
+      "tracks": 51
+    },
+    {
+      "id": 68,
+      "name": "Crouch_Turn_Right",
+      "tracks": 51
+    },
+    {
+      "id": 69,
+      "name": "Crouch_Aim",
+      "tracks": 51
+    },
+    {
+      "id": 70,
+      "name": "Crouch_Fire",
+      "tracks": 51
+    },
+    {
+      "id": 83,
+      "name": "Rifle_Idle",
+      "tracks": 51
+    },
+    {
+      "id": 95,
+      "name": "Pistol_Idle",
+      "tracks": 51
+    },
+    {
+      "id": 108,
+      "name": "Rifle_Hip_Fire",
+      "tracks": 51
+    },
+    {
+      "id": 109,
+      "name": "Rifle_ADS_Fire",
+      "tracks": 51
+    },
+    {
+      "id": 117,
+      "name": "Pistol_Fire",
+      "tracks": 51
+    },
+    {
+      "id": 120,
+      "name": "Aim_Start",
+      "tracks": 51
+    },
+    {
+      "id": 121,
+      "name": "Aim_Idle",
+      "tracks": 51
+    },
+    {
+      "id": 122,
+      "name": "Aim_End",
+      "tracks": 51
+    },
+    {
+      "id": 123,
+      "name": "Aim_Up",
+      "tracks": 51
+    },
+    {
+      "id": 124,
+      "name": "Aim_Down",
+      "tracks": 51
+    },
+    {
+      "id": 125,
+      "name": "Aim_Left",
+      "tracks": 51
+    },
+    {
+      "id": 126,
+      "name": "Aim_Right",
+      "tracks": 51
+    },
+    {
+      "id": 167,
+      "name": "Medikit_Take_Out",
+      "tracks": 51
+    },
+    {
+      "id": 168,
+      "name": "Medikit_Start",
+      "tracks": 51
+    },
+    {
+      "id": 169,
+      "name": "Medikit_Use_Loop",
+      "tracks": 51
+    },
+    {
+      "id": 170,
+      "name": "Medikit_Finish",
+      "tracks": 51
+    },
+    {
+      "id": 171,
+      "name": "Medikit_Cancel",
+      "tracks": 51
+    },
+    {
+      "id": 179,
+      "name": "Hit_Front",
+      "tracks": 51
+    },
+    {
+      "id": 180,
+      "name": "Hit_Back",
+      "tracks": 51
+    },
+    {
+      "id": 181,
+      "name": "Hit_Left",
+      "tracks": 51
+    },
+    {
+      "id": 182,
+      "name": "Hit_Right",
+      "tracks": 51
+    },
+    {
+      "id": 257,
+      "name": "Lobby_Idle",
+      "tracks": 51
+    },
+    {
+      "id": 260,
+      "name": "Lobby_Ready",
+      "tracks": 51
+    },
+    {
+      "id": 262,
+      "name": "Victory_Pose",
+      "tracks": 51
+    },
+    {
+      "id": 263,
+      "name": "Victory_Celebration",
+      "tracks": 51
+    },
+    {
+      "id": 265,
+      "name": "Defeat_Reaction",
+      "tracks": 51
+    }
+  ]
+}

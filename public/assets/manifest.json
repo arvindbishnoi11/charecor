@@ -1,0 +1,2068 @@
+[
+  {
+    "id": 1,
+    "name": "Idle_Normal",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 3.4,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 2,
+    "name": "Idle_Breathing",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 3.8,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 3,
+    "name": "Idle_Relaxed",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 3.0,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 4,
+    "name": "Idle_Alert",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 3.4,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 5,
+    "name": "Idle_Combat",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 3.8,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 6,
+    "name": "Idle_Look_Left",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.8,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 7,
+    "name": "Idle_Look_Right",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.8,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 8,
+    "name": "Idle_Look_Up",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.8,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 9,
+    "name": "Idle_Look_Down",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.8,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 10,
+    "name": "Idle_Check_Weapon",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 2.4,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 0.864,
+        "type": "prop:show"
+      },
+      {
+        "time": 2.136,
+        "type": "prop:hide"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Walk_Forward",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.1666666666666667,
+    "loop": true,
+    "nominalSpeed": 1.35,
+    "events": []
+  },
+  {
+    "id": 12,
+    "name": "Walk_Backward",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.1666666666666667,
+    "loop": true,
+    "nominalSpeed": 1.09,
+    "events": []
+  },
+  {
+    "id": 13,
+    "name": "Walk_Left",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.1666666666666667,
+    "loop": true,
+    "nominalSpeed": 1.09,
+    "events": []
+  },
+  {
+    "id": 14,
+    "name": "Walk_Right",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.1666666666666667,
+    "loop": true,
+    "nominalSpeed": 1.09,
+    "events": []
+  },
+  {
+    "id": 15,
+    "name": "Walk_Forward_Left",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.1666666666666667,
+    "loop": true,
+    "nominalSpeed": 1.24,
+    "events": []
+  },
+  {
+    "id": 16,
+    "name": "Walk_Forward_Right",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.1666666666666667,
+    "loop": true,
+    "nominalSpeed": 1.24,
+    "events": []
+  },
+  {
+    "id": 17,
+    "name": "Walk_Backward_Left",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.1666666666666667,
+    "loop": true,
+    "nominalSpeed": 1.09,
+    "events": []
+  },
+  {
+    "id": 18,
+    "name": "Walk_Backward_Right",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.1666666666666667,
+    "loop": true,
+    "nominalSpeed": 1.09,
+    "events": []
+  },
+  {
+    "id": 19,
+    "name": "Turn_Left_45",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 0.6666666666666666,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 20,
+    "name": "Turn_Right_45",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 0.6666666666666666,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 21,
+    "name": "Turn_Left_90",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 0.9,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 22,
+    "name": "Turn_Right_90",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 0.9,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 23,
+    "name": "Turn_Left_180",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.3,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 24,
+    "name": "Turn_Right_180",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 1.3,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 25,
+    "name": "Walk_Stop",
+    "category": "Basic Idle & Movement",
+    "pack": "basic",
+    "duration": 0.6333333333333333,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 26,
+    "name": "Run_Forward",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.8,
+    "loop": true,
+    "nominalSpeed": 3.18,
+    "events": []
+  },
+  {
+    "id": 27,
+    "name": "Run_Backward",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.8,
+    "loop": true,
+    "nominalSpeed": 2.34,
+    "events": []
+  },
+  {
+    "id": 28,
+    "name": "Run_Left",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.8,
+    "loop": true,
+    "nominalSpeed": 2.34,
+    "events": []
+  },
+  {
+    "id": 29,
+    "name": "Run_Right",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.8,
+    "loop": true,
+    "nominalSpeed": 2.34,
+    "events": []
+  },
+  {
+    "id": 30,
+    "name": "Run_Forward_Left",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.8,
+    "loop": true,
+    "nominalSpeed": 2.72,
+    "events": []
+  },
+  {
+    "id": 31,
+    "name": "Run_Forward_Right",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.8,
+    "loop": true,
+    "nominalSpeed": 2.72,
+    "events": []
+  },
+  {
+    "id": 32,
+    "name": "Run_Backward_Left",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.8,
+    "loop": true,
+    "nominalSpeed": 2.34,
+    "events": []
+  },
+  {
+    "id": 33,
+    "name": "Run_Backward_Right",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.8,
+    "loop": true,
+    "nominalSpeed": 2.34,
+    "events": []
+  },
+  {
+    "id": 34,
+    "name": "Sprint_Forward",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.6666666666666666,
+    "loop": true,
+    "nominalSpeed": 4.45,
+    "events": []
+  },
+  {
+    "id": 35,
+    "name": "Sprint_Forward_Left",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.6666666666666666,
+    "loop": true,
+    "nominalSpeed": 4.16,
+    "events": []
+  },
+  {
+    "id": 36,
+    "name": "Sprint_Forward_Right",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.6666666666666666,
+    "loop": true,
+    "nominalSpeed": 4.16,
+    "events": []
+  },
+  {
+    "id": 37,
+    "name": "Sprint_Start",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.8,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 38,
+    "name": "Sprint_Stop",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.8,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 39,
+    "name": "Run_To_Sprint",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.8,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 40,
+    "name": "Sprint_To_Run",
+    "category": "Running & Sprinting",
+    "pack": "running",
+    "duration": 0.8,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 41,
+    "name": "Jump_Start",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 0.43333333333333335,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 42,
+    "name": "Jump_Up",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 0.7333333333333333,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 43,
+    "name": "Jump_Air",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 0.8666666666666667,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 44,
+    "name": "Jump_Forward",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 0.8333333333333334,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 45,
+    "name": "Jump_Backward",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 0.8,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 46,
+    "name": "Jump_Left",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 0.8,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 47,
+    "name": "Jump_Right",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 0.8,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 48,
+    "name": "Jump_Run",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 0.7666666666666667,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 49,
+    "name": "Jump_Sprint",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 0.7333333333333333,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 50,
+    "name": "Fall_Short",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 0.6666666666666666,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 51,
+    "name": "Fall_Long",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 1.3333333333333333,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 52,
+    "name": "Fall_Free",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 1.4666666666666666,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 53,
+    "name": "Land_Soft",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 0.5666666666666667,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 0.136,
+        "type": "dust"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Land_Hard",
+    "category": "Jumping & Landing",
+    "pack": "mobility",
+    "duration": 0.8666666666666667,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 0.208,
+        "type": "dust"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Land_Roll",
+    "category": "Jumping & Landing"
+  },
+  {
+    "id": 56,
+    "name": "Stand_To_Crouch",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 0.6666666666666666,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 57,
+    "name": "Crouch_To_Stand",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 0.6666666666666666,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 58,
+    "name": "Crouch_Idle",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 3.0,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 59,
+    "name": "Crouch_Forward",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 1.1,
+    "loop": true,
+    "nominalSpeed": 0.93,
+    "events": []
+  },
+  {
+    "id": 60,
+    "name": "Crouch_Backward",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 1.1,
+    "loop": true,
+    "nominalSpeed": 0.75,
+    "events": []
+  },
+  {
+    "id": 61,
+    "name": "Crouch_Left",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 1.1,
+    "loop": true,
+    "nominalSpeed": 0.93,
+    "events": []
+  },
+  {
+    "id": 62,
+    "name": "Crouch_Right",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 1.1,
+    "loop": true,
+    "nominalSpeed": 0.93,
+    "events": []
+  },
+  {
+    "id": 63,
+    "name": "Crouch_Forward_Left",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 1.1,
+    "loop": true,
+    "nominalSpeed": 0.93,
+    "events": []
+  },
+  {
+    "id": 64,
+    "name": "Crouch_Forward_Right",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 1.1,
+    "loop": true,
+    "nominalSpeed": 0.93,
+    "events": []
+  },
+  {
+    "id": 65,
+    "name": "Crouch_Backward_Left",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 1.1,
+    "loop": true,
+    "nominalSpeed": 0.75,
+    "events": []
+  },
+  {
+    "id": 66,
+    "name": "Crouch_Backward_Right",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 1.1,
+    "loop": true,
+    "nominalSpeed": 0.75,
+    "events": []
+  },
+  {
+    "id": 67,
+    "name": "Crouch_Turn_Left",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 0.8666666666666667,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 68,
+    "name": "Crouch_Turn_Right",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 0.8666666666666667,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 69,
+    "name": "Crouch_Aim",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 1.9,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 70,
+    "name": "Crouch_Fire",
+    "category": "Crouch Movement",
+    "pack": "mobility",
+    "duration": 0.6666666666666666,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 0.16,
+        "type": "pulse"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Stand_To_Prone",
+    "category": "Prone Movement"
+  },
+  {
+    "id": 72,
+    "name": "Prone_To_Stand",
+    "category": "Prone Movement"
+  },
+  {
+    "id": 73,
+    "name": "Crouch_To_Prone",
+    "category": "Prone Movement"
+  },
+  {
+    "id": 74,
+    "name": "Prone_To_Crouch",
+    "category": "Prone Movement"
+  },
+  {
+    "id": 75,
+    "name": "Prone_Idle",
+    "category": "Prone Movement"
+  },
+  {
+    "id": 76,
+    "name": "Prone_Forward",
+    "category": "Prone Movement"
+  },
+  {
+    "id": 77,
+    "name": "Prone_Backward",
+    "category": "Prone Movement"
+  },
+  {
+    "id": 78,
+    "name": "Prone_Left",
+    "category": "Prone Movement"
+  },
+  {
+    "id": 79,
+    "name": "Prone_Right",
+    "category": "Prone Movement"
+  },
+  {
+    "id": 80,
+    "name": "Prone_Aim",
+    "category": "Prone Movement"
+  },
+  {
+    "id": 81,
+    "name": "Prone_Fire",
+    "category": "Prone Movement"
+  },
+  {
+    "id": 82,
+    "name": "Prone_Reload",
+    "category": "Prone Movement"
+  },
+  {
+    "id": 83,
+    "name": "Rifle_Idle",
+    "category": "Weapon Handling",
+    "pack": "aim",
+    "duration": 1.6,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 84,
+    "name": "Rifle_Equip",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 85,
+    "name": "Rifle_Unequip",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 86,
+    "name": "SMG_Idle",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 87,
+    "name": "SMG_Equip",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 88,
+    "name": "SMG_Unequip",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 89,
+    "name": "Shotgun_Idle",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 90,
+    "name": "Shotgun_Equip",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 91,
+    "name": "Shotgun_Unequip",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 92,
+    "name": "Sniper_Idle",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 93,
+    "name": "Sniper_Equip",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 94,
+    "name": "Sniper_Unequip",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 95,
+    "name": "Pistol_Idle",
+    "category": "Weapon Handling",
+    "pack": "aim",
+    "duration": 1.6,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 96,
+    "name": "Pistol_Equip",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 97,
+    "name": "Pistol_Unequip",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 98,
+    "name": "Dual_Pistol_Idle",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 99,
+    "name": "Dual_Pistol_Equip",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 100,
+    "name": "LMG_Idle",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 101,
+    "name": "LMG_Equip",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 102,
+    "name": "Weapon_Switch_Primary",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 103,
+    "name": "Weapon_Switch_Secondary",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 104,
+    "name": "Weapon_Holster",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 105,
+    "name": "Weapon_Draw",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 106,
+    "name": "Weapon_Inspect",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 107,
+    "name": "Weapon_Lower",
+    "category": "Weapon Handling"
+  },
+  {
+    "id": 108,
+    "name": "Rifle_Hip_Fire",
+    "category": "Shooting & Aiming",
+    "pack": "aim",
+    "duration": 0.4666666666666667,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 0.112,
+        "type": "pulse"
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Rifle_ADS_Fire",
+    "category": "Shooting & Aiming",
+    "pack": "aim",
+    "duration": 0.4666666666666667,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 0.112,
+        "type": "pulse"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Rifle_Auto_Fire",
+    "category": "Shooting & Aiming"
+  },
+  {
+    "id": 111,
+    "name": "SMG_Hip_Fire",
+    "category": "Shooting & Aiming"
+  },
+  {
+    "id": 112,
+    "name": "SMG_ADS_Fire",
+    "category": "Shooting & Aiming"
+  },
+  {
+    "id": 113,
+    "name": "Shotgun_Fire",
+    "category": "Shooting & Aiming"
+  },
+  {
+    "id": 114,
+    "name": "Shotgun_Pump",
+    "category": "Shooting & Aiming"
+  },
+  {
+    "id": 115,
+    "name": "Sniper_Fire",
+    "category": "Shooting & Aiming"
+  },
+  {
+    "id": 116,
+    "name": "Sniper_Bolt",
+    "category": "Shooting & Aiming"
+  },
+  {
+    "id": 117,
+    "name": "Pistol_Fire",
+    "category": "Shooting & Aiming",
+    "pack": "aim",
+    "duration": 0.4666666666666667,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 0.112,
+        "type": "pulse"
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Dual_Pistol_Fire",
+    "category": "Shooting & Aiming"
+  },
+  {
+    "id": 119,
+    "name": "LMG_Fire",
+    "category": "Shooting & Aiming"
+  },
+  {
+    "id": 120,
+    "name": "Aim_Start",
+    "category": "Shooting & Aiming",
+    "pack": "aim",
+    "duration": 0.5333333333333333,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 121,
+    "name": "Aim_Idle",
+    "category": "Shooting & Aiming",
+    "pack": "aim",
+    "duration": 1.6,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 122,
+    "name": "Aim_End",
+    "category": "Shooting & Aiming",
+    "pack": "aim",
+    "duration": 0.5333333333333333,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 123,
+    "name": "Aim_Up",
+    "category": "Shooting & Aiming",
+    "pack": "aim",
+    "duration": 1.4666666666666666,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 124,
+    "name": "Aim_Down",
+    "category": "Shooting & Aiming",
+    "pack": "aim",
+    "duration": 1.4666666666666666,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 125,
+    "name": "Aim_Left",
+    "category": "Shooting & Aiming",
+    "pack": "aim",
+    "duration": 1.4666666666666666,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 126,
+    "name": "Aim_Right",
+    "category": "Shooting & Aiming",
+    "pack": "aim",
+    "duration": 1.4666666666666666,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 127,
+    "name": "Recoil_Recovery",
+    "category": "Shooting & Aiming"
+  },
+  {
+    "id": 128,
+    "name": "Rifle_Reload",
+    "category": "Reloading"
+  },
+  {
+    "id": 129,
+    "name": "Rifle_Empty_Reload",
+    "category": "Reloading"
+  },
+  {
+    "id": 130,
+    "name": "SMG_Reload",
+    "category": "Reloading"
+  },
+  {
+    "id": 131,
+    "name": "SMG_Empty_Reload",
+    "category": "Reloading"
+  },
+  {
+    "id": 132,
+    "name": "Shotgun_Reload_Start",
+    "category": "Reloading"
+  },
+  {
+    "id": 133,
+    "name": "Shotgun_Insert_Shell",
+    "category": "Reloading"
+  },
+  {
+    "id": 134,
+    "name": "Shotgun_Reload_End",
+    "category": "Reloading"
+  },
+  {
+    "id": 135,
+    "name": "Double_Barrel_Reload",
+    "category": "Reloading"
+  },
+  {
+    "id": 136,
+    "name": "Sniper_Reload",
+    "category": "Reloading"
+  },
+  {
+    "id": 137,
+    "name": "Sniper_Empty_Reload",
+    "category": "Reloading"
+  },
+  {
+    "id": 138,
+    "name": "Pistol_Reload",
+    "category": "Reloading"
+  },
+  {
+    "id": 139,
+    "name": "Pistol_Empty_Reload",
+    "category": "Reloading"
+  },
+  {
+    "id": 140,
+    "name": "Dual_Pistol_Reload",
+    "category": "Reloading"
+  },
+  {
+    "id": 141,
+    "name": "LMG_Reload",
+    "category": "Reloading"
+  },
+  {
+    "id": 142,
+    "name": "Reload_Cancel",
+    "category": "Reloading"
+  },
+  {
+    "id": 143,
+    "name": "Fist_Idle",
+    "category": "Melee Combat"
+  },
+  {
+    "id": 144,
+    "name": "Punch_Left",
+    "category": "Melee Combat"
+  },
+  {
+    "id": 145,
+    "name": "Punch_Right",
+    "category": "Melee Combat"
+  },
+  {
+    "id": 146,
+    "name": "Punch_Combo",
+    "category": "Melee Combat"
+  },
+  {
+    "id": 147,
+    "name": "Punch_Heavy",
+    "category": "Melee Combat"
+  },
+  {
+    "id": 148,
+    "name": "Kick_Front",
+    "category": "Melee Combat"
+  },
+  {
+    "id": 149,
+    "name": "Melee_Equip",
+    "category": "Melee Combat"
+  },
+  {
+    "id": 150,
+    "name": "Melee_Unequip",
+    "category": "Melee Combat"
+  },
+  {
+    "id": 151,
+    "name": "Melee_Swing_Left",
+    "category": "Melee Combat"
+  },
+  {
+    "id": 152,
+    "name": "Melee_Swing_Right",
+    "category": "Melee Combat"
+  },
+  {
+    "id": 153,
+    "name": "Melee_Overhead",
+    "category": "Melee Combat"
+  },
+  {
+    "id": 154,
+    "name": "Melee_Inspect",
+    "category": "Melee Combat"
+  },
+  {
+    "id": 155,
+    "name": "Grenade_Equip",
+    "category": "Grenade & Gloo Wall"
+  },
+  {
+    "id": 156,
+    "name": "Grenade_Hold",
+    "category": "Grenade & Gloo Wall"
+  },
+  {
+    "id": 157,
+    "name": "Grenade_Prepare",
+    "category": "Grenade & Gloo Wall"
+  },
+  {
+    "id": 158,
+    "name": "Grenade_Aim",
+    "category": "Grenade & Gloo Wall"
+  },
+  {
+    "id": 159,
+    "name": "Grenade_Throw",
+    "category": "Grenade & Gloo Wall"
+  },
+  {
+    "id": 160,
+    "name": "Grenade_Throw_Low",
+    "category": "Grenade & Gloo Wall"
+  },
+  {
+    "id": 161,
+    "name": "Grenade_Cancel",
+    "category": "Grenade & Gloo Wall"
+  },
+  {
+    "id": 162,
+    "name": "Smoke_Throw",
+    "category": "Grenade & Gloo Wall"
+  },
+  {
+    "id": 163,
+    "name": "GlooWall_Equip",
+    "category": "Grenade & Gloo Wall"
+  },
+  {
+    "id": 164,
+    "name": "GlooWall_Aim",
+    "category": "Grenade & Gloo Wall"
+  },
+  {
+    "id": 165,
+    "name": "GlooWall_Place",
+    "category": "Grenade & Gloo Wall"
+  },
+  {
+    "id": 166,
+    "name": "GlooWall_Cancel",
+    "category": "Grenade & Gloo Wall"
+  },
+  {
+    "id": 167,
+    "name": "Medikit_Take_Out",
+    "category": "Medikit & Healing",
+    "pack": "utility",
+    "duration": 0.9,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 0.423,
+        "type": "medikit:show"
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "name": "Medikit_Start",
+    "category": "Medikit & Healing",
+    "pack": "utility",
+    "duration": 0.6333333333333333,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 0.5447,
+        "type": "heal:start"
+      }
+    ]
+  },
+  {
+    "id": 169,
+    "name": "Medikit_Use_Loop",
+    "category": "Medikit & Healing",
+    "pack": "utility",
+    "duration": 1.3,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 0.65,
+        "type": "heal:pulse"
+      }
+    ]
+  },
+  {
+    "id": 170,
+    "name": "Medikit_Finish",
+    "category": "Medikit & Healing",
+    "pack": "utility",
+    "duration": 0.8333333333333334,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 0.4333,
+        "type": "heal:finish"
+      },
+      {
+        "time": 0.625,
+        "type": "medikit:hide"
+      }
+    ]
+  },
+  {
+    "id": 171,
+    "name": "Medikit_Cancel",
+    "category": "Medikit & Healing",
+    "pack": "utility",
+    "duration": 0.6,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 0.174,
+        "type": "heal:cancel"
+      },
+      {
+        "time": 0.348,
+        "type": "medikit:hide"
+      }
+    ]
+  },
+  {
+    "id": 172,
+    "name": "Bandage_Use",
+    "category": "Medikit & Healing"
+  },
+  {
+    "id": 173,
+    "name": "Healing_Injection",
+    "category": "Medikit & Healing"
+  },
+  {
+    "id": 174,
+    "name": "Energy_Drink",
+    "category": "Medikit & Healing"
+  },
+  {
+    "id": 175,
+    "name": "Mushroom_Eat",
+    "category": "Medikit & Healing"
+  },
+  {
+    "id": 176,
+    "name": "Armor_Repair",
+    "category": "Medikit & Healing"
+  },
+  {
+    "id": 177,
+    "name": "Helmet_Repair",
+    "category": "Medikit & Healing"
+  },
+  {
+    "id": 178,
+    "name": "Healing_Item_Store",
+    "category": "Medikit & Healing"
+  },
+  {
+    "id": 179,
+    "name": "Hit_Front",
+    "category": "Damage & Death",
+    "pack": "utility",
+    "duration": 0.7333333333333333,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 180,
+    "name": "Hit_Back",
+    "category": "Damage & Death",
+    "pack": "utility",
+    "duration": 0.7333333333333333,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 181,
+    "name": "Hit_Left",
+    "category": "Damage & Death",
+    "pack": "utility",
+    "duration": 0.7333333333333333,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 182,
+    "name": "Hit_Right",
+    "category": "Damage & Death",
+    "pack": "utility",
+    "duration": 0.7333333333333333,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 183,
+    "name": "Hit_Head",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 184,
+    "name": "Hit_Chest",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 185,
+    "name": "Hit_Arm_Left",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 186,
+    "name": "Hit_Arm_Right",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 187,
+    "name": "Hit_Leg_Left",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 188,
+    "name": "Hit_Leg_Right",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 189,
+    "name": "Low_HP_Idle",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 190,
+    "name": "Low_HP_Run",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 191,
+    "name": "Stagger_Backward",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 192,
+    "name": "Stagger_Forward",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 193,
+    "name": "Death_Front",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 194,
+    "name": "Death_Back",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 195,
+    "name": "Death_Left",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 196,
+    "name": "Death_Right",
+    "category": "Damage & Death"
+  },
+  {
+    "id": 197,
+    "name": "Knockdown_Start",
+    "category": "Knockdown & Revive"
+  },
+  {
+    "id": 198,
+    "name": "Knockdown_Idle",
+    "category": "Knockdown & Revive"
+  },
+  {
+    "id": 199,
+    "name": "Knockdown_Crawl_Forward",
+    "category": "Knockdown & Revive"
+  },
+  {
+    "id": 200,
+    "name": "Knockdown_Crawl_Backward",
+    "category": "Knockdown & Revive"
+  },
+  {
+    "id": 201,
+    "name": "Knockdown_Crawl_Left",
+    "category": "Knockdown & Revive"
+  },
+  {
+    "id": 202,
+    "name": "Knockdown_Crawl_Right",
+    "category": "Knockdown & Revive"
+  },
+  {
+    "id": 203,
+    "name": "Knockdown_Death",
+    "category": "Knockdown & Revive"
+  },
+  {
+    "id": 204,
+    "name": "Revive_Start",
+    "category": "Knockdown & Revive"
+  },
+  {
+    "id": 205,
+    "name": "Revive_Loop",
+    "category": "Knockdown & Revive"
+  },
+  {
+    "id": 206,
+    "name": "Revive_Finish",
+    "category": "Knockdown & Revive"
+  },
+  {
+    "id": 207,
+    "name": "Being_Revived",
+    "category": "Knockdown & Revive"
+  },
+  {
+    "id": 208,
+    "name": "Self_Revive",
+    "category": "Knockdown & Revive"
+  },
+  {
+    "id": 209,
+    "name": "Pickup_Ground",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 210,
+    "name": "Pickup_Standing",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 211,
+    "name": "Pickup_Weapon",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 212,
+    "name": "Pickup_Ammo",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 213,
+    "name": "Loot_Box_Open",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 214,
+    "name": "Loot_Box_Search",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 215,
+    "name": "Door_Open",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 216,
+    "name": "Door_Close",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 217,
+    "name": "Window_Vault",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 218,
+    "name": "Wall_Vault",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 219,
+    "name": "Fence_Vault",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 220,
+    "name": "Ladder_Enter",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 221,
+    "name": "Ladder_Climb_Up",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 222,
+    "name": "Ladder_Climb_Down",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 223,
+    "name": "Ladder_Exit",
+    "category": "Environmental Interaction"
+  },
+  {
+    "id": 224,
+    "name": "Water_Enter",
+    "category": "Swimming"
+  },
+  {
+    "id": 225,
+    "name": "Water_Exit",
+    "category": "Swimming"
+  },
+  {
+    "id": 226,
+    "name": "Swim_Idle",
+    "category": "Swimming"
+  },
+  {
+    "id": 227,
+    "name": "Swim_Forward",
+    "category": "Swimming"
+  },
+  {
+    "id": 228,
+    "name": "Swim_Backward",
+    "category": "Swimming"
+  },
+  {
+    "id": 229,
+    "name": "Swim_Left",
+    "category": "Swimming"
+  },
+  {
+    "id": 230,
+    "name": "Swim_Right",
+    "category": "Swimming"
+  },
+  {
+    "id": 231,
+    "name": "Swim_Fast",
+    "category": "Swimming"
+  },
+  {
+    "id": 232,
+    "name": "Swim_Dive",
+    "category": "Swimming"
+  },
+  {
+    "id": 233,
+    "name": "Swim_Surface",
+    "category": "Swimming"
+  },
+  {
+    "id": 234,
+    "name": "Car_Enter",
+    "category": "Vehicle Interaction"
+  },
+  {
+    "id": 235,
+    "name": "Car_Exit",
+    "category": "Vehicle Interaction"
+  },
+  {
+    "id": 236,
+    "name": "Car_Driver_Idle",
+    "category": "Vehicle Interaction"
+  },
+  {
+    "id": 237,
+    "name": "Car_Steer_Left",
+    "category": "Vehicle Interaction"
+  },
+  {
+    "id": 238,
+    "name": "Car_Steer_Right",
+    "category": "Vehicle Interaction"
+  },
+  {
+    "id": 239,
+    "name": "Car_Passenger_Idle",
+    "category": "Vehicle Interaction"
+  },
+  {
+    "id": 240,
+    "name": "Bike_Mount",
+    "category": "Vehicle Interaction"
+  },
+  {
+    "id": 241,
+    "name": "Bike_Dismount",
+    "category": "Vehicle Interaction"
+  },
+  {
+    "id": 242,
+    "name": "Bike_Ride",
+    "category": "Vehicle Interaction"
+  },
+  {
+    "id": 243,
+    "name": "Bike_Lean_Left",
+    "category": "Vehicle Interaction"
+  },
+  {
+    "id": 244,
+    "name": "Bike_Lean_Right",
+    "category": "Vehicle Interaction"
+  },
+  {
+    "id": 245,
+    "name": "Vehicle_Passenger_Aim",
+    "category": "Vehicle Interaction"
+  },
+  {
+    "id": 246,
+    "name": "Plane_Jump",
+    "category": "Parachute & Skydiving"
+  },
+  {
+    "id": 247,
+    "name": "Skydive_Start",
+    "category": "Parachute & Skydiving"
+  },
+  {
+    "id": 248,
+    "name": "Skydive_Idle",
+    "category": "Parachute & Skydiving"
+  },
+  {
+    "id": 249,
+    "name": "Skydive_Forward",
+    "category": "Parachute & Skydiving"
+  },
+  {
+    "id": 250,
+    "name": "Skydive_Left",
+    "category": "Parachute & Skydiving"
+  },
+  {
+    "id": 251,
+    "name": "Skydive_Right",
+    "category": "Parachute & Skydiving"
+  },
+  {
+    "id": 252,
+    "name": "Parachute_Open",
+    "category": "Parachute & Skydiving"
+  },
+  {
+    "id": 253,
+    "name": "Parachute_Glide",
+    "category": "Parachute & Skydiving"
+  },
+  {
+    "id": 254,
+    "name": "Parachute_Steer",
+    "category": "Parachute & Skydiving"
+  },
+  {
+    "id": 255,
+    "name": "Parachute_Land",
+    "category": "Parachute & Skydiving"
+  },
+  {
+    "id": 256,
+    "name": "Lobby_Enter",
+    "category": "Lobby & Victory"
+  },
+  {
+    "id": 257,
+    "name": "Lobby_Idle",
+    "category": "Lobby & Victory",
+    "pack": "lobby",
+    "duration": 4.0,
+    "loop": true,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 258,
+    "name": "Lobby_Weapon_Show",
+    "category": "Lobby & Victory"
+  },
+  {
+    "id": 259,
+    "name": "Lobby_Character_Select",
+    "category": "Lobby & Victory"
+  },
+  {
+    "id": 260,
+    "name": "Lobby_Ready",
+    "category": "Lobby & Victory",
+    "pack": "lobby",
+    "duration": 2.0,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 0.74,
+        "type": "spark"
+      }
+    ]
+  },
+  {
+    "id": 261,
+    "name": "Match_Introduction",
+    "category": "Lobby & Victory"
+  },
+  {
+    "id": 262,
+    "name": "Victory_Pose",
+    "category": "Lobby & Victory",
+    "pack": "lobby",
+    "duration": 3.4,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 1.156,
+        "type": "ring"
+      }
+    ]
+  },
+  {
+    "id": 263,
+    "name": "Victory_Celebration",
+    "category": "Lobby & Victory",
+    "pack": "lobby",
+    "duration": 4.2,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": [
+      {
+        "time": 1.68,
+        "type": "ring"
+      },
+      {
+        "time": 2.226,
+        "type": "spark"
+      }
+    ]
+  },
+  {
+    "id": 264,
+    "name": "MVP_Showcase",
+    "category": "Lobby & Victory"
+  },
+  {
+    "id": 265,
+    "name": "Defeat_Reaction",
+    "category": "Lobby & Victory",
+    "pack": "lobby",
+    "duration": 3.1,
+    "loop": false,
+    "nominalSpeed": 0,
+    "events": []
+  },
+  {
+    "id": 266,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 267,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 268,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 269,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 270,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 271,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 272,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 273,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 274,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 275,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 276,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 277,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 278,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 279,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 280,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 281,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 282,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 283,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 284,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 285,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 286,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 287,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 288,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 289,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 290,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 291,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 292,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 293,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 294,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 295,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 296,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 297,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 298,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 299,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  },
+  {
+    "id": 300,
+    "name": null,
+    "category": "Premium VFX Emotes"
+  }
+]

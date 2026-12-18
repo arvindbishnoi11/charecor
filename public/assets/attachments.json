@@ -1,0 +1,11 @@
+{
+  "unarmed": null,
+  "rifle": {"socket":"RightHandSocket","length":0.73,"height":0.087,"color":"#4e5360","grip":[0,-0.05,0.02]},
+  "smg": {"socket":"RightHandSocket","length":0.45,"height":0.092,"color":"#565447","grip":[0,-0.05,0.025]},
+  "shotgun": {"socket":"RightHandSocket","length":0.83,"height":0.062,"color":"#775842","grip":[0,-0.05,0.02]},
+  "sniper": {"socket":"RightHandSocket","length":0.94,"height":0.071,"color":"#515b61","grip":[0,-0.055,0.03]},
+  "pistol": {"socket":"RightHandSocket","length":0.24,"height":0.06,"color":"#62626e","grip":[0,-0.046,0.01]},
+  "dual pistol": {"socket":"RightHandSocket","offhand":"LeftHandSocket","length":0.24,"height":0.06,"color":"#62626e","grip":[0,-0.046,0.01]},
+  "lmg": {"socket":"RightHandSocket","length":0.85,"height":0.12,"color":"#5a5a4b","grip":[0,-0.065,0.03]},
+  "melee": {"socket":"RightHandSocket","length":0.38,"height":0.04,"color":"#636b73","grip":[0,-0.02,0.02]}
+}

@@ -1,0 +1,108 @@
+{
+  "10": [
+    {
+      "time": 0.864,
+      "type": "prop:show"
+    },
+    {
+      "time": 2.136,
+      "type": "prop:hide"
+    }
+  ],
+  "53": [
+    {
+      "time": 0.136,
+      "type": "dust"
+    }
+  ],
+  "54": [
+    {
+      "time": 0.208,
+      "type": "dust"
+    }
+  ],
+  "70": [
+    {
+      "time": 0.16,
+      "type": "pulse"
+    }
+  ],
+  "108": [
+    {
+      "time": 0.112,
+      "type": "pulse"
+    }
+  ],
+  "109": [
+    {
+      "time": 0.112,
+      "type": "pulse"
+    }
+  ],
+  "117": [
+    {
+      "time": 0.112,
+      "type": "pulse"
+    }
+  ],
+  "167": [
+    {
+      "time": 0.423,
+      "type": "medikit:show"
+    }
+  ],
+  "168": [
+    {
+      "time": 0.5447,
+      "type": "heal:start"
+    }
+  ],
+  "169": [
+    {
+      "time": 0.65,
+      "type": "heal:pulse"
+    }
+  ],
+  "170": [
+    {
+      "time": 0.4333,
+      "type": "heal:finish"
+    },
+    {
+      "time": 0.625,
+      "type": "medikit:hide"
+    }
+  ],
+  "171": [
+    {
+      "time": 0.174,
+      "type": "heal:cancel"
+    },
+    {
+      "time": 0.348,
+      "type": "medikit:hide"
+    }
+  ],
+  "260": [
+    {
+      "time": 0.74,
+      "type": "spark"
+    }
+  ],
+  "262": [
+    {
+      "time": 1.156,
+      "type": "ring"
+    }
+  ],
+  "263": [
+    {
+      "time": 1.68,
+      "type": "ring"
+    },
+    {
+      "time": 2.226,
+      "type": "spark"
+    }
+  ]
+}
