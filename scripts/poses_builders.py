@@ -374,3 +374,7 @@ import poses_weapons   # noqa: E402,F401  (batches 6-8: handling/shooting/reload
 import poses_combat    # noqa: E402,F401  (batches 9-10: melee, grenade/gloo)
 import poses_survival  # noqa: E402,F401  (batches 11-12: medikit, damage/death)
 import poses_world     # noqa: E402,F401  (batches 13-14: knockdown, environmental)
+import poses_flow      # noqa: E402,F401  (batch 15: swimming; batch 17: skydive/chute)
+import poses_vehicle   # noqa: E402,F401  (batch 16: vehicles)
+import poses_lobby     # noqa: E402,F401  (batch 18: lobby/victory)
+import poses_emotes    # noqa: E402,F401  (batch 19: 35 premium emotes)

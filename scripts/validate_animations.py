@@ -208,7 +208,8 @@ def validate_clip(name, chans, entry, rig, issues):
         hmin, hmax = min(hips_ys), max(hips_ys)
         if cat not in ('Swimming', 'Knockdown & Revive', 'Damage & Death',
                        'Parachute & Skydiving', 'Environmental Interaction',
-                       'Prone Movement', 'Vehicle Interaction'):
+                       'Prone Movement', 'Vehicle Interaction',
+                       'Premium VFX Emotes'):
             if hmax > 1.45 or hmin < 0.35:
                 issues.append((name, 'HIPS', f'hips y range [{hmin:.2f},{hmax:.2f}]'))
 
@@ -217,7 +218,8 @@ def validate_clip(name, chans, entry, rig, issues):
     # to travel backward at exactly gait speed in root space. The failure mode
     # is a stance trajectory that is not a straight, monotonic line (wobble,
     # zigzag, non-constant velocity) — measured as deviation from the chord.
-    if loco:
+    slide_cats_ok = ('Swimming', 'Vehicle Interaction')
+    if loco and cat not in slide_cats_ok:
         for fk, pts in foot_states.items():
             ys = [p[1] for _, p in pts]
             # flat-foot phase sits exactly at ANKLE_H; keep the band tight so
@@ -255,8 +257,13 @@ def validate_clip(name, chans, entry, rig, issues):
         # floating foot check: stance min height should be near the flat-foot
         # ankle height (~0.115) — anything well above means the leg never
         # reaches the ground (typically an unreachable IK target)
-        if min_foot_y > 0.17 and 'Jump' not in name and 'Fall' not in name \
-                and 'Land' not in name and 'Swim' not in name:
+        float_ok_cats = ('Swimming', 'Parachute & Skydiving',
+                         'Premium VFX Emotes', 'Vehicle Interaction',
+                         'Environmental Interaction')
+        if min_foot_y > 0.17 and cat not in float_ok_cats \
+                and not any(k in name for k in ('Jump', 'Fall', 'Land', 'Swim',
+                                                'Skydive', 'Parachute',
+                                                'Plane', 'Vault', 'Ladder')):
             issues.append((name, 'FLOAT', f'feet never near ground (min {min_foot_y:.3f})'))
 
     # ground contact for grounded categories

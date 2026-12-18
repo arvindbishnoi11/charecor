@@ -243,6 +243,10 @@ DURATION_OVERRIDE = {
     "Victory_Celebration": 5.0, "MVP_Showcase": 5.5, "Defeat_Reaction": 4.0,
 }
 
+LOOP_OVERRIDES_FALSE = [  # one-shot clips living in loop-happy categories
+    "Swim_Dive", "Swim_Surface", "Water_Enter", "Water_Exit",
+]
+
 LOOP_OVERRIDES_TRUE = [  # clips that should loop
     "Idle_Normal", "Idle_Breathing", "Idle_Relaxed", "Idle_Alert", "Idle_Combat",
     "Crouch_Idle", "Prone_Idle", "Rifle_Idle", "SMG_Idle", "Shotgun_Idle",
@@ -370,7 +374,11 @@ def build():
             dur = DURATION_OVERRIDE.get(n, d["duration"])
             if n in EMOTE_DURATIONS:
                 dur = EMOTE_DURATIONS[n]
-            loop = n in LOOP_OVERRIDES_TRUE or (d["loop"] and n not in DURATION_OVERRIDE)
+            if n in LOOP_OVERRIDES_FALSE:
+                loop = False
+            else:
+                loop = n in LOOP_OVERRIDES_TRUE or (
+                    d["loop"] and n not in DURATION_OVERRIDE)
             if n in EMOTE_LOOPS:
                 loop = True
             meta = classify(n, cat)
