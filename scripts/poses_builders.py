@@ -371,3 +371,5 @@ def b025(e):
 # --- sub-modules register their own builders on import ---
 import poses_actions   # noqa: E402,F401  (batches 2-5: transitions/jumps/crouch/prone)
 import poses_weapons   # noqa: E402,F401  (batches 6-8: handling/shooting/reload)
+import poses_combat    # noqa: E402,F401  (batches 9-10: melee, grenade/gloo)
+import poses_survival  # noqa: E402,F401  (batches 11-12: medikit, damage/death)

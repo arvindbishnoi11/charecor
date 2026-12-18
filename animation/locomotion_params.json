@@ -216,6 +216,14 @@
    "period": 1.2,
    "duty": 0.6900000000000001,
    "stance_travel": 0.5328
+  },
+  "190_Low_HP_Run": {
+   "gait": "run",
+   "speed": 3.4,
+   "cycles": 2,
+   "period": 0.55,
+   "duty": 0.44,
+   "stance_travel": 0.8228
   }
  }
 }

@@ -1,10 +1,10 @@
 # Animation Validation Report
 
-- Generated: 2026-12-18T14:41:37Z
-- Source GLB: `assets/characters/army3_animated.glb` (4.3 MB)
-- Clips in GLB: 142
-- Clips validated: 142
-- Status counts: {'Tested': 142}
+- Generated: 2026-12-18T15:02:55Z
+- Source GLB: `assets/characters/army3_animated.glb` (5.6 MB)
+- Clips in GLB: 196
+- Clips validated: 196
+- Status counts: {'Tested': 196}
 
 ## Status legend
 - `Tested` = all automated structural + motion checks passed

@@ -80,8 +80,12 @@ def sample_channel(ch, t):
     return tuple(x + (y - x) * u for x, y in zip(a, b))
 
 
-def eval_frame(chans, t, rig, state=None):
-    """Build a SkeletonState at time t from channels."""
+def eval_frame(chans, t, rig, state=None, additive=False):
+    """Build a SkeletonState at time t from channels.
+
+    For additive clips the Hips translation track stores the offset alone,
+    so it is used directly instead of subtracting the rest translation.
+    """
     st = state or SkeletonState(rig)
     # reset to rest
     for b in BONE_SHORT:
@@ -98,9 +102,12 @@ def eval_frame(chans, t, rig, state=None):
             st.local_q[b] = q_norm(tuple(v))
         elif ch['path'] == 'translation':
             if b == 'Hips':
-                st.hips_offset = (v[0] - rig.rest_local_t['Hips'][0],
-                                  v[1] - rig.rest_local_t['Hips'][1],
-                                  v[2] - rig.rest_local_t['Hips'][2])
+                if additive:
+                    st.hips_offset = (v[0], v[1], v[2])
+                else:
+                    st.hips_offset = (v[0] - rig.rest_local_t['Hips'][0],
+                                      v[1] - rig.rest_local_t['Hips'][1],
+                                      v[2] - rig.rest_local_t['Hips'][2])
     st.fk()
     return st
 
@@ -147,8 +154,9 @@ def validate_clip(name, chans, entry, rig, issues):
 
     # loop continuity: sample first/last
     if loop:
-        s0 = eval_frame(chans, 0.0, rig)
-        s1 = eval_frame(chans, dur, rig)
+        add = (entry.get('layer') == 'additive')
+        s0 = eval_frame(chans, 0.0, rig, additive=add)
+        s1 = eval_frame(chans, dur, rig, additive=add)
         worst = 0.0
         worst_b = ''
         for b in BONE_SHORT:
@@ -170,7 +178,7 @@ def validate_clip(name, chans, entry, rig, issues):
     min_foot_y = 99.0
     for i in range(n_samples + 1):
         t = dur * i / n_samples
-        st = eval_frame(chans, t, rig)
+        st = eval_frame(chans, t, rig, additive=(entry.get('layer') == 'additive'))
         for b in BONE_SHORT:
             p = st.world_p[b]
             if any(math.isnan(x) for x in p):

@@ -654,13 +654,19 @@ class ClipBuilder:
             else:
                 vl = [list(q) for _, q in keys]
             add_sampler(tl, vl, 'rotation', b, 5126, 'VEC4')
-        # hips translation (always include if in mask) — glTF wants ABSOLUTE
-        # local translation, frames store rest-relative offsets
+        # hips translation (always include if in mask): glTF wants ABSOLUTE
+        # local translation for normal clips; ADDITIVE clips store the offset
+        # alone so the runtime can add it on top of the base layer (writing
+        # rest+off here would jump the blended pelvis by the rest height).
         if 'Hips' in self.mask:
             keys = reduce_trans(trans_tracks['Hips'])
             tl = [k[0] for k in keys]
-            rt = self.rig.rest_local_t['Hips']
-            vl = [[rt[0] + o[0], rt[1] + o[1], rt[2] + o[2]] for _, o in keys]
+            if self.additive:
+                vl = [[o[0], o[1], o[2]] for _, o in keys]
+            else:
+                rt = self.rig.rest_local_t['Hips']
+                vl = [[rt[0] + o[0], rt[1] + o[1], rt[2] + o[2]]
+                      for _, o in keys]
             add_sampler(tl, vl, 'translation', 'Hips', 5126, 'VEC3')
 
         anim = {'name': self.name, 'channels': channels, 'samplers': samplers}

@@ -201,7 +201,8 @@ def main():
             missing.append(entry['name'])
             continue
         frames = bake_clip(rig, ev, entry['name'], entry['duration'], fps=FPS,
-                           loop=entry['loop'], mask=_mask_for(entry))
+                           loop=entry['loop'], mask=_mask_for(entry),
+                           additive=(entry.get('layer') == 'additive'))
         clip_defs.append((entry, frames))
         if hasattr(ev, 'clip_speed'):
             loco_params[entry['name']] = {
