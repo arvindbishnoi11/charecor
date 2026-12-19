@@ -1,0 +1,7386 @@
+{
+ "version": "1.0",
+ "character": "mott_var01",
+ "source": "army3.fbx",
+ "fps": 30,
+ "playback_fps": 60,
+ "total": 300,
+ "categories": [
+  {
+   "name": "Basic Idle & Movement",
+   "count": 25
+  },
+  {
+   "name": "Running & Sprinting",
+   "count": 15
+  },
+  {
+   "name": "Jumping & Landing",
+   "count": 15
+  },
+  {
+   "name": "Crouch Movement",
+   "count": 15
+  },
+  {
+   "name": "Prone Movement",
+   "count": 12
+  },
+  {
+   "name": "Weapon Handling",
+   "count": 25
+  },
+  {
+   "name": "Shooting & Aiming",
+   "count": 20
+  },
+  {
+   "name": "Reloading",
+   "count": 15
+  },
+  {
+   "name": "Melee Combat",
+   "count": 12
+  },
+  {
+   "name": "Grenade & Gloo Wall",
+   "count": 12
+  },
+  {
+   "name": "Medikit & Healing",
+   "count": 12
+  },
+  {
+   "name": "Damage & Death",
+   "count": 18
+  },
+  {
+   "name": "Knockdown & Revive",
+   "count": 12
+  },
+  {
+   "name": "Environmental Interaction",
+   "count": 15
+  },
+  {
+   "name": "Swimming",
+   "count": 10
+  },
+  {
+   "name": "Vehicle Interaction",
+   "count": 12
+  },
+  {
+   "name": "Parachute & Skydiving",
+   "count": 10
+  },
+  {
+   "name": "Lobby & Victory",
+   "count": 10
+  },
+  {
+   "name": "Premium VFX Emotes",
+   "count": 35
+  }
+ ],
+ "animations": [
+  {
+   "id": 1,
+   "name": "001_Idle_Normal",
+   "animation": "Idle_Normal",
+   "category": "Basic Idle & Movement",
+   "duration": 4.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 2,
+   "name": "002_Idle_Breathing",
+   "animation": "Idle_Breathing",
+   "category": "Basic Idle & Movement",
+   "duration": 4.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 3,
+   "name": "003_Idle_Relaxed",
+   "animation": "Idle_Relaxed",
+   "category": "Basic Idle & Movement",
+   "duration": 4.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 4,
+   "name": "004_Idle_Alert",
+   "animation": "Idle_Alert",
+   "category": "Basic Idle & Movement",
+   "duration": 3.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 5,
+   "name": "005_Idle_Combat",
+   "animation": "Idle_Combat",
+   "category": "Basic Idle & Movement",
+   "duration": 3.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 6,
+   "name": "006_Idle_Look_Left",
+   "animation": "Idle_Look_Left",
+   "category": "Basic Idle & Movement",
+   "duration": 2.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 7,
+   "name": "007_Idle_Look_Right",
+   "animation": "Idle_Look_Right",
+   "category": "Basic Idle & Movement",
+   "duration": 2.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 8,
+   "name": "008_Idle_Look_Up",
+   "animation": "Idle_Look_Up",
+   "category": "Basic Idle & Movement",
+   "duration": 2.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 9,
+   "name": "009_Idle_Look_Down",
+   "animation": "Idle_Look_Down",
+   "category": "Basic Idle & Movement",
+   "duration": 2.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 10,
+   "name": "010_Idle_Check_Weapon",
+   "animation": "Idle_Check_Weapon",
+   "category": "Basic Idle & Movement",
+   "duration": 3.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 11,
+   "name": "011_Walk_Forward",
+   "animation": "Walk_Forward",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Walk",
+    "speed": 1.4,
+    "direction": [
+     0,
+     1
+    ],
+    "direction_name": "Forward"
+   }
+  },
+  {
+   "id": 12,
+   "name": "012_Walk_Backward",
+   "animation": "Walk_Backward",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Walk",
+    "speed": 1.4,
+    "direction": [
+     0,
+     -1
+    ],
+    "direction_name": "Backward"
+   }
+  },
+  {
+   "id": 13,
+   "name": "013_Walk_Left",
+   "animation": "Walk_Left",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Walk",
+    "speed": 1.4,
+    "direction": [
+     1,
+     0
+    ],
+    "direction_name": "Left"
+   }
+  },
+  {
+   "id": 14,
+   "name": "014_Walk_Right",
+   "animation": "Walk_Right",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Walk",
+    "speed": 1.4,
+    "direction": [
+     -1,
+     0
+    ],
+    "direction_name": "Right"
+   }
+  },
+  {
+   "id": 15,
+   "name": "015_Walk_Forward_Left",
+   "animation": "Walk_Forward_Left",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Walk",
+    "speed": 1.4,
+    "direction": [
+     0.7071,
+     0.7071
+    ],
+    "direction_name": "Forward_Left"
+   }
+  },
+  {
+   "id": 16,
+   "name": "016_Walk_Forward_Right",
+   "animation": "Walk_Forward_Right",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Walk",
+    "speed": 1.4,
+    "direction": [
+     -0.7071,
+     0.7071
+    ],
+    "direction_name": "Forward_Right"
+   }
+  },
+  {
+   "id": 17,
+   "name": "017_Walk_Backward_Left",
+   "animation": "Walk_Backward_Left",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Walk",
+    "speed": 1.4,
+    "direction": [
+     0.7071,
+     -0.7071
+    ],
+    "direction_name": "Backward_Left"
+   }
+  },
+  {
+   "id": 18,
+   "name": "018_Walk_Backward_Right",
+   "animation": "Walk_Backward_Right",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Walk",
+    "speed": 1.4,
+    "direction": [
+     -0.7071,
+     -0.7071
+    ],
+    "direction_name": "Backward_Right"
+   }
+  },
+  {
+   "id": 19,
+   "name": "019_Turn_Left_45",
+   "animation": "Turn_Left_45",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "turn": {
+    "side": "left",
+    "degrees": 45
+   }
+  },
+  {
+   "id": 20,
+   "name": "020_Turn_Right_45",
+   "animation": "Turn_Right_45",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "turn": {
+    "side": "right",
+    "degrees": 45
+   }
+  },
+  {
+   "id": 21,
+   "name": "021_Turn_Left_90",
+   "animation": "Turn_Left_90",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "turn": {
+    "side": "left",
+    "degrees": 90
+   }
+  },
+  {
+   "id": 22,
+   "name": "022_Turn_Right_90",
+   "animation": "Turn_Right_90",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "turn": {
+    "side": "right",
+    "degrees": 90
+   }
+  },
+  {
+   "id": 23,
+   "name": "023_Turn_Left_180",
+   "animation": "Turn_Left_180",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "turn": {
+    "side": "left",
+    "degrees": 180
+   }
+  },
+  {
+   "id": 24,
+   "name": "024_Turn_Right_180",
+   "animation": "Turn_Right_180",
+   "category": "Basic Idle & Movement",
+   "duration": 2.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "turn": {
+    "side": "right",
+    "degrees": 180
+   }
+  },
+  {
+   "id": 25,
+   "name": "025_Walk_Stop",
+   "animation": "Walk_Stop",
+   "category": "Basic Idle & Movement",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.16,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Walk",
+    "speed": 1.4
+   }
+  },
+  {
+   "id": 26,
+   "name": "026_Run_Forward",
+   "animation": "Run_Forward",
+   "category": "Running & Sprinting",
+   "duration": 1.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Run",
+    "speed": 3.6,
+    "direction": [
+     0,
+     1
+    ],
+    "direction_name": "Forward"
+   }
+  },
+  {
+   "id": 27,
+   "name": "027_Run_Backward",
+   "animation": "Run_Backward",
+   "category": "Running & Sprinting",
+   "duration": 1.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Run",
+    "speed": 3.6,
+    "direction": [
+     0,
+     -1
+    ],
+    "direction_name": "Backward"
+   }
+  },
+  {
+   "id": 28,
+   "name": "028_Run_Left",
+   "animation": "Run_Left",
+   "category": "Running & Sprinting",
+   "duration": 1.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Run",
+    "speed": 3.6,
+    "direction": [
+     1,
+     0
+    ],
+    "direction_name": "Left"
+   }
+  },
+  {
+   "id": 29,
+   "name": "029_Run_Right",
+   "animation": "Run_Right",
+   "category": "Running & Sprinting",
+   "duration": 1.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Run",
+    "speed": 3.6,
+    "direction": [
+     -1,
+     0
+    ],
+    "direction_name": "Right"
+   }
+  },
+  {
+   "id": 30,
+   "name": "030_Run_Forward_Left",
+   "animation": "Run_Forward_Left",
+   "category": "Running & Sprinting",
+   "duration": 1.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Run",
+    "speed": 3.6,
+    "direction": [
+     0.7071,
+     0.7071
+    ],
+    "direction_name": "Forward_Left"
+   }
+  },
+  {
+   "id": 31,
+   "name": "031_Run_Forward_Right",
+   "animation": "Run_Forward_Right",
+   "category": "Running & Sprinting",
+   "duration": 1.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Run",
+    "speed": 3.6,
+    "direction": [
+     -0.7071,
+     0.7071
+    ],
+    "direction_name": "Forward_Right"
+   }
+  },
+  {
+   "id": 32,
+   "name": "032_Run_Backward_Left",
+   "animation": "Run_Backward_Left",
+   "category": "Running & Sprinting",
+   "duration": 1.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Run",
+    "speed": 3.6,
+    "direction": [
+     0.7071,
+     -0.7071
+    ],
+    "direction_name": "Backward_Left"
+   }
+  },
+  {
+   "id": 33,
+   "name": "033_Run_Backward_Right",
+   "animation": "Run_Backward_Right",
+   "category": "Running & Sprinting",
+   "duration": 1.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Run",
+    "speed": 3.6,
+    "direction": [
+     -0.7071,
+     -0.7071
+    ],
+    "direction_name": "Backward_Right"
+   }
+  },
+  {
+   "id": 34,
+   "name": "034_Sprint_Forward",
+   "animation": "Sprint_Forward",
+   "category": "Running & Sprinting",
+   "duration": 1.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Sprint",
+    "speed": 6.2,
+    "direction": [
+     0,
+     1
+    ],
+    "direction_name": "Forward"
+   }
+  },
+  {
+   "id": 35,
+   "name": "035_Sprint_Forward_Left",
+   "animation": "Sprint_Forward_Left",
+   "category": "Running & Sprinting",
+   "duration": 1.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Sprint",
+    "speed": 6.2,
+    "direction": [
+     0.7071,
+     0.7071
+    ],
+    "direction_name": "Forward_Left"
+   }
+  },
+  {
+   "id": 36,
+   "name": "036_Sprint_Forward_Right",
+   "animation": "Sprint_Forward_Right",
+   "category": "Running & Sprinting",
+   "duration": 1.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Sprint",
+    "speed": 6.2,
+    "direction": [
+     -0.7071,
+     0.7071
+    ],
+    "direction_name": "Forward_Right"
+   }
+  },
+  {
+   "id": 37,
+   "name": "037_Sprint_Start",
+   "animation": "Sprint_Start",
+   "category": "Running & Sprinting",
+   "duration": 0.8,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Sprint",
+    "speed": 6.2
+   }
+  },
+  {
+   "id": 38,
+   "name": "038_Sprint_Stop",
+   "animation": "Sprint_Stop",
+   "category": "Running & Sprinting",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Sprint",
+    "speed": 6.2
+   }
+  },
+  {
+   "id": 39,
+   "name": "039_Run_To_Sprint",
+   "animation": "Run_To_Sprint",
+   "category": "Running & Sprinting",
+   "duration": 0.7,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Run",
+    "speed": 3.6
+   }
+  },
+  {
+   "id": 40,
+   "name": "040_Sprint_To_Run",
+   "animation": "Sprint_To_Run",
+   "category": "Running & Sprinting",
+   "duration": 0.7,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Sprint",
+    "speed": 6.2
+   }
+  },
+  {
+   "id": 41,
+   "name": "041_Jump_Start",
+   "animation": "Jump_Start",
+   "category": "Jumping & Landing",
+   "duration": 0.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 42,
+   "name": "042_Jump_Up",
+   "animation": "Jump_Up",
+   "category": "Jumping & Landing",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 43,
+   "name": "043_Jump_Air",
+   "animation": "Jump_Air",
+   "category": "Jumping & Landing",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 44,
+   "name": "044_Jump_Forward",
+   "animation": "Jump_Forward",
+   "category": "Jumping & Landing",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 45,
+   "name": "045_Jump_Backward",
+   "animation": "Jump_Backward",
+   "category": "Jumping & Landing",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 46,
+   "name": "046_Jump_Left",
+   "animation": "Jump_Left",
+   "category": "Jumping & Landing",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 47,
+   "name": "047_Jump_Right",
+   "animation": "Jump_Right",
+   "category": "Jumping & Landing",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 48,
+   "name": "048_Jump_Run",
+   "animation": "Jump_Run",
+   "category": "Jumping & Landing",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 49,
+   "name": "049_Jump_Sprint",
+   "animation": "Jump_Sprint",
+   "category": "Jumping & Landing",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 50,
+   "name": "050_Fall_Short",
+   "animation": "Fall_Short",
+   "category": "Jumping & Landing",
+   "duration": 0.7,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 51,
+   "name": "051_Fall_Long",
+   "animation": "Fall_Long",
+   "category": "Jumping & Landing",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 52,
+   "name": "052_Fall_Free",
+   "animation": "Fall_Free",
+   "category": "Jumping & Landing",
+   "duration": 1.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 53,
+   "name": "053_Land_Soft",
+   "animation": "Land_Soft",
+   "category": "Jumping & Landing",
+   "duration": 0.7,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 54,
+   "name": "054_Land_Hard",
+   "animation": "Land_Hard",
+   "category": "Jumping & Landing",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [
+    {
+     "id": "ground_shockwave",
+     "t": 0.35,
+     "duration": 0.7
+    }
+   ],
+   "air": true
+  },
+  {
+   "id": 55,
+   "name": "055_Land_Roll",
+   "animation": "Land_Roll",
+   "category": "Jumping & Landing",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 56,
+   "name": "056_Stand_To_Crouch",
+   "animation": "Stand_To_Crouch",
+   "category": "Crouch Movement",
+   "duration": 0.6,
+   "loop": false,
+   "layer": "lowerbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 57,
+   "name": "057_Crouch_To_Stand",
+   "animation": "Crouch_To_Stand",
+   "category": "Crouch Movement",
+   "duration": 0.6,
+   "loop": false,
+   "layer": "lowerbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1
+   }
+  },
+  {
+   "id": 58,
+   "name": "058_Crouch_Idle",
+   "animation": "Crouch_Idle",
+   "category": "Crouch Movement",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "lowerbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1
+   }
+  },
+  {
+   "id": 59,
+   "name": "059_Crouch_Forward",
+   "animation": "Crouch_Forward",
+   "category": "Crouch Movement",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "lowerbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1,
+    "direction": [
+     0,
+     1
+    ],
+    "direction_name": "Forward"
+   }
+  },
+  {
+   "id": 60,
+   "name": "060_Crouch_Backward",
+   "animation": "Crouch_Backward",
+   "category": "Crouch Movement",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "lowerbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1,
+    "direction": [
+     0,
+     -1
+    ],
+    "direction_name": "Backward"
+   }
+  },
+  {
+   "id": 61,
+   "name": "061_Crouch_Left",
+   "animation": "Crouch_Left",
+   "category": "Crouch Movement",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "lowerbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1,
+    "direction": [
+     1,
+     0
+    ],
+    "direction_name": "Left"
+   }
+  },
+  {
+   "id": 62,
+   "name": "062_Crouch_Right",
+   "animation": "Crouch_Right",
+   "category": "Crouch Movement",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "lowerbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1,
+    "direction": [
+     -1,
+     0
+    ],
+    "direction_name": "Right"
+   }
+  },
+  {
+   "id": 63,
+   "name": "063_Crouch_Forward_Left",
+   "animation": "Crouch_Forward_Left",
+   "category": "Crouch Movement",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "lowerbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1,
+    "direction": [
+     0.7071,
+     0.7071
+    ],
+    "direction_name": "Forward_Left"
+   }
+  },
+  {
+   "id": 64,
+   "name": "064_Crouch_Forward_Right",
+   "animation": "Crouch_Forward_Right",
+   "category": "Crouch Movement",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "lowerbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1,
+    "direction": [
+     -0.7071,
+     0.7071
+    ],
+    "direction_name": "Forward_Right"
+   }
+  },
+  {
+   "id": 65,
+   "name": "065_Crouch_Backward_Left",
+   "animation": "Crouch_Backward_Left",
+   "category": "Crouch Movement",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "lowerbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1,
+    "direction": [
+     0.7071,
+     -0.7071
+    ],
+    "direction_name": "Backward_Left"
+   }
+  },
+  {
+   "id": 66,
+   "name": "066_Crouch_Backward_Right",
+   "animation": "Crouch_Backward_Right",
+   "category": "Crouch Movement",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "lowerbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1,
+    "direction": [
+     -0.7071,
+     -0.7071
+    ],
+    "direction_name": "Backward_Right"
+   }
+  },
+  {
+   "id": 67,
+   "name": "067_Crouch_Turn_Left",
+   "animation": "Crouch_Turn_Left",
+   "category": "Crouch Movement",
+   "duration": 1.0,
+   "loop": false,
+   "layer": "lowerbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1,
+    "direction": [
+     1,
+     0
+    ],
+    "direction_name": "Left"
+   },
+   "turn": {
+    "side": "left",
+    "degrees": 45
+   }
+  },
+  {
+   "id": 68,
+   "name": "068_Crouch_Turn_Right",
+   "animation": "Crouch_Turn_Right",
+   "category": "Crouch Movement",
+   "duration": 1.0,
+   "loop": false,
+   "layer": "lowerbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1,
+    "direction": [
+     -1,
+     0
+    ],
+    "direction_name": "Right"
+   },
+   "turn": {
+    "side": "right",
+    "degrees": 45
+   }
+  },
+  {
+   "id": 69,
+   "name": "069_Crouch_Aim",
+   "animation": "Crouch_Aim",
+   "category": "Crouch Movement",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1
+   }
+  },
+  {
+   "id": 70,
+   "name": "070_Crouch_Fire",
+   "animation": "Crouch_Fire",
+   "category": "Crouch Movement",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.144,
+     "name": "fire"
+    },
+    {
+     "t": 0.66,
+     "name": "shell_eject"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "muzzle_flash",
+     "t": 0.1,
+     "duration": 0.06
+    },
+    {
+     "id": "shell_eject",
+     "t": 0.3,
+     "duration": 0.4
+    }
+   ],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1
+   },
+   "fires": true
+  },
+  {
+   "id": 71,
+   "name": "071_Stand_To_Prone",
+   "animation": "Stand_To_Prone",
+   "category": "Prone Movement",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.18,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 72,
+   "name": "072_Prone_To_Stand",
+   "animation": "Prone_To_Stand",
+   "category": "Prone Movement",
+   "duration": 1.3,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.18,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Prone",
+    "speed": 0.7
+   }
+  },
+  {
+   "id": 73,
+   "name": "073_Crouch_To_Prone",
+   "animation": "Crouch_To_Prone",
+   "category": "Prone Movement",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.18,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Crouch",
+    "speed": 1.1
+   }
+  },
+  {
+   "id": 74,
+   "name": "074_Prone_To_Crouch",
+   "animation": "Prone_To_Crouch",
+   "category": "Prone Movement",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.18,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Prone",
+    "speed": 0.7
+   }
+  },
+  {
+   "id": 75,
+   "name": "075_Prone_Idle",
+   "animation": "Prone_Idle",
+   "category": "Prone Movement",
+   "duration": 1.5,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.18,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Prone",
+    "speed": 0.7
+   }
+  },
+  {
+   "id": 76,
+   "name": "076_Prone_Forward",
+   "animation": "Prone_Forward",
+   "category": "Prone Movement",
+   "duration": 1.5,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.18,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Prone",
+    "speed": 0.7,
+    "direction": [
+     0,
+     1
+    ],
+    "direction_name": "Forward"
+   }
+  },
+  {
+   "id": 77,
+   "name": "077_Prone_Backward",
+   "animation": "Prone_Backward",
+   "category": "Prone Movement",
+   "duration": 1.5,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.18,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Prone",
+    "speed": 0.7,
+    "direction": [
+     0,
+     -1
+    ],
+    "direction_name": "Backward"
+   }
+  },
+  {
+   "id": 78,
+   "name": "078_Prone_Left",
+   "animation": "Prone_Left",
+   "category": "Prone Movement",
+   "duration": 1.5,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.18,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Prone",
+    "speed": 0.7,
+    "direction": [
+     1,
+     0
+    ],
+    "direction_name": "Left"
+   }
+  },
+  {
+   "id": 79,
+   "name": "079_Prone_Right",
+   "animation": "Prone_Right",
+   "category": "Prone Movement",
+   "duration": 1.5,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.18,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Prone",
+    "speed": 0.7,
+    "direction": [
+     -1,
+     0
+    ],
+    "direction_name": "Right"
+   }
+  },
+  {
+   "id": 80,
+   "name": "080_Prone_Aim",
+   "animation": "Prone_Aim",
+   "category": "Prone Movement",
+   "duration": 1.5,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.18,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Prone",
+    "speed": 0.7
+   }
+  },
+  {
+   "id": 81,
+   "name": "081_Prone_Fire",
+   "animation": "Prone_Fire",
+   "category": "Prone Movement",
+   "duration": 1.5,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.18,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.18,
+     "name": "fire"
+    },
+    {
+     "t": 0.825,
+     "name": "shell_eject"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "muzzle_flash",
+     "t": 0.1,
+     "duration": 0.06
+    },
+    {
+     "id": "shell_eject",
+     "t": 0.3,
+     "duration": 0.4
+    }
+   ],
+   "locomotion": {
+    "gait": "Prone",
+    "speed": 0.7
+   },
+   "fires": true
+  },
+  {
+   "id": 82,
+   "name": "082_Prone_Reload",
+   "animation": "Prone_Reload",
+   "category": "Prone Movement",
+   "duration": 1.5,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.18,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.27,
+     "name": "mag_out"
+    },
+    {
+     "t": 0.93,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.275,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Prone",
+    "speed": 0.7
+   },
+   "reloads": true
+  },
+  {
+   "id": 83,
+   "name": "083_Rifle_Idle",
+   "animation": "Rifle_Idle",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Rifle"
+  },
+  {
+   "id": 84,
+   "name": "084_Rifle_Equip",
+   "animation": "Rifle_Equip",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.54,
+     "name": "equip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Rifle"
+  },
+  {
+   "id": 85,
+   "name": "085_Rifle_Unequip",
+   "animation": "Rifle_Unequip",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.6,
+     "name": "unequip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Rifle"
+  },
+  {
+   "id": 86,
+   "name": "086_SMG_Idle",
+   "animation": "SMG_Idle",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "SMG"
+  },
+  {
+   "id": 87,
+   "name": "087_SMG_Equip",
+   "animation": "SMG_Equip",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.54,
+     "name": "equip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "SMG"
+  },
+  {
+   "id": 88,
+   "name": "088_SMG_Unequip",
+   "animation": "SMG_Unequip",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.6,
+     "name": "unequip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "SMG"
+  },
+  {
+   "id": 89,
+   "name": "089_Shotgun_Idle",
+   "animation": "Shotgun_Idle",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Shotgun"
+  },
+  {
+   "id": 90,
+   "name": "090_Shotgun_Equip",
+   "animation": "Shotgun_Equip",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.54,
+     "name": "equip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Shotgun"
+  },
+  {
+   "id": 91,
+   "name": "091_Shotgun_Unequip",
+   "animation": "Shotgun_Unequip",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.6,
+     "name": "unequip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Shotgun"
+  },
+  {
+   "id": 92,
+   "name": "092_Sniper_Idle",
+   "animation": "Sniper_Idle",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Sniper"
+  },
+  {
+   "id": 93,
+   "name": "093_Sniper_Equip",
+   "animation": "Sniper_Equip",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.54,
+     "name": "equip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Sniper"
+  },
+  {
+   "id": 94,
+   "name": "094_Sniper_Unequip",
+   "animation": "Sniper_Unequip",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.6,
+     "name": "unequip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Sniper"
+  },
+  {
+   "id": 95,
+   "name": "095_Pistol_Idle",
+   "animation": "Pistol_Idle",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Pistol"
+  },
+  {
+   "id": 96,
+   "name": "096_Pistol_Equip",
+   "animation": "Pistol_Equip",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.54,
+     "name": "equip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Pistol"
+  },
+  {
+   "id": 97,
+   "name": "097_Pistol_Unequip",
+   "animation": "Pistol_Unequip",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.6,
+     "name": "unequip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Pistol"
+  },
+  {
+   "id": 98,
+   "name": "098_Dual_Pistol_Idle",
+   "animation": "Dual_Pistol_Idle",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Dual_Pistol"
+  },
+  {
+   "id": 99,
+   "name": "099_Dual_Pistol_Equip",
+   "animation": "Dual_Pistol_Equip",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.54,
+     "name": "equip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Dual_Pistol"
+  },
+  {
+   "id": 100,
+   "name": "100_LMG_Idle",
+   "animation": "LMG_Idle",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "LMG"
+  },
+  {
+   "id": 101,
+   "name": "101_LMG_Equip",
+   "animation": "LMG_Equip",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.54,
+     "name": "equip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "LMG"
+  },
+  {
+   "id": 102,
+   "name": "102_Weapon_Switch_Primary",
+   "animation": "Weapon_Switch_Primary",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 103,
+   "name": "103_Weapon_Switch_Secondary",
+   "animation": "Weapon_Switch_Secondary",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 104,
+   "name": "104_Weapon_Holster",
+   "animation": "Weapon_Holster",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.6,
+     "name": "unequip"
+    }
+   ],
+   "vfx": []
+  },
+  {
+   "id": 105,
+   "name": "105_Weapon_Draw",
+   "animation": "Weapon_Draw",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.54,
+     "name": "equip"
+    }
+   ],
+   "vfx": []
+  },
+  {
+   "id": 106,
+   "name": "106_Weapon_Inspect",
+   "animation": "Weapon_Inspect",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 107,
+   "name": "107_Weapon_Lower",
+   "animation": "Weapon_Lower",
+   "category": "Weapon Handling",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.22,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 108,
+   "name": "108_Rifle_Hip_Fire",
+   "animation": "Rifle_Hip_Fire",
+   "category": "Shooting & Aiming",
+   "duration": 0.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.072,
+     "name": "fire"
+    },
+    {
+     "t": 0.33,
+     "name": "shell_eject"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "muzzle_flash",
+     "t": 0.1,
+     "duration": 0.06
+    },
+    {
+     "id": "shell_eject",
+     "t": 0.3,
+     "duration": 0.4
+    }
+   ],
+   "weapon": "Rifle",
+   "fires": true
+  },
+  {
+   "id": 109,
+   "name": "109_Rifle_ADS_Fire",
+   "animation": "Rifle_ADS_Fire",
+   "category": "Shooting & Aiming",
+   "duration": 0.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.072,
+     "name": "fire"
+    },
+    {
+     "t": 0.33,
+     "name": "shell_eject"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "muzzle_flash",
+     "t": 0.1,
+     "duration": 0.06
+    },
+    {
+     "id": "shell_eject",
+     "t": 0.3,
+     "duration": 0.4
+    }
+   ],
+   "weapon": "Rifle",
+   "fires": true
+  },
+  {
+   "id": 110,
+   "name": "110_Rifle_Auto_Fire",
+   "animation": "Rifle_Auto_Fire",
+   "category": "Shooting & Aiming",
+   "duration": 0.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.072,
+     "name": "fire"
+    },
+    {
+     "t": 0.33,
+     "name": "shell_eject"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "muzzle_flash",
+     "t": 0.1,
+     "duration": 0.06
+    },
+    {
+     "id": "shell_eject",
+     "t": 0.3,
+     "duration": 0.4
+    }
+   ],
+   "weapon": "Rifle",
+   "fires": true
+  },
+  {
+   "id": 111,
+   "name": "111_SMG_Hip_Fire",
+   "animation": "SMG_Hip_Fire",
+   "category": "Shooting & Aiming",
+   "duration": 0.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.072,
+     "name": "fire"
+    },
+    {
+     "t": 0.33,
+     "name": "shell_eject"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "muzzle_flash",
+     "t": 0.1,
+     "duration": 0.06
+    },
+    {
+     "id": "shell_eject",
+     "t": 0.3,
+     "duration": 0.4
+    }
+   ],
+   "weapon": "SMG",
+   "fires": true
+  },
+  {
+   "id": 112,
+   "name": "112_SMG_ADS_Fire",
+   "animation": "SMG_ADS_Fire",
+   "category": "Shooting & Aiming",
+   "duration": 0.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.072,
+     "name": "fire"
+    },
+    {
+     "t": 0.33,
+     "name": "shell_eject"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "muzzle_flash",
+     "t": 0.1,
+     "duration": 0.06
+    },
+    {
+     "id": "shell_eject",
+     "t": 0.3,
+     "duration": 0.4
+    }
+   ],
+   "weapon": "SMG",
+   "fires": true
+  },
+  {
+   "id": 113,
+   "name": "113_Shotgun_Fire",
+   "animation": "Shotgun_Fire",
+   "category": "Shooting & Aiming",
+   "duration": 0.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.072,
+     "name": "fire"
+    },
+    {
+     "t": 0.33,
+     "name": "shell_eject"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "muzzle_flash",
+     "t": 0.1,
+     "duration": 0.06
+    },
+    {
+     "id": "shell_eject",
+     "t": 0.3,
+     "duration": 0.4
+    }
+   ],
+   "weapon": "Shotgun",
+   "fires": true
+  },
+  {
+   "id": 114,
+   "name": "114_Shotgun_Pump",
+   "animation": "Shotgun_Pump",
+   "category": "Shooting & Aiming",
+   "duration": 0.7,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Shotgun"
+  },
+  {
+   "id": 115,
+   "name": "115_Sniper_Fire",
+   "animation": "Sniper_Fire",
+   "category": "Shooting & Aiming",
+   "duration": 0.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.072,
+     "name": "fire"
+    },
+    {
+     "t": 0.33,
+     "name": "shell_eject"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "muzzle_flash",
+     "t": 0.1,
+     "duration": 0.06
+    },
+    {
+     "id": "shell_eject",
+     "t": 0.3,
+     "duration": 0.4
+    }
+   ],
+   "weapon": "Sniper",
+   "fires": true
+  },
+  {
+   "id": 116,
+   "name": "116_Sniper_Bolt",
+   "animation": "Sniper_Bolt",
+   "category": "Shooting & Aiming",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Sniper"
+  },
+  {
+   "id": 117,
+   "name": "117_Pistol_Fire",
+   "animation": "Pistol_Fire",
+   "category": "Shooting & Aiming",
+   "duration": 0.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.072,
+     "name": "fire"
+    },
+    {
+     "t": 0.33,
+     "name": "shell_eject"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "muzzle_flash",
+     "t": 0.1,
+     "duration": 0.06
+    },
+    {
+     "id": "shell_eject",
+     "t": 0.3,
+     "duration": 0.4
+    }
+   ],
+   "weapon": "Pistol",
+   "fires": true
+  },
+  {
+   "id": 118,
+   "name": "118_Dual_Pistol_Fire",
+   "animation": "Dual_Pistol_Fire",
+   "category": "Shooting & Aiming",
+   "duration": 0.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.072,
+     "name": "fire"
+    },
+    {
+     "t": 0.33,
+     "name": "shell_eject"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "muzzle_flash",
+     "t": 0.1,
+     "duration": 0.06
+    },
+    {
+     "id": "shell_eject",
+     "t": 0.3,
+     "duration": 0.4
+    }
+   ],
+   "weapon": "Dual_Pistol",
+   "fires": true
+  },
+  {
+   "id": 119,
+   "name": "119_LMG_Fire",
+   "animation": "LMG_Fire",
+   "category": "Shooting & Aiming",
+   "duration": 0.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.072,
+     "name": "fire"
+    },
+    {
+     "t": 0.33,
+     "name": "shell_eject"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "muzzle_flash",
+     "t": 0.1,
+     "duration": 0.06
+    },
+    {
+     "id": "shell_eject",
+     "t": 0.3,
+     "duration": 0.4
+    }
+   ],
+   "weapon": "LMG",
+   "fires": true
+  },
+  {
+   "id": 120,
+   "name": "120_Aim_Start",
+   "animation": "Aim_Start",
+   "category": "Shooting & Aiming",
+   "duration": 0.25,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Rifle",
+   "aim": true
+  },
+  {
+   "id": 121,
+   "name": "121_Aim_Idle",
+   "animation": "Aim_Idle",
+   "category": "Shooting & Aiming",
+   "duration": 0.6,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Rifle",
+   "aim": true
+  },
+  {
+   "id": 122,
+   "name": "122_Aim_End",
+   "animation": "Aim_End",
+   "category": "Shooting & Aiming",
+   "duration": 0.3,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Rifle",
+   "aim": true
+  },
+  {
+   "id": 123,
+   "name": "123_Aim_Up",
+   "animation": "Aim_Up",
+   "category": "Shooting & Aiming",
+   "duration": 0.5,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Rifle",
+   "aim": true
+  },
+  {
+   "id": 124,
+   "name": "124_Aim_Down",
+   "animation": "Aim_Down",
+   "category": "Shooting & Aiming",
+   "duration": 0.5,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Rifle",
+   "aim": true
+  },
+  {
+   "id": 125,
+   "name": "125_Aim_Left",
+   "animation": "Aim_Left",
+   "category": "Shooting & Aiming",
+   "duration": 0.5,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Rifle",
+   "aim": true
+  },
+  {
+   "id": 126,
+   "name": "126_Aim_Right",
+   "animation": "Aim_Right",
+   "category": "Shooting & Aiming",
+   "duration": 0.5,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Rifle",
+   "aim": true
+  },
+  {
+   "id": 127,
+   "name": "127_Recoil_Recovery",
+   "animation": "Recoil_Recovery",
+   "category": "Shooting & Aiming",
+   "duration": 0.45,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.1,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Rifle",
+   "aim": true
+  },
+  {
+   "id": 128,
+   "name": "128_Rifle_Reload",
+   "animation": "Rifle_Reload",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Rifle",
+   "reloads": true
+  },
+  {
+   "id": 129,
+   "name": "129_Rifle_Empty_Reload",
+   "animation": "Rifle_Empty_Reload",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Rifle",
+   "reloads": true
+  },
+  {
+   "id": 130,
+   "name": "130_SMG_Reload",
+   "animation": "SMG_Reload",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "weapon": "SMG",
+   "reloads": true
+  },
+  {
+   "id": 131,
+   "name": "131_SMG_Empty_Reload",
+   "animation": "SMG_Empty_Reload",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "weapon": "SMG",
+   "reloads": true
+  },
+  {
+   "id": 132,
+   "name": "132_Shotgun_Reload_Start",
+   "animation": "Shotgun_Reload_Start",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Shotgun",
+   "reloads": true
+  },
+  {
+   "id": 133,
+   "name": "133_Shotgun_Insert_Shell",
+   "animation": "Shotgun_Insert_Shell",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Shotgun",
+   "reloads": true
+  },
+  {
+   "id": 134,
+   "name": "134_Shotgun_Reload_End",
+   "animation": "Shotgun_Reload_End",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Shotgun",
+   "reloads": true
+  },
+  {
+   "id": 135,
+   "name": "135_Double_Barrel_Reload",
+   "animation": "Double_Barrel_Reload",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "reloads": true
+  },
+  {
+   "id": 136,
+   "name": "136_Sniper_Reload",
+   "animation": "Sniper_Reload",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Sniper",
+   "reloads": true
+  },
+  {
+   "id": 137,
+   "name": "137_Sniper_Empty_Reload",
+   "animation": "Sniper_Empty_Reload",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Sniper",
+   "reloads": true
+  },
+  {
+   "id": 138,
+   "name": "138_Pistol_Reload",
+   "animation": "Pistol_Reload",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Pistol",
+   "reloads": true
+  },
+  {
+   "id": 139,
+   "name": "139_Pistol_Empty_Reload",
+   "animation": "Pistol_Empty_Reload",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Pistol",
+   "reloads": true
+  },
+  {
+   "id": 140,
+   "name": "140_Dual_Pistol_Reload",
+   "animation": "Dual_Pistol_Reload",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Dual_Pistol",
+   "reloads": true
+  },
+  {
+   "id": 141,
+   "name": "141_LMG_Reload",
+   "animation": "LMG_Reload",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "weapon": "LMG",
+   "reloads": true
+  },
+  {
+   "id": 142,
+   "name": "142_Reload_Cancel",
+   "animation": "Reload_Cancel",
+   "category": "Reloading",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 70,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.396,
+     "name": "mag_out"
+    },
+    {
+     "t": 1.364,
+     "name": "mag_in"
+    },
+    {
+     "t": 1.87,
+     "name": "reload_complete"
+    }
+   ],
+   "vfx": [],
+   "reloads": true
+  },
+  {
+   "id": 143,
+   "name": "143_Fist_Idle",
+   "animation": "Fist_Idle",
+   "category": "Melee Combat",
+   "duration": 0.9,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 144,
+   "name": "144_Punch_Left",
+   "animation": "Punch_Left",
+   "category": "Melee Combat",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 145,
+   "name": "145_Punch_Right",
+   "animation": "Punch_Right",
+   "category": "Melee Combat",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 146,
+   "name": "146_Punch_Combo",
+   "animation": "Punch_Combo",
+   "category": "Melee Combat",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 147,
+   "name": "147_Punch_Heavy",
+   "animation": "Punch_Heavy",
+   "category": "Melee Combat",
+   "duration": 1.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 148,
+   "name": "148_Kick_Front",
+   "animation": "Kick_Front",
+   "category": "Melee Combat",
+   "duration": 1.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 149,
+   "name": "149_Melee_Equip",
+   "animation": "Melee_Equip",
+   "category": "Melee Combat",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.405,
+     "name": "equip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Melee"
+  },
+  {
+   "id": 150,
+   "name": "150_Melee_Unequip",
+   "animation": "Melee_Unequip",
+   "category": "Melee Combat",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.45,
+     "name": "unequip"
+    }
+   ],
+   "vfx": [],
+   "weapon": "Melee"
+  },
+  {
+   "id": 151,
+   "name": "151_Melee_Swing_Left",
+   "animation": "Melee_Swing_Left",
+   "category": "Melee Combat",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Melee"
+  },
+  {
+   "id": 152,
+   "name": "152_Melee_Swing_Right",
+   "animation": "Melee_Swing_Right",
+   "category": "Melee Combat",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Melee"
+  },
+  {
+   "id": 153,
+   "name": "153_Melee_Overhead",
+   "animation": "Melee_Overhead",
+   "category": "Melee Combat",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Melee"
+  },
+  {
+   "id": 154,
+   "name": "154_Melee_Inspect",
+   "animation": "Melee_Inspect",
+   "category": "Melee Combat",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "weapon": "Melee"
+  },
+  {
+   "id": 155,
+   "name": "155_Grenade_Equip",
+   "animation": "Grenade_Equip",
+   "category": "Grenade & Gloo Wall",
+   "duration": 1.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.72,
+     "name": "equip"
+    }
+   ],
+   "vfx": [],
+   "throwable": true
+  },
+  {
+   "id": 156,
+   "name": "156_Grenade_Hold",
+   "animation": "Grenade_Hold",
+   "category": "Grenade & Gloo Wall",
+   "duration": 1.6,
+   "loop": true,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.56,
+     "name": "pin_pull"
+    },
+    {
+     "t": 0.96,
+     "name": "throw_release"
+    }
+   ],
+   "vfx": [],
+   "throwable": true
+  },
+  {
+   "id": 157,
+   "name": "157_Grenade_Prepare",
+   "animation": "Grenade_Prepare",
+   "category": "Grenade & Gloo Wall",
+   "duration": 1.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.56,
+     "name": "pin_pull"
+    },
+    {
+     "t": 0.96,
+     "name": "throw_release"
+    }
+   ],
+   "vfx": [],
+   "throwable": true
+  },
+  {
+   "id": 158,
+   "name": "158_Grenade_Aim",
+   "animation": "Grenade_Aim",
+   "category": "Grenade & Gloo Wall",
+   "duration": 1.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.56,
+     "name": "pin_pull"
+    },
+    {
+     "t": 0.96,
+     "name": "throw_release"
+    }
+   ],
+   "vfx": [],
+   "throwable": true
+  },
+  {
+   "id": 159,
+   "name": "159_Grenade_Throw",
+   "animation": "Grenade_Throw",
+   "category": "Grenade & Gloo Wall",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.42,
+     "name": "pin_pull"
+    },
+    {
+     "t": 0.72,
+     "name": "throw_release"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "throw_arc",
+     "t": 0.6,
+     "duration": 0.5
+    }
+   ],
+   "deployable": true,
+   "throwable": true
+  },
+  {
+   "id": 160,
+   "name": "160_Grenade_Throw_Low",
+   "animation": "Grenade_Throw_Low",
+   "category": "Grenade & Gloo Wall",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.385,
+     "name": "pin_pull"
+    },
+    {
+     "t": 0.66,
+     "name": "throw_release"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "throw_arc",
+     "t": 0.6,
+     "duration": 0.5
+    }
+   ],
+   "deployable": true,
+   "throwable": true
+  },
+  {
+   "id": 161,
+   "name": "161_Grenade_Cancel",
+   "animation": "Grenade_Cancel",
+   "category": "Grenade & Gloo Wall",
+   "duration": 1.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.56,
+     "name": "pin_pull"
+    },
+    {
+     "t": 0.96,
+     "name": "throw_release"
+    }
+   ],
+   "vfx": [],
+   "throwable": true
+  },
+  {
+   "id": 162,
+   "name": "162_Smoke_Throw",
+   "animation": "Smoke_Throw",
+   "category": "Grenade & Gloo Wall",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.42,
+     "name": "pin_pull"
+    },
+    {
+     "t": 0.72,
+     "name": "throw_release"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "throw_arc",
+     "t": 0.6,
+     "duration": 0.5
+    }
+   ],
+   "deployable": true,
+   "throwable": true
+  },
+  {
+   "id": 163,
+   "name": "163_GlooWall_Equip",
+   "animation": "GlooWall_Equip",
+   "category": "Grenade & Gloo Wall",
+   "duration": 1.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.72,
+     "name": "equip"
+    }
+   ],
+   "vfx": [],
+   "deployable": true
+  },
+  {
+   "id": 164,
+   "name": "164_GlooWall_Aim",
+   "animation": "GlooWall_Aim",
+   "category": "Grenade & Gloo Wall",
+   "duration": 1.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.56,
+     "name": "pin_pull"
+    },
+    {
+     "t": 0.96,
+     "name": "throw_release"
+    }
+   ],
+   "vfx": [],
+   "deployable": true
+  },
+  {
+   "id": 165,
+   "name": "165_GlooWall_Place",
+   "animation": "GlooWall_Place",
+   "category": "Grenade & Gloo Wall",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.385,
+     "name": "pin_pull"
+    },
+    {
+     "t": 0.66,
+     "name": "throw_release"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "gloo_spawn",
+     "t": 0.55,
+     "duration": 0.6
+    }
+   ],
+   "deployable": true
+  },
+  {
+   "id": 166,
+   "name": "166_GlooWall_Cancel",
+   "animation": "GlooWall_Cancel",
+   "category": "Grenade & Gloo Wall",
+   "duration": 1.6,
+   "loop": false,
+   "layer": "upperbody",
+   "crossfade": 0.15,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.56,
+     "name": "pin_pull"
+    },
+    {
+     "t": 0.96,
+     "name": "throw_release"
+    }
+   ],
+   "vfx": [],
+   "deployable": true
+  },
+  {
+   "id": 167,
+   "name": "167_Medikit_Take_Out",
+   "animation": "Medikit_Take_Out",
+   "category": "Medikit & Healing",
+   "duration": 2.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.52,
+     "name": "item_out"
+    },
+    {
+     "t": 1.17,
+     "name": "heal_start"
+    },
+    {
+     "t": 2.08,
+     "name": "heal_stop"
+    },
+    {
+     "t": 2.47,
+     "name": "item_store"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "heal_sparkle",
+     "t": 0.45,
+     "duration": 1.0
+    }
+   ],
+   "healing": true
+  },
+  {
+   "id": 168,
+   "name": "168_Medikit_Start",
+   "animation": "Medikit_Start",
+   "category": "Medikit & Healing",
+   "duration": 2.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.52,
+     "name": "item_out"
+    },
+    {
+     "t": 1.17,
+     "name": "heal_start"
+    },
+    {
+     "t": 2.08,
+     "name": "heal_stop"
+    },
+    {
+     "t": 2.47,
+     "name": "item_store"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "heal_sparkle",
+     "t": 0.45,
+     "duration": 1.0
+    }
+   ],
+   "healing": true
+  },
+  {
+   "id": 169,
+   "name": "169_Medikit_Use_Loop",
+   "animation": "Medikit_Use_Loop",
+   "category": "Medikit & Healing",
+   "duration": 3.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.6,
+     "name": "item_out"
+    },
+    {
+     "t": 1.35,
+     "name": "heal_start"
+    },
+    {
+     "t": 2.4,
+     "name": "heal_stop"
+    },
+    {
+     "t": 2.85,
+     "name": "item_store"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "heal_sparkle",
+     "t": 0.45,
+     "duration": 1.0
+    }
+   ],
+   "healing": true
+  },
+  {
+   "id": 170,
+   "name": "170_Medikit_Finish",
+   "animation": "Medikit_Finish",
+   "category": "Medikit & Healing",
+   "duration": 2.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.52,
+     "name": "item_out"
+    },
+    {
+     "t": 1.17,
+     "name": "heal_start"
+    },
+    {
+     "t": 2.08,
+     "name": "heal_stop"
+    },
+    {
+     "t": 2.47,
+     "name": "item_store"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "heal_sparkle",
+     "t": 0.45,
+     "duration": 1.0
+    }
+   ],
+   "healing": true
+  },
+  {
+   "id": 171,
+   "name": "171_Medikit_Cancel",
+   "animation": "Medikit_Cancel",
+   "category": "Medikit & Healing",
+   "duration": 2.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.52,
+     "name": "item_out"
+    },
+    {
+     "t": 1.17,
+     "name": "heal_start"
+    },
+    {
+     "t": 2.08,
+     "name": "heal_stop"
+    },
+    {
+     "t": 2.47,
+     "name": "item_store"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "heal_sparkle",
+     "t": 0.45,
+     "duration": 1.0
+    }
+   ],
+   "healing": true
+  },
+  {
+   "id": 172,
+   "name": "172_Bandage_Use",
+   "animation": "Bandage_Use",
+   "category": "Medikit & Healing",
+   "duration": 2.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.52,
+     "name": "item_out"
+    },
+    {
+     "t": 1.17,
+     "name": "heal_start"
+    },
+    {
+     "t": 2.08,
+     "name": "heal_stop"
+    },
+    {
+     "t": 2.47,
+     "name": "item_store"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "heal_sparkle",
+     "t": 0.45,
+     "duration": 1.0
+    }
+   ],
+   "healing": true
+  },
+  {
+   "id": 173,
+   "name": "173_Healing_Injection",
+   "animation": "Healing_Injection",
+   "category": "Medikit & Healing",
+   "duration": 2.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.52,
+     "name": "item_out"
+    },
+    {
+     "t": 1.17,
+     "name": "heal_start"
+    },
+    {
+     "t": 2.08,
+     "name": "heal_stop"
+    },
+    {
+     "t": 2.47,
+     "name": "item_store"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "heal_sparkle",
+     "t": 0.45,
+     "duration": 1.0
+    }
+   ],
+   "healing": true
+  },
+  {
+   "id": 174,
+   "name": "174_Energy_Drink",
+   "animation": "Energy_Drink",
+   "category": "Medikit & Healing",
+   "duration": 2.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.52,
+     "name": "item_out"
+    },
+    {
+     "t": 1.17,
+     "name": "heal_start"
+    },
+    {
+     "t": 2.08,
+     "name": "heal_stop"
+    },
+    {
+     "t": 2.47,
+     "name": "item_store"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "heal_sparkle",
+     "t": 0.45,
+     "duration": 1.0
+    }
+   ],
+   "healing": true
+  },
+  {
+   "id": 175,
+   "name": "175_Mushroom_Eat",
+   "animation": "Mushroom_Eat",
+   "category": "Medikit & Healing",
+   "duration": 2.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.52,
+     "name": "item_out"
+    },
+    {
+     "t": 1.17,
+     "name": "heal_start"
+    },
+    {
+     "t": 2.08,
+     "name": "heal_stop"
+    },
+    {
+     "t": 2.47,
+     "name": "item_store"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "heal_sparkle",
+     "t": 0.45,
+     "duration": 1.0
+    }
+   ],
+   "healing": true
+  },
+  {
+   "id": 176,
+   "name": "176_Armor_Repair",
+   "animation": "Armor_Repair",
+   "category": "Medikit & Healing",
+   "duration": 2.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.52,
+     "name": "item_out"
+    },
+    {
+     "t": 1.17,
+     "name": "heal_start"
+    },
+    {
+     "t": 2.08,
+     "name": "heal_stop"
+    },
+    {
+     "t": 2.47,
+     "name": "item_store"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "heal_sparkle",
+     "t": 0.45,
+     "duration": 1.0
+    }
+   ],
+   "healing": true
+  },
+  {
+   "id": 177,
+   "name": "177_Helmet_Repair",
+   "animation": "Helmet_Repair",
+   "category": "Medikit & Healing",
+   "duration": 2.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.52,
+     "name": "item_out"
+    },
+    {
+     "t": 1.17,
+     "name": "heal_start"
+    },
+    {
+     "t": 2.08,
+     "name": "heal_stop"
+    },
+    {
+     "t": 2.47,
+     "name": "item_store"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "heal_sparkle",
+     "t": 0.45,
+     "duration": 1.0
+    }
+   ],
+   "healing": true
+  },
+  {
+   "id": 178,
+   "name": "178_Healing_Item_Store",
+   "animation": "Healing_Item_Store",
+   "category": "Medikit & Healing",
+   "duration": 2.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.2,
+   "priority": 60,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.52,
+     "name": "item_out"
+    },
+    {
+     "t": 1.17,
+     "name": "heal_start"
+    },
+    {
+     "t": 2.08,
+     "name": "heal_stop"
+    },
+    {
+     "t": 2.47,
+     "name": "item_store"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "heal_sparkle",
+     "t": 0.45,
+     "duration": 1.0
+    }
+   ],
+   "healing": true
+  },
+  {
+   "id": 179,
+   "name": "179_Hit_Front",
+   "animation": "Hit_Front",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.11,
+     "name": "damage_react"
+    }
+   ],
+   "vfx": [],
+   "damage": {
+    "direction": "front",
+    "part": null
+   }
+  },
+  {
+   "id": 180,
+   "name": "180_Hit_Back",
+   "animation": "Hit_Back",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.11,
+     "name": "damage_react"
+    }
+   ],
+   "vfx": [],
+   "damage": {
+    "direction": "back",
+    "part": null
+   }
+  },
+  {
+   "id": 181,
+   "name": "181_Hit_Left",
+   "animation": "Hit_Left",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.11,
+     "name": "damage_react"
+    }
+   ],
+   "vfx": [],
+   "damage": {
+    "direction": "left",
+    "part": null
+   }
+  },
+  {
+   "id": 182,
+   "name": "182_Hit_Right",
+   "animation": "Hit_Right",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.11,
+     "name": "damage_react"
+    }
+   ],
+   "vfx": [],
+   "damage": {
+    "direction": "right",
+    "part": null
+   }
+  },
+  {
+   "id": 183,
+   "name": "183_Hit_Head",
+   "animation": "Hit_Head",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.11,
+     "name": "damage_react"
+    }
+   ],
+   "vfx": [],
+   "damage": {
+    "direction": "head",
+    "part": "head"
+   }
+  },
+  {
+   "id": 184,
+   "name": "184_Hit_Chest",
+   "animation": "Hit_Chest",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.11,
+     "name": "damage_react"
+    }
+   ],
+   "vfx": [],
+   "damage": {
+    "direction": "chest",
+    "part": "chest"
+   }
+  },
+  {
+   "id": 185,
+   "name": "185_Hit_Arm_Left",
+   "animation": "Hit_Arm_Left",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.11,
+     "name": "damage_react"
+    }
+   ],
+   "vfx": [],
+   "damage": {
+    "direction": "arm",
+    "part": null
+   }
+  },
+  {
+   "id": 186,
+   "name": "186_Hit_Arm_Right",
+   "animation": "Hit_Arm_Right",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.11,
+     "name": "damage_react"
+    }
+   ],
+   "vfx": [],
+   "damage": {
+    "direction": "arm",
+    "part": null
+   }
+  },
+  {
+   "id": 187,
+   "name": "187_Hit_Leg_Left",
+   "animation": "Hit_Leg_Left",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.11,
+     "name": "damage_react"
+    }
+   ],
+   "vfx": [],
+   "damage": {
+    "direction": "leg",
+    "part": null
+   }
+  },
+  {
+   "id": 188,
+   "name": "188_Hit_Leg_Right",
+   "animation": "Hit_Leg_Right",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.11,
+     "name": "damage_react"
+    }
+   ],
+   "vfx": [],
+   "damage": {
+    "direction": "leg",
+    "part": null
+   }
+  },
+  {
+   "id": 189,
+   "name": "189_Low_HP_Idle",
+   "animation": "Low_HP_Idle",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": true,
+   "layer": "additive",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 190,
+   "name": "190_Low_HP_Run",
+   "animation": "Low_HP_Run",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 191,
+   "name": "191_Stagger_Backward",
+   "animation": "Stagger_Backward",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 192,
+   "name": "192_Stagger_Forward",
+   "animation": "Stagger_Forward",
+   "category": "Damage & Death",
+   "duration": 1.1,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 193,
+   "name": "193_Death_Front",
+   "animation": "Death_Front",
+   "category": "Damage & Death",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.7,
+     "name": "ragdoll_handoff"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "elimination_puff",
+     "t": 0.6,
+     "duration": 0.8
+    }
+   ],
+   "damage": {
+    "direction": "front",
+    "lethal": true
+   }
+  },
+  {
+   "id": 194,
+   "name": "194_Death_Back",
+   "animation": "Death_Back",
+   "category": "Damage & Death",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.7,
+     "name": "ragdoll_handoff"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "elimination_puff",
+     "t": 0.6,
+     "duration": 0.8
+    }
+   ],
+   "damage": {
+    "direction": "back",
+    "lethal": true
+   }
+  },
+  {
+   "id": 195,
+   "name": "195_Death_Left",
+   "animation": "Death_Left",
+   "category": "Damage & Death",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.7,
+     "name": "ragdoll_handoff"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "elimination_puff",
+     "t": 0.6,
+     "duration": 0.8
+    }
+   ],
+   "damage": {
+    "direction": "left",
+    "lethal": true
+   }
+  },
+  {
+   "id": 196,
+   "name": "196_Death_Right",
+   "animation": "Death_Right",
+   "category": "Damage & Death",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.08,
+   "priority": 90,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.7,
+     "name": "ragdoll_handoff"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "elimination_puff",
+     "t": 0.6,
+     "duration": 0.8
+    }
+   ],
+   "damage": {
+    "direction": "right",
+    "lethal": true
+   }
+  },
+  {
+   "id": 197,
+   "name": "197_Knockdown_Start",
+   "animation": "Knockdown_Start",
+   "category": "Knockdown & Revive",
+   "duration": 0.9,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 80,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "revive": true
+  },
+  {
+   "id": 198,
+   "name": "198_Knockdown_Idle",
+   "animation": "Knockdown_Idle",
+   "category": "Knockdown & Revive",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 80,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "revive": true
+  },
+  {
+   "id": 199,
+   "name": "199_Knockdown_Crawl_Forward",
+   "animation": "Knockdown_Crawl_Forward",
+   "category": "Knockdown & Revive",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 80,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Knockdown_Crawl",
+    "speed": 0.6,
+    "direction": [
+     0,
+     1
+    ],
+    "direction_name": "Forward"
+   },
+   "revive": true
+  },
+  {
+   "id": 200,
+   "name": "200_Knockdown_Crawl_Backward",
+   "animation": "Knockdown_Crawl_Backward",
+   "category": "Knockdown & Revive",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 80,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Knockdown_Crawl",
+    "speed": 0.6,
+    "direction": [
+     0,
+     -1
+    ],
+    "direction_name": "Backward"
+   },
+   "revive": true
+  },
+  {
+   "id": 201,
+   "name": "201_Knockdown_Crawl_Left",
+   "animation": "Knockdown_Crawl_Left",
+   "category": "Knockdown & Revive",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 80,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Knockdown_Crawl",
+    "speed": 0.6,
+    "direction": [
+     1,
+     0
+    ],
+    "direction_name": "Left"
+   },
+   "revive": true
+  },
+  {
+   "id": 202,
+   "name": "202_Knockdown_Crawl_Right",
+   "animation": "Knockdown_Crawl_Right",
+   "category": "Knockdown & Revive",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 80,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Knockdown_Crawl",
+    "speed": 0.6,
+    "direction": [
+     -1,
+     0
+    ],
+    "direction_name": "Right"
+   },
+   "revive": true
+  },
+  {
+   "id": 203,
+   "name": "203_Knockdown_Death",
+   "animation": "Knockdown_Death",
+   "category": "Knockdown & Revive",
+   "duration": 1.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 80,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [
+    {
+     "id": "elimination_puff",
+     "t": 0.6,
+     "duration": 0.8
+    }
+   ],
+   "revive": true
+  },
+  {
+   "id": 204,
+   "name": "204_Revive_Start",
+   "animation": "Revive_Start",
+   "category": "Knockdown & Revive",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 80,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.36,
+     "name": "revive_channel"
+    },
+    {
+     "t": 1.08,
+     "name": "revive_complete"
+    }
+   ],
+   "vfx": [],
+   "revive": true
+  },
+  {
+   "id": 205,
+   "name": "205_Revive_Loop",
+   "animation": "Revive_Loop",
+   "category": "Knockdown & Revive",
+   "duration": 3.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 80,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.9,
+     "name": "revive_channel"
+    },
+    {
+     "t": 2.7,
+     "name": "revive_complete"
+    }
+   ],
+   "vfx": [],
+   "revive": true
+  },
+  {
+   "id": 206,
+   "name": "206_Revive_Finish",
+   "animation": "Revive_Finish",
+   "category": "Knockdown & Revive",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 80,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.42,
+     "name": "revive_channel"
+    },
+    {
+     "t": 1.26,
+     "name": "revive_complete"
+    }
+   ],
+   "vfx": [],
+   "revive": true
+  },
+  {
+   "id": 207,
+   "name": "207_Being_Revived",
+   "animation": "Being_Revived",
+   "category": "Knockdown & Revive",
+   "duration": 3.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 80,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.9,
+     "name": "revive_channel"
+    },
+    {
+     "t": 2.7,
+     "name": "revive_complete"
+    }
+   ],
+   "vfx": [],
+   "revive": true
+  },
+  {
+   "id": 208,
+   "name": "208_Self_Revive",
+   "animation": "Self_Revive",
+   "category": "Knockdown & Revive",
+   "duration": 3.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.12,
+   "priority": 80,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 1.05,
+     "name": "revive_channel"
+    },
+    {
+     "t": 3.15,
+     "name": "revive_complete"
+    }
+   ],
+   "vfx": [],
+   "revive": true
+  },
+  {
+   "id": 209,
+   "name": "209_Pickup_Ground",
+   "animation": "Pickup_Ground",
+   "category": "Environmental Interaction",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "interaction": true
+  },
+  {
+   "id": 210,
+   "name": "210_Pickup_Standing",
+   "animation": "Pickup_Standing",
+   "category": "Environmental Interaction",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "interaction": true
+  },
+  {
+   "id": 211,
+   "name": "211_Pickup_Weapon",
+   "animation": "Pickup_Weapon",
+   "category": "Environmental Interaction",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "interaction": true
+  },
+  {
+   "id": 212,
+   "name": "212_Pickup_Ammo",
+   "animation": "Pickup_Ammo",
+   "category": "Environmental Interaction",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "interaction": true
+  },
+  {
+   "id": 213,
+   "name": "213_Loot_Box_Open",
+   "animation": "Loot_Box_Open",
+   "category": "Environmental Interaction",
+   "duration": 1.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "interaction": true
+  },
+  {
+   "id": 214,
+   "name": "214_Loot_Box_Search",
+   "animation": "Loot_Box_Search",
+   "category": "Environmental Interaction",
+   "duration": 2.2,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "interaction": true
+  },
+  {
+   "id": 215,
+   "name": "215_Door_Open",
+   "animation": "Door_Open",
+   "category": "Environmental Interaction",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "interaction": true
+  },
+  {
+   "id": 216,
+   "name": "216_Door_Close",
+   "animation": "Door_Close",
+   "category": "Environmental Interaction",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "interaction": true
+  },
+  {
+   "id": 217,
+   "name": "217_Window_Vault",
+   "animation": "Window_Vault",
+   "category": "Environmental Interaction",
+   "duration": 1.3,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "interaction": true
+  },
+  {
+   "id": 218,
+   "name": "218_Wall_Vault",
+   "animation": "Wall_Vault",
+   "category": "Environmental Interaction",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "interaction": true
+  },
+  {
+   "id": 219,
+   "name": "219_Fence_Vault",
+   "animation": "Fence_Vault",
+   "category": "Environmental Interaction",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "interaction": true
+  },
+  {
+   "id": 220,
+   "name": "220_Ladder_Enter",
+   "animation": "Ladder_Enter",
+   "category": "Environmental Interaction",
+   "duration": 1.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "interaction": true
+  },
+  {
+   "id": 221,
+   "name": "221_Ladder_Climb_Up",
+   "animation": "Ladder_Climb_Up",
+   "category": "Environmental Interaction",
+   "duration": 1.4,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Ladder_Climb",
+    "speed": 0.8
+   },
+   "interaction": true
+  },
+  {
+   "id": 222,
+   "name": "222_Ladder_Climb_Down",
+   "animation": "Ladder_Climb_Down",
+   "category": "Environmental Interaction",
+   "duration": 1.4,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Ladder_Climb",
+    "speed": 0.8
+   },
+   "interaction": true
+  },
+  {
+   "id": 223,
+   "name": "223_Ladder_Exit",
+   "animation": "Ladder_Exit",
+   "category": "Environmental Interaction",
+   "duration": 1.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.15,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "interaction": true
+  },
+  {
+   "id": 224,
+   "name": "224_Water_Enter",
+   "animation": "Water_Enter",
+   "category": "Swimming",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 225,
+   "name": "225_Water_Exit",
+   "animation": "Water_Exit",
+   "category": "Swimming",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 226,
+   "name": "226_Swim_Idle",
+   "animation": "Swim_Idle",
+   "category": "Swimming",
+   "duration": 1.6,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Swim",
+    "speed": 1.6
+   }
+  },
+  {
+   "id": 227,
+   "name": "227_Swim_Forward",
+   "animation": "Swim_Forward",
+   "category": "Swimming",
+   "duration": 1.6,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Swim",
+    "speed": 1.6,
+    "direction": [
+     0,
+     1
+    ],
+    "direction_name": "Forward"
+   }
+  },
+  {
+   "id": 228,
+   "name": "228_Swim_Backward",
+   "animation": "Swim_Backward",
+   "category": "Swimming",
+   "duration": 1.6,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Swim",
+    "speed": 1.6,
+    "direction": [
+     0,
+     -1
+    ],
+    "direction_name": "Backward"
+   }
+  },
+  {
+   "id": 229,
+   "name": "229_Swim_Left",
+   "animation": "Swim_Left",
+   "category": "Swimming",
+   "duration": 1.6,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Swim",
+    "speed": 1.6,
+    "direction": [
+     1,
+     0
+    ],
+    "direction_name": "Left"
+   }
+  },
+  {
+   "id": 230,
+   "name": "230_Swim_Right",
+   "animation": "Swim_Right",
+   "category": "Swimming",
+   "duration": 1.6,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Swim",
+    "speed": 1.6,
+    "direction": [
+     -1,
+     0
+    ],
+    "direction_name": "Right"
+   }
+  },
+  {
+   "id": 231,
+   "name": "231_Swim_Fast",
+   "animation": "Swim_Fast",
+   "category": "Swimming",
+   "duration": 1.6,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Swim",
+    "speed": 1.6
+   }
+  },
+  {
+   "id": 232,
+   "name": "232_Swim_Dive",
+   "animation": "Swim_Dive",
+   "category": "Swimming",
+   "duration": 1.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Swim",
+    "speed": 1.6
+   }
+  },
+  {
+   "id": 233,
+   "name": "233_Swim_Surface",
+   "animation": "Swim_Surface",
+   "category": "Swimming",
+   "duration": 1.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Swim",
+    "speed": 1.6
+   }
+  },
+  {
+   "id": 234,
+   "name": "234_Car_Enter",
+   "animation": "Car_Enter",
+   "category": "Vehicle Interaction",
+   "duration": 1.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "vehicle": true
+  },
+  {
+   "id": 235,
+   "name": "235_Car_Exit",
+   "animation": "Car_Exit",
+   "category": "Vehicle Interaction",
+   "duration": 1.6,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "vehicle": true
+  },
+  {
+   "id": 236,
+   "name": "236_Car_Driver_Idle",
+   "animation": "Car_Driver_Idle",
+   "category": "Vehicle Interaction",
+   "duration": 1.5,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "vehicle": true
+  },
+  {
+   "id": 237,
+   "name": "237_Car_Steer_Left",
+   "animation": "Car_Steer_Left",
+   "category": "Vehicle Interaction",
+   "duration": 1.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "vehicle": true
+  },
+  {
+   "id": 238,
+   "name": "238_Car_Steer_Right",
+   "animation": "Car_Steer_Right",
+   "category": "Vehicle Interaction",
+   "duration": 1.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "vehicle": true
+  },
+  {
+   "id": 239,
+   "name": "239_Car_Passenger_Idle",
+   "animation": "Car_Passenger_Idle",
+   "category": "Vehicle Interaction",
+   "duration": 1.5,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "vehicle": true
+  },
+  {
+   "id": 240,
+   "name": "240_Bike_Mount",
+   "animation": "Bike_Mount",
+   "category": "Vehicle Interaction",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Bike",
+    "speed": 8.0
+   },
+   "vehicle": true
+  },
+  {
+   "id": 241,
+   "name": "241_Bike_Dismount",
+   "animation": "Bike_Dismount",
+   "category": "Vehicle Interaction",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Bike",
+    "speed": 8.0
+   },
+   "vehicle": true
+  },
+  {
+   "id": 242,
+   "name": "242_Bike_Ride",
+   "animation": "Bike_Ride",
+   "category": "Vehicle Interaction",
+   "duration": 1.5,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Bike",
+    "speed": 8.0
+   },
+   "vehicle": true
+  },
+  {
+   "id": 243,
+   "name": "243_Bike_Lean_Left",
+   "animation": "Bike_Lean_Left",
+   "category": "Vehicle Interaction",
+   "duration": 1.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Bike",
+    "speed": 8.0,
+    "direction": [
+     1,
+     0
+    ],
+    "direction_name": "Left"
+   },
+   "vehicle": true
+  },
+  {
+   "id": 244,
+   "name": "244_Bike_Lean_Right",
+   "animation": "Bike_Lean_Right",
+   "category": "Vehicle Interaction",
+   "duration": 1.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Bike",
+    "speed": 8.0,
+    "direction": [
+     -1,
+     0
+    ],
+    "direction_name": "Right"
+   },
+   "vehicle": true
+  },
+  {
+   "id": 245,
+   "name": "245_Vehicle_Passenger_Aim",
+   "animation": "Vehicle_Passenger_Aim",
+   "category": "Vehicle Interaction",
+   "duration": 1.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "vehicle": true
+  },
+  {
+   "id": 246,
+   "name": "246_Plane_Jump",
+   "animation": "Plane_Jump",
+   "category": "Parachute & Skydiving",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.3,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "air": true
+  },
+  {
+   "id": 247,
+   "name": "247_Skydive_Start",
+   "animation": "Skydive_Start",
+   "category": "Parachute & Skydiving",
+   "duration": 1.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.3,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Skydive",
+    "speed": 12.0
+   },
+   "air": true
+  },
+  {
+   "id": 248,
+   "name": "248_Skydive_Idle",
+   "animation": "Skydive_Idle",
+   "category": "Parachute & Skydiving",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.3,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Skydive",
+    "speed": 12.0
+   },
+   "air": true
+  },
+  {
+   "id": 249,
+   "name": "249_Skydive_Forward",
+   "animation": "Skydive_Forward",
+   "category": "Parachute & Skydiving",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.3,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Skydive",
+    "speed": 12.0,
+    "direction": [
+     0,
+     1
+    ],
+    "direction_name": "Forward"
+   },
+   "air": true
+  },
+  {
+   "id": 250,
+   "name": "250_Skydive_Left",
+   "animation": "Skydive_Left",
+   "category": "Parachute & Skydiving",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.3,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Skydive",
+    "speed": 12.0,
+    "direction": [
+     1,
+     0
+    ],
+    "direction_name": "Left"
+   },
+   "air": true
+  },
+  {
+   "id": 251,
+   "name": "251_Skydive_Right",
+   "animation": "Skydive_Right",
+   "category": "Parachute & Skydiving",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.3,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Skydive",
+    "speed": 12.0,
+    "direction": [
+     -1,
+     0
+    ],
+    "direction_name": "Right"
+   },
+   "air": true
+  },
+  {
+   "id": 252,
+   "name": "252_Parachute_Open",
+   "animation": "Parachute_Open",
+   "category": "Parachute & Skydiving",
+   "duration": 1.2,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.3,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Parachute",
+    "speed": 6.0
+   },
+   "air": true
+  },
+  {
+   "id": 253,
+   "name": "253_Parachute_Glide",
+   "animation": "Parachute_Glide",
+   "category": "Parachute & Skydiving",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.3,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Parachute",
+    "speed": 6.0
+   },
+   "air": true
+  },
+  {
+   "id": 254,
+   "name": "254_Parachute_Steer",
+   "animation": "Parachute_Steer",
+   "category": "Parachute & Skydiving",
+   "duration": 2.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.3,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Parachute",
+    "speed": 6.0
+   },
+   "air": true
+  },
+  {
+   "id": 255,
+   "name": "255_Parachute_Land",
+   "animation": "Parachute_Land",
+   "category": "Parachute & Skydiving",
+   "duration": 1.4,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.3,
+   "priority": 0,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "locomotion": {
+    "gait": "Parachute",
+    "speed": 6.0
+   },
+   "air": true
+  },
+  {
+   "id": 256,
+   "name": "256_Lobby_Enter",
+   "animation": "Lobby_Enter",
+   "category": "Lobby & Victory",
+   "duration": 2.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 257,
+   "name": "257_Lobby_Idle",
+   "animation": "Lobby_Idle",
+   "category": "Lobby & Victory",
+   "duration": 3.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 258,
+   "name": "258_Lobby_Weapon_Show",
+   "animation": "Lobby_Weapon_Show",
+   "category": "Lobby & Victory",
+   "duration": 3.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 259,
+   "name": "259_Lobby_Character_Select",
+   "animation": "Lobby_Character_Select",
+   "category": "Lobby & Victory",
+   "duration": 3.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": []
+  },
+  {
+   "id": 260,
+   "name": "260_Lobby_Ready",
+   "animation": "Lobby_Ready",
+   "category": "Lobby & Victory",
+   "duration": 2.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [
+    {
+     "id": "ready_check",
+     "t": 0.4,
+     "duration": 0.8
+    }
+   ],
+   "emote": {
+    "premium": false
+   }
+  },
+  {
+   "id": 261,
+   "name": "261_Match_Introduction",
+   "animation": "Match_Introduction",
+   "category": "Lobby & Victory",
+   "duration": 4.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [
+    {
+     "id": "confetti",
+     "t": 0.3,
+     "duration": 2.0
+    }
+   ],
+   "emote": {
+    "premium": false
+   }
+  },
+  {
+   "id": 262,
+   "name": "262_Victory_Pose",
+   "animation": "Victory_Pose",
+   "category": "Lobby & Victory",
+   "duration": 4.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "emote": {
+    "premium": false
+   }
+  },
+  {
+   "id": 263,
+   "name": "263_Victory_Celebration",
+   "animation": "Victory_Celebration",
+   "category": "Lobby & Victory",
+   "duration": 5.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [
+    {
+     "id": "confetti",
+     "t": 0.3,
+     "duration": 2.0
+    }
+   ],
+   "emote": {
+    "premium": false
+   }
+  },
+  {
+   "id": 264,
+   "name": "264_MVP_Showcase",
+   "animation": "MVP_Showcase",
+   "category": "Lobby & Victory",
+   "duration": 5.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [
+    {
+     "id": "confetti",
+     "t": 0.3,
+     "duration": 2.0
+    }
+   ],
+   "emote": {
+    "premium": false
+   }
+  },
+  {
+   "id": 265,
+   "name": "265_Defeat_Reaction",
+   "animation": "Defeat_Reaction",
+   "category": "Lobby & Victory",
+   "duration": 4.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [],
+   "vfx": [],
+   "emote": {
+    "premium": false
+   }
+  },
+  {
+   "id": 266,
+   "name": "266_Emote_Flame_Dancer",
+   "animation": "Emote_Flame_Dancer",
+   "category": "Premium VFX Emotes",
+   "duration": 8.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.4,
+     "name": "emote_start"
+    },
+    {
+     "t": 7.6,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_flame_dancer",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    },
+    {
+     "id": "fire_burst",
+     "t": 0.5,
+     "duration": 1.2
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 267,
+   "name": "267_Emote_Frost_Snowfall",
+   "animation": "Emote_Frost_Snowfall",
+   "category": "Premium VFX Emotes",
+   "duration": 7.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.35,
+     "name": "emote_start"
+    },
+    {
+     "t": 6.65,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_frost_snowfall",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 268,
+   "name": "268_Emote_Neon_Sweep",
+   "animation": "Emote_Neon_Sweep",
+   "category": "Premium VFX Emotes",
+   "duration": 6.5,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.325,
+     "name": "emote_start"
+    },
+    {
+     "t": 6.175,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_neon_sweep",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 269,
+   "name": "269_Emote_Robo_Circuit",
+   "animation": "Emote_Robo_Circuit",
+   "category": "Premium VFX Emotes",
+   "duration": 7.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.375,
+     "name": "emote_start"
+    },
+    {
+     "t": 7.125,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_robo_circuit",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 270,
+   "name": "270_Emote_Karate_Burst",
+   "animation": "Emote_Karate_Burst",
+   "category": "Premium VFX Emotes",
+   "duration": 5.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.25,
+     "name": "emote_start"
+    },
+    {
+     "t": 4.75,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_karate_burst",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 271,
+   "name": "271_Emote_Zombie_Shuffle",
+   "animation": "Emote_Zombie_Shuffle",
+   "category": "Premium VFX Emotes",
+   "duration": 8.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.4,
+     "name": "emote_start"
+    },
+    {
+     "t": 7.6,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_zombie_shuffle",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 272,
+   "name": "272_Emote_Golden_Rain",
+   "animation": "Emote_Golden_Rain",
+   "category": "Premium VFX Emotes",
+   "duration": 6.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.3,
+     "name": "emote_start"
+    },
+    {
+     "t": 5.7,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_golden_rain",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 273,
+   "name": "273_Emote_DJ_Drop",
+   "animation": "Emote_DJ_Drop",
+   "category": "Premium VFX Emotes",
+   "duration": 9.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.45,
+     "name": "emote_start"
+    },
+    {
+     "t": 8.55,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_dj_drop",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 274,
+   "name": "274_Emote_Star_Strut",
+   "animation": "Emote_Star_Strut",
+   "category": "Premium VFX Emotes",
+   "duration": 7.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.35,
+     "name": "emote_start"
+    },
+    {
+     "t": 6.65,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_star_strut",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 275,
+   "name": "275_Emote_Space_Walk",
+   "animation": "Emote_Space_Walk",
+   "category": "Premium VFX Emotes",
+   "duration": 8.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.425,
+     "name": "emote_start"
+    },
+    {
+     "t": 8.075,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_space_walk",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 276,
+   "name": "276_Emote_Thunder_Clasp",
+   "animation": "Emote_Thunder_Clasp",
+   "category": "Premium VFX Emotes",
+   "duration": 4.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.225,
+     "name": "emote_start"
+    },
+    {
+     "t": 4.275,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_thunder_clasp",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 277,
+   "name": "277_Emote_Bubble_Pop",
+   "animation": "Emote_Bubble_Pop",
+   "category": "Premium VFX Emotes",
+   "duration": 4.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.2,
+     "name": "emote_start"
+    },
+    {
+     "t": 3.8,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_bubble_pop",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 278,
+   "name": "278_Emote_Rose_Salute",
+   "animation": "Emote_Rose_Salute",
+   "category": "Premium VFX Emotes",
+   "duration": 5.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.275,
+     "name": "emote_start"
+    },
+    {
+     "t": 5.225,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_rose_salute",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 279,
+   "name": "279_Emote_Dragon_Breath",
+   "animation": "Emote_Dragon_Breath",
+   "category": "Premium VFX Emotes",
+   "duration": 5.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.25,
+     "name": "emote_start"
+    },
+    {
+     "t": 4.75,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_dragon_breath",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    },
+    {
+     "id": "fire_burst",
+     "t": 0.5,
+     "duration": 1.2
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 280,
+   "name": "280_Emote_Orbit_Head",
+   "animation": "Emote_Orbit_Head",
+   "category": "Premium VFX Emotes",
+   "duration": 7.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.375,
+     "name": "emote_start"
+    },
+    {
+     "t": 7.125,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_orbit_head",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 281,
+   "name": "281_Emote_Pixel_Dance",
+   "animation": "Emote_Pixel_Dance",
+   "category": "Premium VFX Emotes",
+   "duration": 8.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.4,
+     "name": "emote_start"
+    },
+    {
+     "t": 7.6,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_pixel_dance",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 282,
+   "name": "282_Emote_Sakura_Drift",
+   "animation": "Emote_Sakura_Drift",
+   "category": "Premium VFX Emotes",
+   "duration": 7.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.35,
+     "name": "emote_start"
+    },
+    {
+     "t": 6.65,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_sakura_drift",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 283,
+   "name": "283_Emote_Voltage_Groove",
+   "animation": "Emote_Voltage_Groove",
+   "category": "Premium VFX Emotes",
+   "duration": 8.5,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.425,
+     "name": "emote_start"
+    },
+    {
+     "t": 8.075,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_voltage_groove",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 284,
+   "name": "284_Emote_Mystic_Chant",
+   "animation": "Emote_Mystic_Chant",
+   "category": "Premium VFX Emotes",
+   "duration": 9.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.45,
+     "name": "emote_start"
+    },
+    {
+     "t": 8.55,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_mystic_chant",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 285,
+   "name": "285_Emote_Bull_Horn",
+   "animation": "Emote_Bull_Horn",
+   "category": "Premium VFX Emotes",
+   "duration": 4.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.225,
+     "name": "emote_start"
+    },
+    {
+     "t": 4.275,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_bull_horn",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 286,
+   "name": "286_Emote_Firework_Burst",
+   "animation": "Emote_Firework_Burst",
+   "category": "Premium VFX Emotes",
+   "duration": 6.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.3,
+     "name": "emote_start"
+    },
+    {
+     "t": 5.7,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_firework_burst",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    },
+    {
+     "id": "muzzle_flash",
+     "t": 0.1,
+     "duration": 0.06
+    },
+    {
+     "id": "shell_eject",
+     "t": 0.3,
+     "duration": 0.4
+    }
+   ],
+   "fires": true,
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 287,
+   "name": "287_Emote_Angel_Ascent",
+   "animation": "Emote_Angel_Ascent",
+   "category": "Premium VFX Emotes",
+   "duration": 8.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.4,
+     "name": "emote_start"
+    },
+    {
+     "t": 7.6,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_angel_ascent",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 288,
+   "name": "288_Emote_Demon_Fall",
+   "animation": "Emote_Demon_Fall",
+   "category": "Premium VFX Emotes",
+   "duration": 7.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.375,
+     "name": "emote_start"
+    },
+    {
+     "t": 7.125,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_demon_fall",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 289,
+   "name": "289_Emote_Kings_Crowning",
+   "animation": "Emote_Kings_Crowning",
+   "category": "Premium VFX Emotes",
+   "duration": 6.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.325,
+     "name": "emote_start"
+    },
+    {
+     "t": 6.175,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_kings_crowning",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 290,
+   "name": "290_Emote_Holo_Salute",
+   "animation": "Emote_Holo_Salute",
+   "category": "Premium VFX Emotes",
+   "duration": 5.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.25,
+     "name": "emote_start"
+    },
+    {
+     "t": 4.75,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_holo_salute",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 291,
+   "name": "291_Emote_Typhoon_Spin",
+   "animation": "Emote_Typhoon_Spin",
+   "category": "Premium VFX Emotes",
+   "duration": 7.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.35,
+     "name": "emote_start"
+    },
+    {
+     "t": 6.65,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_typhoon_spin",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 292,
+   "name": "292_Emote_Lava_Step",
+   "animation": "Emote_Lava_Step",
+   "category": "Premium VFX Emotes",
+   "duration": 8.0,
+   "loop": true,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.4,
+     "name": "emote_start"
+    },
+    {
+     "t": 7.6,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_lava_step",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 293,
+   "name": "293_Emote_Aqua_Wave",
+   "animation": "Emote_Aqua_Wave",
+   "category": "Premium VFX Emotes",
+   "duration": 6.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.325,
+     "name": "emote_start"
+    },
+    {
+     "t": 6.175,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_aqua_wave",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 294,
+   "name": "294_Emote_Solar_Flare",
+   "animation": "Emote_Solar_Flare",
+   "category": "Premium VFX Emotes",
+   "duration": 5.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.275,
+     "name": "emote_start"
+    },
+    {
+     "t": 5.225,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_solar_flare",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 295,
+   "name": "295_Emote_Gravity_Flip",
+   "animation": "Emote_Gravity_Flip",
+   "category": "Premium VFX Emotes",
+   "duration": 6.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.3,
+     "name": "emote_start"
+    },
+    {
+     "t": 5.7,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_gravity_flip",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 296,
+   "name": "296_Emote_Energy_Barrage",
+   "animation": "Emote_Energy_Barrage",
+   "category": "Premium VFX Emotes",
+   "duration": 7.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.35,
+     "name": "emote_start"
+    },
+    {
+     "t": 6.65,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_energy_barrage",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 297,
+   "name": "297_Emote_Mecha_Stomp",
+   "animation": "Emote_Mecha_Stomp",
+   "category": "Premium VFX Emotes",
+   "duration": 5.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.275,
+     "name": "emote_start"
+    },
+    {
+     "t": 5.225,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_mecha_stomp",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    },
+    {
+     "id": "ground_shockwave",
+     "t": 0.35,
+     "duration": 0.7
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 298,
+   "name": "298_Emote_Celestial_Zen",
+   "animation": "Emote_Celestial_Zen",
+   "category": "Premium VFX Emotes",
+   "duration": 9.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.475,
+     "name": "emote_start"
+    },
+    {
+     "t": 9.025,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_celestial_zen",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 299,
+   "name": "299_Emote_Champion_Rise",
+   "animation": "Emote_Champion_Rise",
+   "category": "Premium VFX Emotes",
+   "duration": 8.5,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.425,
+     "name": "emote_start"
+    },
+    {
+     "t": 8.075,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_champion_rise",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  },
+  {
+   "id": 300,
+   "name": "300_Emote_Final_Clash",
+   "animation": "Emote_Final_Clash",
+   "category": "Premium VFX Emotes",
+   "duration": 7.0,
+   "loop": false,
+   "layer": "fullbody",
+   "crossfade": 0.25,
+   "priority": 40,
+   "fps_baked": 30,
+   "status": "Missing",
+   "events": [
+    {
+     "t": 0.35,
+     "name": "emote_start"
+    },
+    {
+     "t": 6.65,
+     "name": "emote_end"
+    }
+   ],
+   "vfx": [
+    {
+     "id": "emote_final_clash",
+     "t": 0.08,
+     "duration": "full"
+    },
+    {
+     "id": "emote_ground_ring",
+     "t": 0.05,
+     "duration": "full"
+    }
+   ],
+   "emote": {
+    "premium": true,
+    "signature_vfx": true
+   }
+  }
+ ]
+}

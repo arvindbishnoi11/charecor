@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Charecor Animation System — Preview</title>
+<link rel="stylesheet" href="style.css?v=2" />
+<script src="boot-errors.js?v=2"></script>
+</head>
+<body>
+<div id="app">
+  <!-- ============ left: clip browser ============ -->
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">▶</div>
+      <div>
+        <div class="brand-title">Charecor Animations</div>
+        <div class="brand-sub">universal humanoid system · 300 clips</div>
+      </div>
+    </div>
+    <input id="search" type="search" placeholder="Search 300 clips…" autocomplete="off" />
+    <div id="clip-list" class="clip-list"><!-- built by main.js --></div>
+    <div class="sidebar-foot">
+      <span class="badge ok" id="qa-badge">QA · loading…</span>
+    </div>
+  </aside>
+
+  <!-- ============ center: viewport ============ -->
+  <main id="stage">
+    <div id="viewport"></div>
+    <div id="load-pill" class="hidden">loading…</div>
+
+    <div id="hud-top">
+      <div class="hud-card" id="now-playing">
+        <div class="np-label">NOW PLAYING</div>
+        <div class="np-name" id="np-name">—</div>
+        <div class="np-meta" id="np-meta">pick a clip from the list</div>
+      </div>
+      <div class="hud-actions">
+        <button class="chip" id="btn-random" title="Play a random clip">🎲 random</button>
+        <span class="chip" id="hud-fps" style="cursor:default">— fps</span>
+        <button class="chip" id="btn-wire" title="Toggle wireframe">wire</button>
+        <button class="chip" id="btn-grid" title="Toggle grid">grid</button>
+        <button class="chip" id="btn-camera" title="Reset camera">reset cam</button>
+        <a class="chip accent" id="btn-dl" href="/downloads/charecor_animations_fbx.zip" download
+           title="Download all 300 animations as FBX (one file, 300 takes)">⬇ FBX ZIP</a>
+        <button class="chip accent" id="btn-arena" title="Playable third-person test arena">ARENA</button>
+      </div>
+    </div>
+
+    <!-- arena hint (shown in arena mode) -->
+    <div id="arena-hint" class="hidden">
+      <b>WASD</b> move · <b>Shift</b> sprint · <b>C</b> crouch · <b>B</b> prone · <b>Q/E</b> turn ·
+      <b>Space</b> jump · <b>F</b> fire · <b>R</b> reload · <b>H</b> heal ·
+      <b>G</b> grenade · <b>V</b> emote · <b>1/2</b> damage · <b>Esc</b> exit arena
+    </div>
+
+    <!-- ============ bottom: transport ============ -->
+    <div id="transport">
+      <button id="btn-prev" class="t-btn" title="Previous clip">⏮</button>
+      <button id="btn-play" class="t-btn" title="Play / Pause (Space)">⏸</button>
+      <button id="btn-next" class="t-btn" title="Next clip">⏭</button>
+      <button id="btn-restart" class="t-btn" title="Restart (R)">⟲</button>
+      <button id="btn-loop" class="t-btn on" title="Loop (L)">∞</button>
+      <div class="t-time"><span id="t-cur">0.00</span> / <span id="t-dur">0.00</span>s</div>
+      <input id="scrub" type="range" min="0" max="1000" value="0" />
+      <div class="t-speed">
+        <label>speed</label>
+        <input id="speed" type="range" min="25" max="200" value="100" />
+        <span id="speed-val">1.00×</span>
+      </div>
+      <div class="t-xfade">
+        <label>crossfade</label>
+        <input id="xfade" type="range" min="0" max="600" value="200" />
+        <span id="xfade-val">0.20s</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ right: info / layers ============ -->
+  <section id="inspector">
+    <div class="insp-block">
+      <div class="insp-title">Clip info</div>
+      <div id="insp-empty" class="muted">Select an animation to inspect its manifest entry, layer mask and QA status.</div>
+      <table id="insp-table" class="hidden">
+        <tr><td>id</td><td id="i-id">—</td></tr>
+        <tr><td>category</td><td id="i-cat">—</td></tr>
+        <tr><td>duration</td><td id="i-dur">—</td></tr>
+        <tr><td>fps bake</td><td id="i-fps">—</td></tr>
+        <tr><td>loop</td><td id="i-loop">—</td></tr>
+        <tr><td>layer</td><td id="i-layer">—</td></tr>
+        <tr><td>crossfade</td><td id="i-xf">—</td></tr>
+        <tr><td>priority</td><td id="i-pri">—</td></tr>
+        <tr><td>status</td><td id="i-status">—</td></tr>
+        <tr><td>events</td><td id="i-ev">—</td></tr>
+        <tr><td>vfx</td><td id="i-vfx">—</td></tr>
+      </table>
+    </div>
+
+    <div class="insp-block">
+      <div class="insp-title">Animation layers <span class="muted">(10)</span></div>
+      <div id="layer-list" class="layer-list"><!-- built by main.js --></div>
+    </div>
+
+    <div class="insp-block">
+      <div class="insp-title">Category coverage</div>
+      <div id="coverage" class="coverage"><!-- built by main.js --></div>
+    </div>
+
+    <div class="insp-block">
+      <div class="insp-title">VFX quality</div>
+      <div class="seg" id="quality">
+        <button data-q="low">low</button>
+        <button data-q="med" class="on">med</button>
+        <button data-q="high">high</button>
+      </div>
+      <div class="muted small">Visual-only particles — never affect movement, hitboxes or replication.</div>
+    </div>
+  </section>
+</div>
+
+<div id="loading"><div class="ld-box"><div class="ld-spin"></div><div id="ld-text">loading manifest…</div></div></div>
+<div id="errtoast" class="hidden"></div>
+
+<script type="module" src="main.js?v=2"></script>
+</body>
+</html>

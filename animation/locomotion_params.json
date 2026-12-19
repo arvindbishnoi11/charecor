@@ -1,0 +1,229 @@
+{
+ "version": 1,
+ "clips": {
+  "011_Walk_Forward": {
+   "gait": "walk",
+   "speed": 1.15,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.62,
+   "stance_travel": 0.713
+  },
+  "012_Walk_Backward": {
+   "gait": "walk",
+   "speed": 0.9046,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.67,
+   "stance_travel": 0.606
+  },
+  "013_Walk_Left": {
+   "gait": "walk",
+   "speed": 0.851,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.62,
+   "stance_travel": 0.5276
+  },
+  "014_Walk_Right": {
+   "gait": "walk",
+   "speed": 0.851,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.62,
+   "stance_travel": 0.5276
+  },
+  "015_Walk_Forward_Left": {
+   "gait": "walk",
+   "speed": 0.9386,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.62,
+   "stance_travel": 0.5819
+  },
+  "016_Walk_Forward_Right": {
+   "gait": "walk",
+   "speed": 0.9386,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.62,
+   "stance_travel": 0.5819
+  },
+  "017_Walk_Backward_Left": {
+   "gait": "walk",
+   "speed": 0.7383,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.67,
+   "stance_travel": 0.4946
+  },
+  "018_Walk_Backward_Right": {
+   "gait": "walk",
+   "speed": 0.7383,
+   "cycles": 2,
+   "period": 1.0,
+   "duty": 0.67,
+   "stance_travel": 0.4946
+  },
+  "026_Run_Forward": {
+   "gait": "run",
+   "speed": 3.4,
+   "cycles": 2,
+   "period": 0.5,
+   "duty": 0.44,
+   "stance_travel": 0.748
+  },
+  "027_Run_Backward": {
+   "gait": "run",
+   "speed": 2.5951,
+   "cycles": 2,
+   "period": 0.5,
+   "duty": 0.49,
+   "stance_travel": 0.6358
+  },
+  "028_Run_Left": {
+   "gait": "run",
+   "speed": 2.516,
+   "cycles": 2,
+   "period": 0.5,
+   "duty": 0.44,
+   "stance_travel": 0.5535
+  },
+  "029_Run_Right": {
+   "gait": "run",
+   "speed": 2.516,
+   "cycles": 2,
+   "period": 0.5,
+   "duty": 0.44,
+   "stance_travel": 0.5535
+  },
+  "030_Run_Forward_Left": {
+   "gait": "run",
+   "speed": 2.7749,
+   "cycles": 2,
+   "period": 0.5,
+   "duty": 0.44,
+   "stance_travel": 0.6105
+  },
+  "031_Run_Forward_Right": {
+   "gait": "run",
+   "speed": 2.7749,
+   "cycles": 2,
+   "period": 0.5,
+   "duty": 0.44,
+   "stance_travel": 0.6105
+  },
+  "032_Run_Backward_Left": {
+   "gait": "run",
+   "speed": 2.118,
+   "cycles": 2,
+   "period": 0.5,
+   "duty": 0.49,
+   "stance_travel": 0.5189
+  },
+  "033_Run_Backward_Right": {
+   "gait": "run",
+   "speed": 2.118,
+   "cycles": 2,
+   "period": 0.5,
+   "duty": 0.49,
+   "stance_travel": 0.5189
+  },
+  "034_Sprint_Forward": {
+   "gait": "sprint",
+   "speed": 4.5,
+   "cycles": 2,
+   "period": 0.5,
+   "duty": 0.36,
+   "stance_travel": 0.81
+  },
+  "035_Sprint_Forward_Left": {
+   "gait": "sprint",
+   "speed": 3.6727,
+   "cycles": 2,
+   "period": 0.5,
+   "duty": 0.36,
+   "stance_travel": 0.6611
+  },
+  "036_Sprint_Forward_Right": {
+   "gait": "sprint",
+   "speed": 3.6727,
+   "cycles": 2,
+   "period": 0.5,
+   "duty": 0.36,
+   "stance_travel": 0.6611
+  },
+  "059_Crouch_Forward": {
+   "gait": "crouch",
+   "speed": 1.0,
+   "cycles": 1,
+   "period": 1.2,
+   "duty": 0.64,
+   "stance_travel": 0.768
+  },
+  "060_Crouch_Backward": {
+   "gait": "crouch",
+   "speed": 0.7884,
+   "cycles": 1,
+   "period": 1.2,
+   "duty": 0.6900000000000001,
+   "stance_travel": 0.6528
+  },
+  "061_Crouch_Left": {
+   "gait": "crouch",
+   "speed": 0.74,
+   "cycles": 1,
+   "period": 1.2,
+   "duty": 0.64,
+   "stance_travel": 0.5683
+  },
+  "062_Crouch_Right": {
+   "gait": "crouch",
+   "speed": 0.74,
+   "cycles": 1,
+   "period": 1.2,
+   "duty": 0.64,
+   "stance_travel": 0.5683
+  },
+  "063_Crouch_Forward_Left": {
+   "gait": "crouch",
+   "speed": 0.8162,
+   "cycles": 1,
+   "period": 1.2,
+   "duty": 0.64,
+   "stance_travel": 0.6268
+  },
+  "064_Crouch_Forward_Right": {
+   "gait": "crouch",
+   "speed": 0.8162,
+   "cycles": 1,
+   "period": 1.2,
+   "duty": 0.64,
+   "stance_travel": 0.6268
+  },
+  "065_Crouch_Backward_Left": {
+   "gait": "crouch",
+   "speed": 0.6435,
+   "cycles": 1,
+   "period": 1.2,
+   "duty": 0.6900000000000001,
+   "stance_travel": 0.5328
+  },
+  "066_Crouch_Backward_Right": {
+   "gait": "crouch",
+   "speed": 0.6435,
+   "cycles": 1,
+   "period": 1.2,
+   "duty": 0.6900000000000001,
+   "stance_travel": 0.5328
+  },
+  "190_Low_HP_Run": {
+   "gait": "run",
+   "speed": 3.4,
+   "cycles": 2,
+   "period": 0.55,
+   "duty": 0.44,
+   "stance_travel": 0.8228
+  }
+ }
+}
