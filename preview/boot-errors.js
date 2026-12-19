@@ -7,6 +7,8 @@
  */
 (function () {
   function show(msg) {
+    // benign browser notice, not an app failure — never alarm the user with it
+    if (msg && msg.indexOf('ResizeObserver loop') !== -1) return;
     try {
       var el = document.getElementById('errtoast');
       if (!el) {

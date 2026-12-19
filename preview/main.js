@@ -26,8 +26,9 @@ const $ = (id) => document.getElementById(id);
 
 /* ---- on-screen error reporting: never leave the user on a dead spinner ---- */
 function showFatal(err) {
-  console.error(err);
   const msg = (err && (err.message || String(err))) || 'unknown error';
+  if (msg.includes('ResizeObserver loop')) return;   // benign, not a failure
+  console.error(err);
   const el = $('errtoast');
   if (el) { el.textContent = '⚠ ' + msg; el.classList.remove('hidden'); }
   const ld = $('loading');
@@ -781,8 +782,11 @@ function buildRifle() {
 }
 
 /* ================================================================ resize */
+let lastW = 0, lastH = 0;
 function resize() {
   const w = viewport.clientWidth, h = viewport.clientHeight;
+  if (w === lastW && h === lastH) return;   // no-op → no observer feedback loop
+  lastW = w; lastH = h;
   renderer.setSize(w, h, false);
   camera.aspect = w / Math.max(1, h);
   camera.updateProjectionMatrix();
