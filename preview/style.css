@@ -131,6 +131,7 @@ body {
   backdrop-filter: blur(6px);
 }
 .chip:hover { border-color: var(--accent); }
+a.chip { text-decoration: none; display: inline-flex; align-items: center; }
 .chip.accent { background: rgba(77, 163, 255, .18); border-color: var(--accent); color: #cfe6ff; font-weight: 700; }
 .chip.on { background: rgba(61, 211, 154, .15); border-color: var(--accent2); }
 
